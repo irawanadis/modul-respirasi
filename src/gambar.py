@@ -162,6 +162,47 @@ def _galat():
 _galat()
 
 
+def _galatvt():
+    f = lambda s: 4.6 * (1 - math.exp(-1.75 * s)); S = [i / 20 for i in range(121)]
+    pan = [('Batuk', [(s, f(s) - (.9 * abs(math.sin((s - .35) * 5.5)) if .35 < s < 2.06 else 0)) for s in S]),
+           ('Usaha berubah-ubah', [(s, 2.1 * (1 - math.exp(-2 * s)) + 2.4 / (1 + math.exp(-(s - 2) * 4)) - 2.4 / (1 + math.exp(8))) for s in S]),
+           ('Berhenti mendadak', [(s, min(f(s), f(.7))) for s in S if s < 4]),
+           ('Mulai lambat', [(s, 4.5 / (1 + math.exp(-(s - 1.3) * 3.2)) - 4.5 / (1 + math.exp(4.16))) for s in S])]
+    o = ''
+    for k in range(5):
+        ox, oy = 14 + (k % 3) * 210, 4 + (k // 3) * 150
+        X = lambda s: ox + 14 + s * 29; Y = lambda v: oy + 116 - v * 21
+        o += garis(X(0), Y(5), X(0), Y(0)) + garis(X(0), Y(0), X(6.2), Y(0))
+        o += jalur([(X(s), Y(f(s))) for s in S], T2, 1.3, '3 4')
+        o += jalur([(X(s), Y(v)) for s, v in pan[k][1]], D) if k < 4 else ''.join(jalur([(X(s), Y(f(s) * q)) for s in S], D) for q in (.86, .7, .55))
+        o += t(X(3.1), oy + 138, pan[k][0] if k < 4 else 'Usaha tidak konsisten', 12.5, 'middle', 700)
+    o += t(448, 196, 'Sumbu tegak: volume', 12, c=T2) + t(448, 216, 'Sumbu datar: waktu', 12, c=T2)
+    svg('galatvt', 640, 300, o, 'Lima kesalahan manuver pada kurva volume-waktu')
+_galatvt()
+
+
+def _svc():
+    o = ''
+    for k, (nm, sisa) in enumerate((('Normal', 0), ('Obstruksi dengan udara terperangkap', 1.1))):
+        ox = 14 + k * 318; Y = lambda v: 214 - v * 38
+        p = []; x = ox + 54
+        def tidal(x):
+            return [(x + i * .8, Y(2.1 + .25 - .25 * math.cos(i / 15 * 2 * math.pi))) for i in range(31)]
+        def lereng(x, a, b, lebar, e=0):
+            h = lambda u: (1 - math.cos(u * math.pi)) / 2 if not e else (1 - math.exp(-4 * u)) / (1 - math.exp(-4))
+            return [(x + lebar * i / 30, Y(a + (b - a) * h(i / 30))) for i in range(31)]
+        p += tidal(x) + lereng(x + 24, 2.1, 4.8, 18) + lereng(x + 42, 4.8, 0, 62) + lereng(x + 104, 0, 2.1, 14) + tidal(x + 118)
+        p += lereng(x + 142, 2.1, 4.8, 16) + lereng(x + 158, 4.8, sisa, 46 + 20 * k, 1)
+        if sisa: o += f'<rect x="{x+150}" y="{Y(sisa):.1f}" width="100" height="{sisa*38:.1f}" fill="var(--c-danger-soft)"/>' + t(x + 200, Y(.35), 'terperangkap', 11.5, 'middle', 700, D)
+        o += garis(ox + 44, Y(4.8), ox + 304, Y(4.8), BD, 1, '4 4') + garis(ox + 44, Y(0), ox + 304, Y(0), BD, 1, '4 4')
+        o += jalur(p)
+        o += garis(ox + 12, Y(4.8), ox + 12, Y(0), P, 4) + t(ox + 12, Y(4.8) - 8, 'SVC', 12, 'middle', 700)
+        o += garis(ox + 36, Y(4.8), ox + 36, Y(sisa), D if sisa else M, 4) + t(ox + 40, Y(4.8) - 8, 'FVC', 12, 'middle', 700)
+        o += t(x + 92, Y(4.8) - 8, 'lambat', 12, 'middle', c=T2) + t(x + 186, Y(4.8) - 8, 'paksa', 12, 'middle', c=T2) + t(ox + 160, 240, nm, 13, 'middle', 700)
+    svg('svc', 640, 252, o, 'Kapasitas vital lambat dan paksa pada paru normal dan obstruksi')
+_svc()
+
+
 def sat(p): return 100 / (23400 / (p ** 3 + 150 * p) + 1)
 
 

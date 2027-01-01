@@ -58,6 +58,37 @@ T: Perubahan volume menurut pola
 | FVC | Normal atau turun | Turun | Turun | Normal atau turun |
 Hiperinflasi berarti TLC di atas 120% prediksi. Air trapping berarti RV dan RV/TLC meningkat. Keduanya sering muncul bersama pada emfisema, sedangkan asma dapat menunjukkan air trapping dengan TLC normal.
 ? FVC 62%, TLC 96%, RV 165%. Apakah ini restriksi? || Tidak. TLC normal menyingkirkan restriksi. FVC turun karena RV membesar, yaitu udara terperangkap.
+## s6 | Kapasitas vital lambat dan parameter aliran
+Kapasitas vital dapat diukur dengan dua cara. Pada kapasitas vital lambat (SVC), pasien menghembuskan udara perlahan sampai habis. Pada FVC, udara dihembuskan sekuat dan secepat mungkin.
+fig: svc | Kapasitas vital lambat dan paksa. | Pada paru normal kedua nilainya hampir sama. Pada obstruksi, sebagian udara terperangkap saat ekspirasi paksa sehingga FVC lebih kecil.
+Ekspirasi paksa menaikkan tekanan di sekitar jalan napas kecil. Pada paru normal, daya lenting menjaga jalan napas tetap terbuka. Pada emfisema, jalan napas itu menutup sebelum udara habis. Selisih SVC dan FVC memberi petunjuk awal adanya air trapping bila pletismografi tidak tersedia.
+T: Parameter aliran dan waktu
+| Parameter | Arti | Dipakai untuk |
+| FEF25 | Aliran saat 25% FVC sudah keluar | Bagian awal, masih dipengaruhi usaha dan jalan napas besar |
+| FEF50 | Aliran saat 50% FVC sudah keluar | Bagian tengah; dibandingkan dengan FIF50 untuk mencari sumbatan jalan napas besar |
+| FEF75 | Aliran saat 75% FVC sudah keluar | Bagian akhir, menggambarkan jalan napas kecil |
+| FEF25-75 (MMEF) | Aliran rata-rata antara 25% dan 75% FVC | Jalan napas kecil; nilainya berubah bila FVC berubah |
+| FET | Lama ekspirasi paksa dalam detik | Memanjang pada obstruksi, terlalu pendek pada manuver yang berhenti dini |
+| PIF | Aliran inspirasi tertinggi | Turun pada sumbatan di leher, sumbatan tetap, dan kelemahan otot inspirasi |
+| FIF50 | Aliran inspirasi pada pertengahan kapasitas vital | Pembanding FEF50 |
+Angka pada FEF menunjukkan bagian FVC yang sudah keluar. FEF75 berarti tersisa 25% FVC di paru, sehingga nilainya paling kecil di antara ketiganya.
+? FVC 2,6 L dan SVC 3,2 L pada pasien PPOK. Apa artinya? || Selisih 0,6 L menunjukkan udara terperangkap saat ekspirasi paksa. Rasio FEV1/FVC dapat tampak lebih baik daripada keadaan sebenarnya, sehingga FEV1/SVC lebih peka untuk menemukan obstruksi.
+
+## s7 | Arti kenaikan dan penurunan setiap indikator
+T: Membaca satu indikator
+| Indikator | Turun pada | Naik pada |
+| FVC | Restriksi; obstruksi dengan air trapping; inspirasi atau ekspirasi tidak penuh | Orang bertubuh tinggi, atlet, akromegali |
+| FEV1 | Obstruksi; restriksi mengikuti FVC; usaha kurang | Respons bronkodilator |
+| FEV1/FVC | Obstruksi | Restriksi parenkim seperti ILD; ekspirasi berhenti dini |
+| FEF25-75 | Obstruksi, kadang lebih awal daripada FEV1; juga turun saat FVC kecil | Dapat relatif tinggi terhadap volumenya pada fibrosis |
+| PEF | Obstruksi, sumbatan jalan napas besar, kelemahan otot, usaha kurang | Fibrosis ringan dapat normal atau tinggi |
+| PIF | Sumbatan ekstratoraks variabel, sumbatan tetap, otot inspirasi lemah | Tidak bermakna klinis |
+| FET | Ekspirasi berhenti dini, restriksi | Obstruksi |
+| MVV | Obstruksi, kelemahan otot, sumbatan jalan napas besar, usaha kurang | Tidak bermakna klinis |
+FEF25-75 sering disebut penanda awal kelainan jalan napas kecil. Variasinya besar, sehingga FEF25-75 yang turun sendirian dengan FEV1/FVC, FEV1, dan FVC normal belum cukup untuk menegakkan obstruksi.
+!box exam|Arah aliran menentukan letak sumbatan
+PIF turun pada sumbatan variabel di luar toraks. PEF dan FEF50 turun pada sumbatan variabel di dalam toraks. Keduanya turun pada sumbatan tetap.
+!end
 ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
 ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
 ref: Hall JE, Hall ME. Guyton and Hall Textbook of Medical Physiology. 14th ed. Philadelphia: Elsevier; 2021.

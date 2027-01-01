@@ -9,14 +9,19 @@ g2 | Volume | VC | IRV + TV + ERV
 g2 | Batas | LLN | Persentil ke-5 atau z-score -1,645
 g2 | Pola | Obstruksi | RV dan FRC naik; rasio FEV1/FVC turun
 g2 | Pola | Restriksi | TLC turun; rasio normal atau naik
+g2 | Volume | SVC lebih besar dari FVC | Udara terperangkap saat ekspirasi paksa, khas pada obstruksi
+g2 | Aliran | FEF75 | Aliran saat 75% FVC sudah keluar; menggambarkan jalan napas kecil
+g2 | Aliran | PIF turun | Sumbatan ekstratoraks variabel, sumbatan tetap, atau otot inspirasi lemah
 g3 | Persiapan | Jeda salbutamol sebelum spirometri | 4 jam
 g3 | Posisi | Posisi uji yang dianjurkan | Duduk tegak, kaki menapak, klip hidung
 g3 | APE | Zona hijau, kuning, merah | 80-100%, 50-79%, di bawah 50% nilai terbaik
 g3 | Alat | Batas kalibrasi semprit 3 L | Toleransi 3%
+g3 | Komplikasi | Nyeri dada dan sesak mendadak setelah manuver | Hentikan uji dan cari pneumotoraks atau iskemia
 g4 | Kelayakan | Batas BEV | 5% FVC atau 0,100 L, dipilih yang lebih besar
 g4 | Kelayakan | Keterulangan dewasa | Selisih dua FVC dan dua FEV1 terbesar 0,150 L atau kurang
 g4 | Mutu | Jumlah manuver | Minimal 3 yang layak, umumnya paling banyak 8
 g4 | Kesalahan | Kurva mendatar tiba-tiba sebelum 6 detik | Penghentian dini atau penutupan glotis
+g4 | Kesalahan | Kurva volume-waktu mendatar tajam tanpa lengkungan | Ekspirasi berhenti mendadak; FVC dan rasio tidak dapat dipercaya
 g5 | Urutan | Tiga angka pertama | FEV1/FVC, FVC, lalu FEV1
 g5 | Obstruksi | Bentuk kurva | Cekung pada sisi ekspirasi
 g5 | Restriksi | Bentuk kurva | Kecil, tinggi, dan sempit
@@ -24,12 +29,17 @@ g5 | Campuran | Syarat | Rasio dan TLC di bawah LLN
 g5 | Jalan napas besar | Ekstratoraks variabel | Kurva inspirasi mendatar
 g5 | Jalan napas besar | Intratoraks variabel | Kurva ekspirasi mendatar
 g5 | Jalan napas besar | Obstruksi menetap | Kedua kurva mendatar
+g5 | Kurva | Luas kurva aliran-volume berkurang | Ada keterbatasan ventilasi; lanjutkan dengan menilai lebar dan bentuknya
+g5 | Derajat | Derajat restriksi dari TLC | Ringan 70-79%, sedang 60-69%, berat di bawah 60%
+g5 | Algoritma | Rasio, FVC, dan TLC normal; DLCO turun | Pikirkan penyakit vaskular paru
 g6 | Bronkodilator | Kriteria 2005 | Naik 12% dan 200 mL
 g6 | Bronkodilator | Kriteria 2022 | Naik lebih dari 10% nilai prediksi
 g6 | Metakolin | PC20 normal | Di atas 16 mg/mL
 g6 | Latihan | Positif | FEV1 turun 10% atau lebih
 g6 | FeNO | Nilai tinggi pada dewasa | Di atas 50 ppb
 g6 | MVV | Perkiraan | 40 x FEV1
+g6 | MVV | MVV jauh di atas 40 x FEV1 | Tiupan FEV1 kurang maksimal, atau obstruksi berat
+g6 | MVV | Cara menghitung | Volume 12 detik dikali 5, dalam L/menit
 g7 | Metode | Alat terbaik untuk TLC pada bula | Pletismografi tubuh
 g7 | DLCO | Hubungan dasar | DLCO = KCO x VA
 g7 | DLCO | Derajat berat | Di bawah 40% prediksi
@@ -47,9 +57,11 @@ g9 | Reseksi | FEV1 aman untuk pneumonektomi | Di atas 2 L atau di atas 80%
 g9 | Reseksi | FEV1 aman untuk lobektomi | Di atas 1,5 L
 g9 | Reseksi | Rumus ppoFEV1 | FEV1 x (19 - segmen diangkat) / 19
 g9 | Reseksi | VO2 puncak risiko sangat tinggi | Di bawah 10 mL/kg/menit
+g9 | Prabedah | Kriteria klasik risiko sangat tinggi | VC di bawah 1 L, FEV1 di bawah 500 mL, MVV di bawah 50% prediksi
 g10 | Pola | FVC dan FEV1 turun, rasio normal, TLC dan DLCO turun | Restriksi parenkim, misalnya ILD
 g10 | Pola | TLC turun, KCO naik, MIP turun | Kelemahan otot napas
 g10 | Pola | Rasio turun, TLC naik, DLCO turun | Emfisema
+g10 | Mutu | Rasio 93% dengan FET 2,4 detik | Curigai ekspirasi berhenti dini sebelum menyebut restriksi
 g11 | Gas darah | PAO2 pada permukaan laut | FiO2 x 713 - PaCO2/0,8
 g11 | Gas darah | PaO2 60 mmHg | SaO2 sekitar 90%
 g11 | Gas darah | P50 | 27 mmHg

@@ -12,6 +12,7 @@ T: Kriteria respons bermakna
 | ERS/ATS 2022 | (sesudah - sebelum) / prediksi x 100 | FEV1 atau FVC naik lebih dari 10% nilai prediksi |
 | APE | (sesudah - sebelum) / sebelum x 100 | 20% atau lebih |
 Kriteria 2005 memberi respons positif lebih sering pada pasien dengan FEV1 awal yang sangat rendah, karena 12% dari angka kecil mudah tercapai. Kriteria 2022 membagi dengan nilai prediksi sehingga pengaruh nilai awal, tinggi, dan jenis kelamin lebih kecil.
+Pada kriteria 2005, kenaikan 12% dan 200 mL harus terjadi pada parameter yang sama. FEV1 naik 13% sebesar 150 mL disertai FVC naik 210 mL sebesar 6% belum memenuhi syarat. Sebagian algoritma lama juga menerima kenaikan FEF25-75 sebesar 15-25%. Ukuran itu tidak dipakai lagi dalam kriteria 2005 dan 2022 karena FEF25-75 bervariasi besar dan berubah bila FVC berubah.
 T: Tiga contoh hitungan dengan kriteria 2005
 | Sebelum | Sesudah | Perubahan | Kesimpulan |
 | 1.740 mL | 2.040 mL | 300 mL, 17% | Bermakna |
@@ -82,12 +83,19 @@ Merokok menurunkan FeNO, sedangkan rinitis alergi dan infeksi virus menaikkannya
 
 ## s6 | Ventilasi maksimal (MVV)
 Pasien bernapas secepat dan sedalam mungkin selama 12 detik, lalu volumenya dikali 5. Nilainya kira-kira 40 x FEV1, dengan batas bawah sekitar 30 x FEV1.
+1. Pasien duduk tegak dengan klip hidung dan corong yang rapat.
+2. Minta pasien bernapas biasa beberapa kali sampai garis dasar stabil.
+3. Minta pasien bernapas dalam dan cepat. Volume setiap napas lebih besar dari volume tidal tetapi lebih kecil dari kapasitas vital.
+4. Beri semangat selama 12 detik, lalu minta pasien bernapas biasa.
+5. Istirahatkan pasien sampai pusingnya hilang, kemudian ulangi. Laporkan nilai terbesar dalam L/menit.
+Contoh: volume yang terkumpul dalam 12 detik sebesar 22 L, sehingga MVV = 22 x 5 = 110 L/menit.
 T: MVV yang rendah tidak sebanding dengan FEV1
 | Kemungkinan | Petunjuk |
 | Usaha kurang | Volume atau irama napas tidak teratur |
 | Kelemahan otot napas | MIP dan MEP turun |
 | Obstruksi jalan napas besar | Kurva aliran-volume mendatar |
 Contoh: FEV1 2,0 L dan MVV 42 L/menit. Perkiraan 2,0 x 40 = 80 L/menit dengan batas bawah 60 L/menit. MVV 42 terlalu rendah, sehingga periksa otot napas dan jalan napas besar.
+MVV yang jauh lebih besar dari 40 x FEV1 biasanya berarti tiupan FEV1 kurang maksimal. Pada obstruksi berat, MVV juga dapat melebihi perkiraan sehingga rumus ini kurang tepat.
 MVV juga dipakai untuk menghitung cadangan ventilasi pada [[g8-s4|uji latih kardiopulmonal]].
 ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
 ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.

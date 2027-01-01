@@ -8,7 +8,7 @@ Modul belajar respirasi untuk residen Kedokteran Fisik dan Rehabilitasi. Buka `B
 | Gas darah, asam basa, dan elektrolit | 11-16 |
 | PPOK, terapi inhalasi, tuberkulosis, dan zat toksik | 17-24 |
 
-Isi lain: 69 soal, 131 flashcard, 10 kasus bertahap, dan 19 kalkulator.
+Isi lain: 75 soal, 143 flashcard, 10 kasus bertahap, dan 19 kalkulator.
 
 ## Memasang di Android
 

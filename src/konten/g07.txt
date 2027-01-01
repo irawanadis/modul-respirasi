@@ -81,6 +81,13 @@ T: Pola uji faal paru pada penyakit yang sering
 | DLCO | Normal | Turun | Turun | Turun ringan | Turun |
 | VA | Normal | Normal | Turun | Turun | Normal |
 | KCO | Normal atau naik | Turun | Turun | Naik | Turun |
+T: Ciri tambahan pada setiap penyakit
+| Penyakit | Kurva aliran-volume | Uji lain |
+| Asma | Cekung saat bergejala, dapat normal di luar serangan | Reversibel, FeNO naik pada tipe eosinofilik, uji provokasi hampir selalu positif |
+| PPOK | Cekung, aliran jatuh tajam setelah puncak pada emfisema lanjut | Reversibilitas tidak ada atau tidak penuh, resistansi jalan napas naik, gagal napas tipe 1 atau 2 pada tahap lanjut |
+| ILD | Bentuk normal dengan ukuran kecil | Gradien A-a naik, PaO2 awalnya dapat normal, desaturasi saat latihan |
+| Kelemahan otot napas | Kecil, PEF rendah | MIP dan MEP turun, FVC turun saat berbaring |
+| Hipertensi arteri pulmonal | Normal | DLCO turun sendirian, VE/VCO2 naik pada CPET |
 Lima langkah untuk menggabungkannya:
 1. Rasio FEV1/FVC menentukan ada tidaknya obstruksi.
 2. FVC menentukan perlu tidaknya mencari restriksi.

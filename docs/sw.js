@@ -1,4 +1,4 @@
-const AWALAN = 'respirasi-', CACHE = AWALAN + '33b5ab2bef8d';
+const AWALAN = 'respirasi-', CACHE = AWALAN + 'a95f340a9de6';
 const ISI = ['./', 'manifest.webmanifest', 'ikon-192.png', 'ikon-512.png', 'ikon-maskable-512.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();

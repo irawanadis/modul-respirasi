@@ -64,6 +64,26 @@ Rasio FEV1/FVC di atas 95% pada dewasa hampir selalu perlu dicurigai sebagai eks
 !end
 Hasil yang tidak sempurna kadang masih memberi informasi. FVC di atas LLN pada manuver yang berhenti dini sudah cukup untuk menyingkirkan restriksi, tetapi rasionya tidak boleh dipakai untuk menyingkirkan obstruksi.
 ? Kurva volume-waktu naik terus dengan kemiringan tetap dan tidak pernah mendatar. FVC 109%, rasio 69%. Apa yang diperiksa lebih dulu? || Titik nol sensor. Kenaikan dengan kemiringan tetap menunjukkan kesalahan titik nol positif. Hapus kurva, nolkan sensor tanpa aliran udara, lalu ulangi.
+## s5 | Mengenali kesalahan dari kurva volume-waktu
+Kurva volume-waktu menunjukkan akhir ekspirasi lebih jelas daripada kurva aliran-volume. Kurva aliran-volume lebih baik untuk menilai awal tiupan dan batuk. Baca keduanya bersama.
+fig: galatvt | Lima kesalahan pada kurva volume-waktu. | Garis putus menunjukkan manuver baik dan garis merah menunjukkan manuver yang salah.
+T: Ciri pada kurva volume-waktu
+| Kesalahan | Bentuk | Angka yang tidak dapat dipercaya |
+| Batuk | Garis naik bergerigi | FEV1 bila batuk pada detik pertama |
+| Usaha berubah-ubah | Garis naik landai, lalu curam lagi | FEV1 dan rasio |
+| Berhenti mendadak | Garis mendatar tajam tanpa lengkungan | FVC dan rasio |
+| Mulai lambat | Awal garis berbentuk huruf S | FEV1 |
+| Usaha tidak konsisten | Beberapa kurva dengan tinggi berbeda | Semua nilai, karena manuver maksimal belum pasti tercapai |
+
+### Layak tetapi tidak berulang
+Manuver dapat layak satu per satu, tetapi hasilnya tidak berdekatan.
+T: Dua sesi dengan tiga manuver layak
+| Manuver | Sesi 1: FVC | Sesi 1: FEV1 | Sesi 2: FVC | Sesi 2: FEV1 |
+| 1 | 4,62 L | 3,58 L | 3,84 L | 3,10 L |
+| 2 | 4,57 L | 3,55 L | 3,46 L | 2,78 L |
+| 3 | 4,54 L | 3,51 L | 3,15 L | 2,56 L |
+| Selisih dua terbesar | 0,05 L | 0,03 L | 0,38 L | 0,32 L |
+Sesi 1 berderajat A. Pada sesi 2, nilai turun setiap kali tiupan diulang. Penyebabnya kelelahan, inspirasi yang makin dangkal, atau bronkospasme yang dipicu manuver. Istirahatkan pasien, dengarkan paru, lalu ulangi sampai paling banyak 8 manuver.
 ref: Beeckman-Wagner LF, Freeland D. Spirometry Quality Assurance: Common Errors and Their Impact on Test Results. DHHS (NIOSH) Publication No. 2012-116. Cincinnati: NIOSH; 2012.
 ref: Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS/ERS technical statement. Am J Respir Crit Care Med 2019;200(8):e70-e88. doi:10.1164/rccm.201908-1590ST
 ref: Miller MR, Hankinson J, Brusasco V, et al. Standardisation of spirometry. Eur Respir J 2005;26:319-338. doi:10.1183/09031936.05.00034805
