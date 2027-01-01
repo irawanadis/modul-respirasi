@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Rakit src/ menjadi satu berkas Belajar_Respirasi_Interaktif.html."""
-import glob, html, json, re, sys
+"""Rakit src/ menjadi Belajar_Respirasi_Interaktif.html dan aplikasi web (PWA) di docs/."""
+import glob, hashlib, html, json, re, shutil, sys
 from pathlib import Path
 ROOT = Path(__file__).parent
 SRC = ROOT / 'src'
@@ -167,6 +167,17 @@ def kasus():
     return out
 
 
+def pwa(page):
+    kepala = '<link rel="manifest" href="manifest.webmanifest">\n<meta name="theme-color" content="#1f4e86">\n<link rel="apple-touch-icon" href="ikon-192.png">\n</head>'
+    page = page.replace('</head>', kepala, 1).replace('</body>\n</html>', "<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>\n</body>\n</html>")
+    docs = ROOT / 'docs'
+    docs.mkdir(exist_ok=True)
+    for f in (SRC / 'pwa').iterdir(): shutil.copy(f, docs / f.name)
+    (docs / 'index.html').write_text(page, encoding='utf-8')
+    sidik = hashlib.sha256(b''.join(f.read_bytes() for f in sorted(docs.iterdir()) if f.name != 'sw.js')).hexdigest()[:12]
+    (docs / 'sw.js').write_text((SRC / 'pwa/sw.js').read_text(encoding='utf-8').replace('VERSI', sidik), encoding='utf-8')
+
+
 def main():
     mods = bab(); q = kuis(); k = kartu(); ks = kasus()
     mid = {m['id'] for m in mods}; sid = {s['id'] for m in mods for s in m['sections']}
@@ -210,6 +221,7 @@ def main():
 </html>
 '''
     (ROOT / 'Belajar_Respirasi_Interaktif.html').write_text(page, encoding='utf-8')
+    pwa(page)
     kata = sum(len(s['text'].split()) for m in mods for s in m['sections'])
     print(f'{len(mods)} bab, {len(sid)} seksi, {kata} kata, {len(q)} soal, {len(k)} kartu, {len(ks)} kasus, {len(viz)} kalkulator, {len(page)//1024} KB')
 
