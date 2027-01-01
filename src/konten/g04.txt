@@ -1,0 +1,70 @@
+# g4 | A | Mutu manuver dan kesalahan spirometri | Menilai kelayakan dan keterulangan manuver serta mengenali 12 kesalahan teknis beserta dampaknya pada interpretasi.
+
+## s1 | Kelayakan satu manuver
+Periksa bentuk kurva sebelum angka. Manuver yang layak memiliki awal, tengah, dan akhir yang baik.
+T: Syarat manuver layak menurut ATS/ERS 2019
+| Bagian | Syarat | Dipakai untuk |
+| Awal | Volume ekstrapolasi belakang (BEV) paling besar 5% FVC atau 0,100 L, pilih yang lebih besar | FEV1 dan FVC |
+| Detik pertama | Tidak ada batuk dan glotis tidak menutup | FEV1 |
+| Seluruh manuver | Tidak ada kebocoran, sumbatan corong, atau salah titik nol | FEV1 dan FVC |
+| Akhir | Salah satu: plateau (volume berubah kurang dari 0,025 L dalam 1 detik), waktu ekspirasi 15 detik, atau FVC setara nilai terbesar sebelumnya | FVC |
+| Inspirasi akhir | Volume inspirasi ulang tidak melebihi FVC lebih dari 0,100 L atau 5% | Memastikan inspirasi awal penuh |
+Kriteria tahun 2005 memakai BEV 0,15 L dan lama ekspirasi 6 detik. Lama ekspirasi 6 detik tidak lagi menjadi syarat. Orang muda sehat dapat mencapai plateau dalam 3-5 detik, sedangkan pasien PPOK dapat membutuhkan lebih dari 10 detik.
+
+## s2 | Keterulangan dan mutu sesi
+T: Keterulangan dua nilai terbesar
+| Kelompok | Selisih FEV1 dan FVC yang diterima |
+| Usia di atas 6 tahun | 0,150 L atau kurang |
+| Usia 6 tahun atau kurang | 0,100 L atau 10% nilai tertinggi, pilih yang lebih besar |
+| FVC 1 L atau kurang | 0,100 L menurut ATS/ERS 2005 |
+| Panduan Indonesia | Kurang dari 5% atau 100 mL |
+Contoh: FVC 4,81, 4,74, dan 4,87 L. Dua nilai terbesar 4,87 dan 4,81 berselisih 0,06 L sehingga memenuhi syarat. FEV1 4,14 dan 4,09 L berselisih 0,05 L dan juga memenuhi syarat.
+T: Derajat mutu sesi untuk FEV1 atau FVC (dewasa)
+| Derajat | Manuver layak | Selisih dua terbesar |
+| A | 3 atau lebih | 0,150 L atau kurang |
+| B | 2 | 0,150 L atau kurang |
+| C | 2 atau lebih | 0,200 L atau kurang |
+| D | 2 atau lebih | 0,250 L atau kurang |
+| E | 2 atau lebih dengan selisih lebih dari 0,250 L, atau hanya 1 | Tidak memenuhi |
+| U | 0 layak, tetapi ada yang masih dapat dipakai | Tidak memenuhi |
+| F | 0 | Tidak memenuhi |
+Nilai yang dilaporkan adalah FVC terbesar dan FEV1 terbesar dari manuver yang layak, walaupun berasal dari manuver berbeda. Parameter aliran diambil dari manuver dengan jumlah FEV1 dan FVC terbesar.
+
+## s3 | Dua belas kesalahan manuver
+fig: galat | Bentuk kurva pada kesalahan yang sering. | Garis putus menunjukkan manuver baik dan garis merah menunjukkan manuver yang salah.
+T: Kesalahan, ciri, dampak, dan perbaikan
+| Kesalahan | Ciri kurva | Dampak pada hasil | Dapat menyerupai | Perbaikan |
+| 1. Inspirasi kurang | Bentuk sama, ukuran lebih kecil | FVC dan FEV1 turun | Restriksi | Isi paru sampai penuh |
+| 2. Ragu di awal | Puncak bergeser ke kanan, BEV besar | FEV1 palsu, sering naik | Hasil normal palsu | Tiup segera |
+| 3. Tiupan awal lemah | PEF rendah, puncak tumpul | FEV1 dan rasio turun | Obstruksi | Tiup lebih keras |
+| 4. Batuk pada detik pertama | Lekukan tajam | FEV1 tidak akurat | Obstruksi | Minum air, istirahat |
+| 5. Berhenti dini | Tidak ada plateau, aliran jatuh ke nol | FVC turun, rasio naik | Restriksi; obstruksi terlewat | Terus meniup |
+| 6. Usaha tidak rata | Cekungan lebar di kurva | FEV1, rasio, dan PEF turun | Obstruksi | Satu tiupan keras dan terus |
+| 7. Glotis menutup atau napas ditahan | Garis volume mendatar mendadak | FVC turun, rasio naik | Restriksi; obstruksi terlewat | Jangan menahan napas |
+| 8. Corong tersumbat sebagian | Puncak rendah dan datar | FEV1, rasio, dan PEF turun | Obstruksi jalan napas atas | Lidah di bawah corong, perbaiki gigi palsu |
+| 9. Kebocoran | Kurva volume turun setelah plateau | FVC turun, rasio naik | Restriksi; obstruksi terlewat | Rapatkan bibir, periksa selang |
+| 10. Napas tambahan | Anak tangga pada plateau, kurva kecil di akhir | FVC naik, rasio turun | Obstruksi | Klip hidung, bibir rapat |
+| 11. Titik nol terlalu positif | Volume naik terus tanpa plateau | FVC naik lebih besar daripada FEV1, rasio turun | Obstruksi | Nolkan sensor tanpa aliran |
+| 12. Titik nol terlalu negatif | Volume turun perlahan atau berakhir mendadak | FVC turun lebih besar daripada FEV1, rasio naik | Restriksi; obstruksi terlewat | Nolkan sensor tanpa aliran |
+
+## s4 | Contoh besar perubahan
+Contoh berikut menunjukkan manuver baik dan manuver salah pada orang yang sama.
+T: Pengaruh kesalahan terhadap angka
+| Kesalahan | Parameter | Manuver baik | Manuver salah |
+| Inspirasi kurang | FVC | 4,90 L (96%) | 4,18 L (82%) |
+| Ragu di awal | Volume ekstrapolasi | 0,12 L (2,5%) | 0,55 L (11,5%) |
+| Tiupan lemah | FEV1; PEF | 4,08 L; 12,6 L/detik | 3,36 L; 4,1 L/detik |
+| Berhenti dini | FVC; rasio | 4,54 L; 86% | 3,81 L; 98% |
+| Corong tersumbat | FEV1; rasio | 4,08 L; 87% | 3,09 L; 68% |
+| Napas tambahan | FVC; rasio | 4,43 L; 88% | 5,55 L; 69% |
+| Titik nol positif | FVC; rasio | 4,41 L; 88% | 5,68 L; 69% |
+| Titik nol negatif | FVC; rasio | 4,41 L; 88% | 3,81 L; 95% |
+!box exam|Dua petunjuk cepat
+Rasio FEV1/FVC di atas 95% pada dewasa hampir selalu perlu dicurigai sebagai ekspirasi yang belum selesai. PEF rendah dengan FEV1 normal biasanya berasal dari usaha awal yang lemah.
+!end
+Hasil yang tidak sempurna kadang masih memberi informasi. FVC di atas LLN pada manuver yang berhenti dini sudah cukup untuk menyingkirkan restriksi, tetapi rasionya tidak boleh dipakai untuk menyingkirkan obstruksi.
+? Kurva volume-waktu naik terus dengan kemiringan tetap dan tidak pernah mendatar. FVC 109%, rasio 69%. Apa yang diperiksa lebih dulu? || Titik nol sensor. Kenaikan dengan kemiringan tetap menunjukkan kesalahan titik nol positif. Hapus kurva, nolkan sensor tanpa aliran udara, lalu ulangi.
+ref: Beeckman-Wagner LF, Freeland D. Spirometry Quality Assurance: Common Errors and Their Impact on Test Results. DHHS (NIOSH) Publication No. 2012-116. Cincinnati: NIOSH; 2012.
+ref: Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS/ERS technical statement. Am J Respir Crit Care Med 2019;200(8):e70-e88. doi:10.1164/rccm.201908-1590ST
+ref: Miller MR, Hankinson J, Brusasco V, et al. Standardisation of spirometry. Eur Respir J 2005;26:319-338. doi:10.1183/09031936.05.00034805
+ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.

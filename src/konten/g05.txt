@@ -1,0 +1,94 @@
+# g5 | A | Membaca spirometri | Menafsirkan spirometri secara berurutan, membedakan obstruksi, restriksi, pola campuran, dan sumbatan jalan napas besar, lalu menentukan derajatnya.
+
+## s1 | Urutan membaca
+1. Pastikan identitas, usia, tinggi, jenis kelamin, dan persamaan prediksi benar.
+2. Periksa mutu manuver dan keterulangan.
+3. Lihat bentuk kurva aliran-volume dan volume-waktu.
+4. Baca rasio FEV1/FVC untuk mencari obstruksi.
+5. Baca FVC untuk mencari kemungkinan restriksi.
+6. Tentukan derajat dengan FEV1.
+7. Baca respons bronkodilator.
+8. Lengkapi dengan TLC, RV, dan DLCO bila polanya belum jelas.
+9. Bandingkan dengan hasil lama dan keadaan klinis.
+fig: algo | Alur membaca spirometri. | TLC diperlukan untuk memastikan restriksi dan pola campuran.
+Coba alur ini dengan angka pasien di [[viz:spiro|kalkulator interpretasi spirometri]].
+
+## s2 | Bentuk kurva normal
+fig: fvnormal | Kurva normal. | Kiri: aliran terhadap volume. Kanan: volume terhadap waktu.
+Pada kurva aliran-volume, aliran ekspirasi naik cepat sampai PEF sebelum 15% FVC keluar, lalu turun hampir lurus sampai RV. Inspirasi berbentuk setengah lingkaran. Aliran setelah PEF tidak bertambah walaupun pasien meniup lebih kuat, karena jalan napas tertekan dari luar. Bagian ini mencerminkan keadaan paru, sedangkan PEF mencerminkan usaha dan jalan napas besar.
+Pada kurva volume-waktu, sebagian besar udara keluar pada detik pertama. FEV1/FVC dewasa muda sekitar 80%, lalu turun bersama usia.
+Varian normal: pada orang muda kadang terlihat tonjolan ("knee") di tengah kurva ekspirasi dengan PEF tetap baik. Bentuk ini berasal dari trakea dan tidak menunjukkan obstruksi.
+
+## s3 | Gangguan obstruktif
+Obstruksi ditandai rasio FEV1/FVC di bawah LLN, atau di bawah 0,70 setelah bronkodilator menurut GOLD. Udara keluar lebih lambat karena penyempitan jalan napas, hilangnya daya lenting, atau sekret.
+- Kurva ekspirasi cekung ke bawah dan PEF turun.
+- FVC dapat ikut turun karena udara terperangkap.
+- Kurva volume-waktu naik landai dan plateau terlambat.
+fig: vt | Kurva volume-waktu. | Titik menandai volume pada detik pertama.
+T: Penyebab obstruksi dan petunjuknya
+| Penyakit | Petunjuk tambahan |
+| Asma | Reversibel, DLCO normal atau naik, hasil dapat normal di luar serangan |
+| Emfisema | TLC dan RV naik, DLCO turun |
+| Bronkitis kronik | Batuk berdahak 3 bulan per tahun selama 2 tahun berturut-turut, DLCO normal |
+| Bronkiektasis | Sputum banyak, sering disertai FVC turun |
+| Bronkiolitis obliterans | Obstruksi menetap setelah transplantasi, infeksi, atau inhalasi zat toksik |
+Rasio batas dengan FEV1 normal belum tentu penyakit. Pada orang bugar dengan paru besar, FVC dapat sangat besar sehingga rasionya rendah (varian fisiologis).
+
+## s4 | Gangguan restriktif
+Restriksi berarti TLC di bawah LLN. Spirometri hanya memberi dugaan: FVC turun dengan rasio normal atau tinggi. Sekitar setengah pasien dengan pola spirometri ini ternyata memiliki TLC normal.
+T: Kelompok penyebab restriksi
+| Kelompok | Contoh | DLCO |
+| Parenkim | Fibrosis paru idiopatik, sarkoidosis, asbestosis, pneumonia luas, reseksi paru | Turun |
+| Pleura | Efusi, penebalan pleura, pneumotoraks | Normal atau sedikit turun; KCO naik |
+| Dinding dada | Kifoskoliosis, ankylosing spondylitis, obesitas berat | Normal atau sedikit turun; KCO naik |
+| Otot dan saraf | ALS, Guillain-Barré, miastenia, distrofi otot, paralisis diafragma, cedera medula spinalis | Normal atau sedikit turun; KCO naik |
+| Abdomen | Asites, kehamilan lanjut | Normal |
+Kurva aliran-volume tampak tinggi dan sempit. Aliran relatif besar untuk volumenya karena daya lenting paru kuat. Pada kelemahan otot, kurvanya kecil dengan PEF rendah.
+
+## s5 | Pola campuran dan nonspesifik
+- Campuran: FEV1/FVC di bawah LLN dan TLC di bawah LLN. Contohnya PPOK dengan fibrosis, sarkoidosis, atau PPOK setelah reseksi paru.
+- Dugaan campuran dari spirometri saja (rasio dan FVC sama-sama turun) paling sering disebabkan oleh air trapping. Pastikan dengan TLC.
+- Nonspesifik: FEV1 dan FVC turun, rasio dan TLC normal. Kemungkinannya asma, obesitas, usaha kurang, atau kelemahan otot. Ulangi setelah bronkodilator. Sekitar sepertiga kasus kelak berubah menjadi obstruksi atau restriksi.
+- PRISm: FEV1 di bawah 80% prediksi dengan rasio 0,70 atau lebih setelah bronkodilator. Kelompok ini sebagian berkembang menjadi PPOK.
+T: Ringkasan pola
+| Pola | FEV1 | FVC | FEV1/FVC | TLC |
+| Normal | Normal | Normal | Normal | Normal |
+| Obstruksi | Turun | Normal atau turun | Turun | Normal atau naik |
+| Restriksi | Turun | Turun | Normal atau naik | Turun |
+| Campuran | Turun | Turun | Turun | Turun |
+| Nonspesifik | Turun | Turun | Normal | Normal |
+
+## s6 | Derajat gangguan
+T: Beberapa sistem derajat yang masih dipakai
+| Derajat | Pneumobile: obstruksi, FEV1 | Pneumobile: restriksi, FVC | ATS/ERS 2005, FEV1 | GOLD, FEV1 pascabronkodilator |
+| Ringan | Di atas 80% | 70-79% | 70% atau lebih | 80% atau lebih (GOLD 1) |
+| Sedang | 50-80% | 60-69% | 60-69% | 50-79% (GOLD 2) |
+| Sedang-berat | Tidak ada | 50-59% | 50-59% | Tidak ada |
+| Berat | 30-50% | 35-49% | 35-49% | 30-49% (GOLD 3) |
+| Sangat berat | Di bawah 30% | Di bawah 35% | Di bawah 35% | Di bawah 30% (GOLD 4) |
+ERS/ATS 2022 mengganti persen prediksi dengan z-score: ringan -1,65 sampai -2,5; sedang di bawah -2,5 sampai -4,0; berat di bawah -4,0. Cantumkan nama sistem yang dipakai dalam laporan karena satu nilai dapat masuk derajat berbeda. FEV1 sebesar 55% adalah sedang menurut GOLD dan sedang-berat menurut ATS/ERS 2005.
+GOLD hanya berlaku untuk PPOK yang rasio pascabronkodilatornya di bawah 0,70.
+
+## s7 | Obstruksi jalan napas besar
+Sumbatan di laring atau trakea dikenali dari bagian kurva yang mendatar. Angka spirometri sering tampak normal atau menyerupai asma.
+fig: fvpola | Enam pola kurva aliran-volume. | Garis putus menunjukkan kurva normal.
+T: Tiga jenis obstruksi jalan napas besar
+| Jenis | Kurva yang datar | FEF50/FIF50 | Penyebab |
+| Ekstratoraks variabel | Inspirasi | Lebih dari 1, sekitar 2,5 | Paralisis pita suara, disfungsi pita suara, stenosis subglotis yang lentur, goiter |
+| Intratoraks variabel | Ekspirasi | Kurang dari 1, sekitar 0,3 | Trakeomalasia, tumor trakea bawah, polikondritis relaps, granulomatosis dengan poliangiitis |
+| Tetap | Keduanya | Sekitar 1 | Stenosis trakea pascaintubasi, striktur, tumor yang kaku |
+Dasarnya adalah tekanan di luar trakea. Di leher, tekanan dalam trakea saat inspirasi lebih rendah daripada tekanan atmosfer sehingga trakea yang lentur terisap menutup. Di dalam toraks, tekanan pleura positif saat ekspirasi menekan trakea.
+!box clin|Kapan mencurigainya
+Curigai pada stridor, mengi yang tidak membaik dengan bronkodilator, riwayat intubasi lama, trakeostomi, atau sesak setelah operasi tiroid. Pasien rehabilitasi pascastroke dan cedera kepala termasuk kelompok berisiko.
+!end
+? Wanita 43 tahun sesak dan mengi 3 minggu, FEV1 17% prediksi, bagian ekspirasi kurvanya datar, inspirasinya normal. Apa langkah berikutnya? || Pola ini menunjukkan obstruksi intratoraks variabel. Lakukan CT leher-toraks dan bronkoskopi. Jangan menambah dosis obat asma sebelum jalan napas besar dinilai.
+
+## s8 | Menulis kesimpulan
+Kesimpulan yang baik memuat mutu, pola, derajat, respons bronkodilator, perbandingan, dan saran.
+Contoh: "Manuver layak dengan keterulangan baik. Obstruksi sedang (FEV1 58% prediksi, FEV1/FVC 0,55), tanpa respons bronkodilator bermakna. FVC turun dan kemungkinan berasal dari air trapping. Dibandingkan tahun lalu FEV1 turun 90 mL. Disarankan pemeriksaan volume statis dan DLCO."
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
+ref: Pellegrino R, Viegi G, Brusasco V, et al. Interpretative strategies for lung function tests. Eur Respir J 2005;26:948-968. doi:10.1183/09031936.05.00035205
+ref: Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J 2022;60:2101499. doi:10.1183/13993003.01499-2021
+ref: Barreiro TJ, Perillo I. An approach to interpreting spirometry. Am Fam Physician 2004;69(5):1107-1114.

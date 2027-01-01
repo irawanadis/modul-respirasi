@@ -1,0 +1,77 @@
+# g15 | B | Cairan, natrium, dan osmolalitas | Memilih cairan infus dan mengoreksi hiponatremia serta hipernatremia dengan kecepatan yang aman.
+
+## s1 | Ruang cairan tubuh
+fig: cairan | Pembagian air tubuh. | Air berpindah bebas mengikuti osmolalitas, sedangkan Na tertahan di ekstrasel.
+Air tubuh total (TBW) = 0,6 x BB pada pria dan 0,5 x BB pada wanita, lebih rendah pada lansia dan obesitas. Dua pertiganya berada di dalam sel. Seperempat cairan ekstrasel berada di plasma.
+T: Nilai normal serum
+| Zat | Ekstrasel | Intrasel |
+| Na | 135-145 mEq/L | 10-20 mEq/L |
+| K | 3,5-5,0 mEq/L | 130-140 mEq/L |
+| Cl | 95-105 mEq/L | Rendah |
+| HCO3 | 22-26 mEq/L | Lebih rendah |
+| Mg | 1,4-2,1 mEq/L | 20-30 mEq/L |
+| Osmolalitas | 280-295 mOsm/kg | Sama dengan ekstrasel |
+Osmolalitas adalah jumlah semua zat terlarut. Tonisitas hanya menghitung zat yang tidak bebas menembus membran, terutama Na. Urea menaikkan osmolalitas tanpa memindahkan air, sedangkan Na dan glukosa menarik air keluar sel.
+!box sum|Dua pertanyaan yang terpisah
+Kadar Na menggambarkan keseimbangan air. Volume ekstrasel menggambarkan jumlah natrium tubuh dan dinilai dari pemeriksaan fisik: turgor, tekanan darah ortostatik, JVP, dan edema.
+!end
+
+## s2 | Cairan infus
+T: Kandungan cairan infus per liter
+| Cairan | Osmolalitas (mOsm/L) | Na (mEq) | Cl (mEq) | Keterangan |
+| Dekstrosa 5% | 252 | 0 | 0 | Glukosa 50 g; menjadi air bebas |
+| NaCl 0,45% | 154 | 77 | 77 | Hipotonik |
+| NaCl 0,9% | 308 | 154 | 154 | Menambah ekstrasel; klorida tinggi |
+| Ringer laktat | 272 | 130 | 109 | K 4, Ca 3, laktat 28 |
+| NaCl 3% | 1.026 | 513 | 513 | Hiponatremia berat bergejala |
+Satu liter NaCl 0,9% menetap di ekstrasel dan sekitar 250 mL berada di plasma. Satu liter dekstrosa 5% tersebar ke seluruh air tubuh sehingga hanya sekitar 80 mL tersisa di plasma.
+Kebutuhan rumatan dewasa: air 2-2,5 L, Na 50-100 mEq, dan K 20-60 mEq per hari.
+
+## s3 | Hiponatremia: pendekatan
+Hiponatremia berarti Na di bawah 135 mEq/L. Langkah pertama adalah memeriksa osmolalitas.
+T: Hiponatremia menurut osmolalitas
+| Osmolalitas | Penyebab |
+| Normal | Pseudohiponatremia pada trigliserida atau protein sangat tinggi |
+| Tinggi | Hiperglikemia, manitol |
+| Rendah | Hiponatremia hipotonik yang sesungguhnya |
+Pada hiperglikemia, Na turun sekitar 1,6 mEq/L untuk setiap kenaikan glukosa 100 mg/dL di atas 100. Contoh: Na 128 dan glukosa 600. Na terkoreksi = 128 + 1,6 x 5 = 136.
+T: Hiponatremia hipotonik menurut volume ekstrasel
+| Volume | Na urine | Penyebab | Terapi |
+| Turun | Di bawah 20 pada kehilangan di luar ginjal; di atas 20 pada diuretik atau insufisiensi adrenal | Muntah, diare, tiazid, Addison | NaCl 0,9% |
+| Normal | Biasanya di atas 20-40 | SIADH, hipotiroid, defisiensi kortisol, polidipsia | Batasi air, obati penyebab |
+| Naik | Di bawah 20, kecuali gagal ginjal | Gagal jantung, sirosis, sindrom nefrotik | Batasi air dan garam, diuretik loop |
+
+## s4 | SIADH dan penyakit paru
+SIADH ditandai osmolalitas serum rendah, osmolalitas urine lebih dari 100 mOsm/kg, Na urine di atas 30-40 mEq/L, volume klinis normal, serta fungsi tiroid dan adrenal normal.
+Penyebab dari paru adalah pneumonia, TB, karsinoma paru sel kecil, abses, dan ventilasi tekanan positif. Penyebab lain: stroke, perdarahan subaraknoid, meningitis, cedera kepala, nyeri, mual, SSRI, karbamazepin, dan vinkristin.
+Terapi awal adalah pembatasan air sekitar 800-1.000 mL per hari. NaCl 0,9% dapat memperburuk SIADH bila osmolalitas urine lebih tinggi daripada cairan, karena garam dibuang sedangkan airnya tertahan.
+
+## s5 | Koreksi hiponatremia
+T: Kecepatan koreksi
+| Keadaan | Tindakan |
+| Kejang, koma, gagal napas karena edema otak | NaCl 3% bolus 100-150 mL dalam 10-20 menit, dapat diulang sampai 3 kali; target naik 4-6 mEq/L dalam beberapa jam |
+| Gejala ringan atau kronik | Koreksi perlahan, 4-8 mEq/L per 24 jam |
+| Batas aman | Paling besar 10-12 mEq/L per 24 jam; 8 mEq/L bila berisiko mielinolisis |
+Risiko mielinolisis osmotik meningkat pada Na 105 atau kurang, hipokalemia, alkoholisme, gizi buruk, dan penyakit hati lanjut. Gejalanya muncul 2-6 hari setelah koreksi: disartria, disfagia, tetraparesis, sampai sindrom terkunci.
+Kebutuhan Na (mEq) = (Na target - Na pasien) x TBW. Contoh: wanita 50 kg dengan Na 112, target kenaikan 6. TBW 25 L, kebutuhan 150 mEq, setara 150 / 513 = 0,29 L NaCl 3%. Rumus ini hanya perkiraan awal. Periksa Na setiap 2-4 jam.
+Hitung di [[viz:na|kalkulator natrium]].
+
+## s6 | Hipernatremia
+Hipernatremia berarti Na di atas 145 mEq/L dan selalu menunjukkan kekurangan air relatif. Keadaan ini sering terjadi pada pasien yang tidak dapat meminta minum, misalnya pascastroke dan penurunan kesadaran.
+T: Penyebab hipernatremia
+| Kehilangan | Osmolalitas urine | Contoh |
+| Air di luar ginjal | Tinggi, di atas 600-800 | Demam, keringat, napas cepat, diare, asupan kurang |
+| Diabetes insipidus | Rendah, di bawah 150 pada bentuk lengkap | Sentral: cedera kepala, operasi hipofisis. Nefrogenik: litium, hiperkalsemia |
+| Diuresis osmotik | Di atas 300 | Glukosa, manitol, urea |
+| Natrium berlebih | Tinggi | NaCl hipertonik, NaHCO3 |
+Poliuria berarti urine di atas 3 L per hari. Desmopresin menaikkan osmolalitas urine pada diabetes insipidus sentral dan tidak banyak berpengaruh pada bentuk nefrogenik.
+Defisit air = TBW x (Na - 140) / 140. Contoh: pria 70 kg dengan Na 160 mempunyai TBW 42 L dan defisit 42 x 20/140 = 6 L.
+1. Bila hipotensi, pulihkan volume dengan NaCl 0,9% lebih dahulu.
+2. Ganti defisit air secara enteral atau dengan dekstrosa 5% dan NaCl 0,45%.
+3. Turunkan Na tidak lebih dari 10-12 mEq/L per 24 jam, sekitar 0,5 mEq/L per jam.
+4. Tambahkan kehilangan yang masih berjalan dan periksa Na setiap 4-6 jam.
+Penurunan terlalu cepat menyebabkan edema otak.
+ref: Preston RA. Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple. Miami: MedMaster.
+ref: Verbalis JG, Goldsmith SR, Greenberg A, et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations. Am J Med 2013;126(10 Suppl 1):S1-S42. doi:10.1016/j.amjmed.2013.07.006
+ref: Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1-G47. doi:10.1530/EJE-13-1020
+ref: Adrogue HJ, Madias NE. Hypernatremia. N Engl J Med 2000;342:1493-1499. doi:10.1056/NEJM200005183422006

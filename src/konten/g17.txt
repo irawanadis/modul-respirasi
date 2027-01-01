@@ -1,0 +1,136 @@
+# g17 | C | PPOK: diagnosis dan tata laksana | Menegakkan PPOK, menentukan derajat dan kelompok ABE, memilih obat, mengatasi eksaserbasi, dan menyusun rehabilitasi paru.
+
+## s1 | Pengertian dan faktor risiko
+PPOK adalah kelainan paru heterogen dengan gejala napas kronik (sesak, batuk, dahak, atau eksaserbasi) akibat kelainan jalan napas dan/atau alveolus yang menyebabkan obstruksi aliran udara menetap dan sering progresif.
+T: Faktor risiko
+| Kelompok | Contoh |
+| Paparan | Rokok, asap biomassa, debu dan gas di tempat kerja, polusi |
+| Genetik | Defisiensi alfa-1 antitripsin |
+| Pertumbuhan paru | Prematur, infeksi berat saat kecil, asap rokok sejak dalam kandungan |
+| Penyakit lain | Asma, riwayat TB, HIV |
+Sekitar separuh penderita PPOK mencapai FEV1 rendah karena parunya tidak tumbuh maksimal. Sisanya mengalami penurunan FEV1 yang cepat. Dengan demikian PPOK dapat ditemukan pada orang yang tidak merokok dan berusia kurang dari 50 tahun.
+T: Proses penyakit
+| Kelainan | Akibat |
+| Peradangan dan fibrosis bronkiolus | Obstruksi dan udara terperangkap |
+| Kerusakan septum alveolus | Daya lenting turun, DLCO turun |
+| Hipersekresi lendir | Batuk berdahak dan infeksi |
+| Ketidaksesuaian V/Q | Hipoksemia, lalu hiperkapnia |
+| Vasokonstriksi hipoksik | Hipertensi pulmonal dan kor pulmonale |
+| Peradangan sistemik dan inaktivitas | Massa otot turun, osteoporosis, depresi |
+Hiperinflasi dinamis menjelaskan sesak saat beraktivitas. Waktu ekspirasi memendek saat napas cepat, udara tertinggal, dan diafragma bekerja pada posisi mendatar.
+
+## s2 | Diagnosis
+1. Curigai pada pasien dengan sesak yang bertambah saat aktivitas, batuk kronik, dahak, atau paparan.
+2. Kerjakan spirometri setelah bronkodilator. FEV1/FVC di bawah 0,70 menunjukkan obstruksi menetap.
+3. Ulangi spirometri di hari lain bila rasionya 0,60-0,80, karena nilainya dapat berubah.
+4. Tentukan derajat obstruksi dari FEV1.
+5. Nilai gejala dengan mMRC dan CAT, serta riwayat eksaserbasi.
+6. Periksa eosinofil darah, saturasi, alfa-1 antitripsin satu kali, dan foto toraks. CT toraks dipertimbangkan bila eksaserbasi berulang, gejala tidak sebanding, atau ada indikasi reduksi volume paru.
+T: Derajat obstruksi pada rasio di bawah 0,70
+| Derajat | FEV1 pascabronkodilator |
+| GOLD 1, ringan | 80% atau lebih |
+| GOLD 2, sedang | 50-79% |
+| GOLD 3, berat | 30-49% |
+| GOLD 4, sangat berat | Di bawah 30% |
+T: Membedakan PPOK dan asma
+| Ciri | PPOK | Asma |
+| Awitan | Biasanya di atas 40 tahun | Sering sejak kecil |
+| Gejala | Menetap dan progresif | Berubah-ubah, malam atau dini hari |
+| Riwayat | Rokok atau paparan lama | Alergi, rinitis, eksim, keluarga |
+| Spirometri | Obstruksi menetap | Obstruksi bervariasi |
+| DLCO | Turun pada emfisema | Normal atau naik |
+Penyebab lain yang perlu disingkirkan: gagal jantung, bronkiektasis, TB, dan bronkiolitis obliterans.
+
+## s3 | Menilai gejala dan kelompok ABE
+T: Skala sesak mMRC
+| Nilai | Keadaan |
+| 0 | Sesak hanya saat latihan berat |
+| 1 | Sesak saat berjalan cepat di jalan datar atau mendaki sedikit |
+| 2 | Berjalan lebih lambat daripada teman sebaya atau harus berhenti saat berjalan dengan kecepatan sendiri |
+| 3 | Berhenti setelah sekitar 100 m atau beberapa menit |
+| 4 | Terlalu sesak untuk keluar rumah atau sesak saat berpakaian |
+CAT berisi 8 pertanyaan bernilai 0-5: batuk, dahak, rasa berat di dada, sesak saat menanjak, hambatan aktivitas, rasa percaya diri keluar rumah, tidur, dan tenaga. Nilai 10 atau lebih menunjukkan gejala bermakna.
+fig: abe | Kelompok ABE menurut GOLD 2026. | Kelompok menentukan obat awal; derajat spirometri tetap dicatat.
+T: Perubahan batas kelompok E
+| Laporan | Kelompok E |
+| GOLD 2023-2025 | 2 atau lebih eksaserbasi sedang, atau 1 atau lebih yang dirawat inap |
+| GOLD 2026 | 1 atau lebih eksaserbasi sedang atau berat dalam 12 bulan |
+Contoh: FEV1 45%, mMRC 2, satu eksaserbasi yang diobati dengan prednison tanpa dirawat. Menurut GOLD 2023 pasien masuk GOLD 3 kelompok B. Menurut GOLD 2026 pasien masuk GOLD 3 kelompok E. Hitung di [[viz:gold|kalkulator GOLD]].
+
+## s4 | Terapi obat stabil
+T: Obat awal
+| Kelompok | Pilihan |
+| A | Satu bronkodilator, lebih baik kerja panjang kecuali sesaknya jarang |
+| B | LABA + LAMA, sebaiknya dalam satu inhaler |
+| E | LABA + LAMA; pertimbangkan LABA + LAMA + ICS bila eosinofil 300/µL atau lebih |
+Semua pasien memiliki bronkodilator kerja pendek untuk sesak mendadak.
+T: Penyesuaian saat kontrol
+| Masalah | Langkah |
+| Masih sesak dengan satu bronkodilator | LABA + LAMA; periksa teknik, kepatuhan, penyakit lain, dan rujuk rehabilitasi |
+| Eksaserbasi dengan satu bronkodilator | LABA + LAMA; bila eosinofil 300 atau lebih, tambahkan ICS |
+| Eksaserbasi dengan LABA + LAMA | Eosinofil 100 atau lebih: tambah ICS. Di bawah 100: azitromisin atau roflumilast |
+| Eksaserbasi dengan terapi tripel | Roflumilast bila FEV1 di bawah 50% dengan bronkitis kronik; azitromisin terutama pada bekas perokok; obat biologis pada peradangan tipe 2 |
+Biologis yang dicantumkan GOLD 2026 adalah dupilumab dan mepolizumab bagi pasien dengan eosinofil tinggi yang masih mengalami eksaserbasi dengan terapi tripel.
+T: Arah penggunaan ICS
+| Mendukung | Menghindari |
+| Eosinofil 300/µL atau lebih | Eosinofil di bawah 100/µL |
+| Riwayat rawat inap karena eksaserbasi | Pneumonia berulang |
+| Ada asma | Riwayat infeksi mikobakteri |
+LABA + ICS tanpa LAMA tidak lagi dianjurkan untuk PPOK. Bila ada asma, pasien harus mendapat ICS.
+
+## s5 | Terapi tanpa obat dan oksigen jangka panjang
+- Berhenti merokok: konseling dengan nikotin pengganti, vareniklin, atau bupropion.
+- Vaksin influenza tiap tahun, pneumokokus, COVID-19, pertusis, zoster, dan RSV. GOLD 2026 menempatkan vaksin RSV mulai usia 50 tahun.
+- Aktivitas fisik setiap hari dan rehabilitasi paru untuk kelompok B dan E.
+- Gizi cukup, skrining depresi, kecemasan, osteoporosis, penyakit jantung, dan kanker paru.
+T: Terapi oksigen jangka panjang
+| Hal | Ketentuan |
+| Indikasi | PaO2 55 mmHg atau kurang, atau SaO2 88% atau kurang, dengan atau tanpa hiperkapnia, pada dua pemeriksaan dalam 3 minggu |
+| Indikasi lain | PaO2 55-60 mmHg atau SaO2 88% disertai hipertensi pulmonal, edema, atau hematokrit di atas 55% |
+| Lama pemakaian | Lebih dari 15 jam per hari |
+| Target | SaO2 90% atau lebih |
+| Evaluasi | 60-90 hari, ulangi gas darah |
+Ventilasi noninvasif di rumah dipertimbangkan pada hiperkapnia menetap dengan riwayat rawat inap karena gagal napas akut. Reduksi volume paru dipertimbangkan pada emfisema lobus atas dengan kapasitas latihan rendah.
+
+## s6 | Eksaserbasi
+Eksaserbasi adalah perburukan sesak dan/atau batuk serta dahak dalam waktu kurang dari 14 hari. Penyebabnya infeksi, polusi, atau gangguan lain. Singkirkan pneumonia, gagal jantung, dan emboli paru.
+T: Derajat eksaserbasi menurut proposal Roma
+| Parameter | Ringan | Sedang: minimal 3 dari 5 | Berat |
+| Sesak (VAS 0-10) | Di bawah 5 | 5 atau lebih | Seperti sedang |
+| Frekuensi napas | Di bawah 24 | 24 atau lebih | Seperti sedang |
+| Denyut jantung | Di bawah 95 | 95 atau lebih | Seperti sedang |
+| SaO2 udara ruangan | 92% atau lebih, turun 3% atau kurang | Di bawah 92% atau turun lebih dari 3% | Seperti sedang |
+| CRP | Di bawah 10 mg/L | 10 mg/L atau lebih | Seperti sedang |
+| Gas darah | | Boleh hipoksemia atau hiperkapnia tanpa asidosis | PaCO2 di atas 45 mmHg dan pH di bawah 7,35 |
+1. Berikan salbutamol dengan atau tanpa ipratropium melalui spacer atau nebulizer.
+2. Berikan prednison 40 mg per hari selama 5 hari pada eksaserbasi sedang dan berat.
+3. Berikan antibiotik 5 hari bila dahak lebih banyak, lebih purulen, dan sesak bertambah; atau ada dahak purulen dengan satu gejala lain; atau memerlukan ventilator.
+4. Berikan oksigen dengan target 88-92% dan periksa gas darah.
+5. Mulai NIV bila pH 7,35 atau kurang dengan PaCO2 45 mmHg atau lebih, sesak berat dengan kelelahan, atau hipoksemia menetap. Oksigen aliran tinggi dapat dipakai pada hipoksemia tanpa asidosis.
+6. Mulai atau lanjutkan bronkodilator kerja panjang sebelum pulang, cek teknik inhaler, dan jadwalkan kontrol 1-4 minggu.
+Metilxantin tidak dianjurkan karena efek sampingnya. Mortalitas 5 tahun setelah rawat inap karena eksaserbasi sekitar 50%.
+
+## s7 | Rehabilitasi paru
+Rehabilitasi paru memperbaiki sesak, kapasitas latihan, dan kualitas hidup. Program yang dimulai dalam 4 minggu setelah rawat inap menurunkan rawat ulang.
+T: Komponen program
+| Komponen | Dosis awal |
+| Aerobik | 20-60 menit, 3-5 kali per minggu, 60-80% beban puncak atau Borg sesak 4-6 |
+| Interval | 30 detik sampai 3 menit latihan berselang istirahat bagi pasien yang cepat sesak |
+| Kekuatan | 2-3 kali per minggu, 1-3 set, 8-12 repetisi, 60-70% 1RM; utamakan quadriceps |
+| Otot inspirasi | Mulai 30% MIP, 30 napas 1-2 kali sehari, bila MIP rendah |
+| Latihan napas | Pursed lip breathing, condong ke depan, ekspirasi saat mengangkat beban |
+| Bersihan jalan napas | Active cycle of breathing, huffing, alat getar ekspirasi |
+| Edukasi | Inhaler, rencana tindakan eksaserbasi, hemat energi |
+Lama program 6-8 minggu atau lebih dengan minimal 2 sesi terawasi per minggu. Berikan O2 saat latihan untuk menjaga SpO2 88-90% atau lebih bila pasien mengalami desaturasi.
+T: Indeks BODE
+| Poin | 0 | 1 | 2 | 3 |
+| IMT | Di atas 21 | 21 atau kurang | | |
+| FEV1 (% prediksi) | 65 atau lebih | 50-64 | 36-49 | 35 atau kurang |
+| mMRC | 0-1 | 2 | 3 | 4 |
+| 6MWD (m) | 350 atau lebih | 250-349 | 150-249 | 149 atau kurang |
+Nilai 0-10. Makin tinggi nilainya, makin besar risiko kematian. Nilai dapat membaik setelah rehabilitasi. Hitung di [[viz:bode|kalkulator BODE]].
+ref: Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report. Tersedia di https://goldcopd.org
+ref: Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2023 Report. Tersedia di https://goldcopd.org
+ref: Celli BR, Fabbri LM, Aaron SD, et al. An updated definition and severity classification of chronic obstructive pulmonary disease exacerbations: the Rome proposal. Am J Respir Crit Care Med 2021;204:1251-1258. doi:10.1164/rccm.202108-1819PP
+ref: Celli BR, Cote CG, Marin JM, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. N Engl J Med 2004;350:1005-1012. doi:10.1056/NEJMoa021322
+ref: Spruit MA, Singh SJ, Garvey C, et al. An official ATS/ERS statement: key concepts and advances in pulmonary rehabilitation. Am J Respir Crit Care Med 2013;188:e13-e64. doi:10.1164/rccm.201309-1634ST

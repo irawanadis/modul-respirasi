@@ -1,0 +1,96 @@
+# g7 | A | Volume statis, DLCO, dan kekuatan otot napas | Memilih uji lanjutan setelah spirometri dan menafsirkan hasilnya untuk membedakan penyakit parenkim, vaskular, dinding dada, dan otot.
+
+## s1 | Mengukur FRC, RV, dan TLC
+Alat mengukur FRC lebih dahulu. RV dihitung dari FRC - ERV, lalu TLC dari RV + VC.
+T: Tiga cara mengukur FRC
+| Cara | Prinsip | Kelebihan | Keterbatasan |
+| Pletismografi | Hukum Boyle: pasien terengah di kotak tertutup melawan katup | Mengukur seluruh gas toraks, termasuk bula dan udara terperangkap | Alat mahal, klaustrofobia; dapat terlalu tinggi pada obstruksi berat |
+| Dilusi helium | Helium bercampur dengan udara paru sampai seimbang | Mudah, portabel | Tidak mencapai daerah yang ventilasinya buruk sehingga hasilnya terlalu rendah |
+| Pembilasan nitrogen | Pasien menghirup O2 100% sampai nitrogen habis | Dapat menilai keseragaman ventilasi | Terlalu rendah pada bula; kebocoran menggagalkan uji |
+Selisih TLC pletismografi dan helium yang besar menunjukkan gas terperangkap.
+
+## s2 | Resistansi jalan napas
+Resistansi diukur di pletismograf bersama FRC. Nilai normal sekitar 0,6-2,4 cmH2O/L/detik. Sebagian besar resistansi berasal dari jalan napas besar. Jalan napas kecil menyumbang sekitar 10-20%, sehingga penyakit awal di bronkiolus dapat luput. Oscillometry mengukur resistansi saat napas biasa dan berguna pada anak atau pasien yang tidak mampu melakukan ekspirasi paksa.
+
+## s3 | DLCO
+DLCO mengukur perpindahan karbon monoksida dari alveolus ke hemoglobin. Pasien menghembuskan udara sampai RV, menarik campuran CO 0,3% dengan gas penanda sampai TLC, menahan napas 10 detik, lalu menghembuskan udara. Volume inspirasi perlu minimal 90% VC.
+DLCO = KCO x VA. VA adalah volume alveolus yang terjangkau gas. KCO adalah kecepatan perpindahan CO per liter volume tersebut.
+T: Derajat penurunan DLCO
+| Persen prediksi | Derajat |
+| Di atas 60% tetapi di bawah LLN | Ringan |
+| 40-60% | Sedang |
+| Di bawah 40% | Berat |
+T: Penyebab DLCO berubah
+| Turun | Naik |
+| Emfisema, fibrosis paru | Polisitemia |
+| Hipertensi pulmonal, emboli paru | Perdarahan alveolus |
+| Reseksi paru, inspirasi kurang | Asma, obesitas |
+| Anemia, COHb tinggi pada perokok | Latihan, posisi berbaring, pirau kiri ke kanan |
+| Gagal jantung lanjut, kehamilan | Gagal jantung awal |
+T: Menggabungkan VA dan KCO
+| VA | KCO | Kemungkinan |
+| Turun | Naik | Ekspansi tidak penuh: kelemahan otot, dinding dada, pleura, inspirasi kurang |
+| Turun | Sedikit turun atau normal | Kehilangan unit paru: reseksi, kolaps lokal |
+| Turun | Turun | Penyakit parenkim: fibrosis, emfisema |
+| Normal | Turun | Penyakit vaskular paru, emfisema awal, anemia |
+
+## s4 | Koreksi hemoglobin dan COHb
+Hb yang rendah mengurangi tempat ikatan CO. Koreksi Hb (g/dL):
+- Pria: DLCO terkoreksi = DLCO x (10,22 + Hb) / (1,7 x Hb)
+- Wanita dan anak di bawah 15 tahun: DLCO terkoreksi = DLCO x (9,38 + Hb) / (1,7 x Hb)
+Contoh: pria, Hb 8 g/dL, DLCO 14. Nilai terkoreksi = 14 x 18,22 / 13,6 = 18,8 mL/menit/mmHg. Perkiraan cepat: DLCO turun sekitar 4% untuk setiap penurunan Hb 1 g/dL. COHb menurunkan DLCO sekitar 1% untuk setiap kenaikan 1%. Pasien diminta tidak merokok pada hari pemeriksaan.
+Hitung dengan [[viz:dlco|kalkulator koreksi DLCO]].
+
+## s5 | Kekuatan otot napas
+Kelemahan otot napas dapat cukup berat sebelum spirometri berubah. Kecurigaan muncul pada sesak saat berbaring, suara lemah, batuk lemah, MVV rendah, atau penyakit neuromuskular.
+T: Uji otot napas
+| Uji | Cara | Arti |
+| MIP (PImax) | Inspirasi maksimal dari RV melawan katup, tahan 1,5 detik | Kekuatan diafragma dan otot inspirasi |
+| MEP (PEmax) | Ekspirasi maksimal dari TLC | Kekuatan otot abdomen dan batuk |
+| SNIP | Mengendus kuat lewat satu hidung | Mudah bagi pasien dengan kelemahan wajah |
+| FVC duduk dan berbaring | Bandingkan dua posisi | Turun sampai 10% masih normal; turun lebih dari 30% menunjukkan paralisis diafragma bilateral |
+| PCF (arus puncak batuk) | Batuk ke peak flow meter | Di atas 270 L/menit batuk efektif; di bawah 160 L/menit tidak efektif |
+T: Rerata MIP menurut usia (cmH2O, nilai mutlak)
+| Usia (tahun) | Pria | Wanita |
+| 18-29 | 128 | 97 |
+| 30-39 | 129 | 89 |
+| 40-49 | 117 | 93 |
+| 50-59 | 108 | 80 |
+| 60-69 | 93 | 75 |
+| 70-83 | 76 | 65 |
+T: Ambang yang sering dipakai
+| Ambang | Arti |
+| MIP lebih kuat dari -80 cmH2O | Kelemahan inspirasi bermakna dapat disingkirkan |
+| MEP di bawah 40 cmH2O | Batuk tidak efektif dan sekret mudah tertahan |
+| SNIP di atas 60 cmH2O | Kelemahan bermakna kecil kemungkinannya |
+| MIP lebih kuat dari -20 cmH2O dan MEP di atas 50 cmH2O | Salah satu syarat mencoba lepas ventilator |
+Urutan kelainan pada penyakit neuromuskular biasanya MIP dan MEP turun lebih dahulu, kemudian MVV, baru FVC dan TLC.
+!box rehab|Dipakai untuk menyusun program
+MIP menentukan beban awal latihan otot inspirasi, umumnya 30-50% MIP lalu dinaikkan bertahap. Pada penyakit yang cepat memburuk seperti ALS, latihan berat dihindari dan pemantauan FVC, SNIP, serta PCF menentukan waktu memulai ventilasi noninvasif dan bantuan batuk.
+!end
+
+## s6 | Pola gabungan semua uji
+T: Pola uji faal paru pada penyakit yang sering
+| Parameter | Asma | PPOK dengan emfisema | ILD | Kelemahan otot | Hipertensi arteri pulmonal |
+| FEV1 | Turun atau normal | Turun | Turun | Turun | Normal |
+| FVC | Normal atau turun | Normal atau turun | Turun | Turun | Normal |
+| FEV1/FVC | Turun | Turun | Naik atau normal | Normal | Normal |
+| TLC | Naik atau normal | Naik | Turun | Turun | Normal |
+| RV | Naik | Naik | Normal atau turun | Naik | Normal |
+| RV/TLC | Naik | Naik | Normal atau naik | Naik | Normal |
+| DLCO | Normal | Turun | Turun | Turun ringan | Turun |
+| VA | Normal | Normal | Turun | Turun | Normal |
+| KCO | Normal atau naik | Turun | Turun | Naik | Turun |
+Lima langkah untuk menggabungkannya:
+1. Rasio FEV1/FVC menentukan ada tidaknya obstruksi.
+2. FVC menentukan perlu tidaknya mencari restriksi.
+3. TLC dan RV memastikan restriksi, hiperinflasi, atau air trapping.
+4. DLCO membedakan emfisema dari asma, dan ILD dari penyakit di luar paru.
+5. Uji bronkodilator atau provokasi melengkapi dugaan asma.
+Bila semuanya normal tetapi pasien tetap sesak, pertimbangkan provokasi metakolin, uji latih kardiopulmonal, dan ekokardiografi. DLCO yang turun sendirian mengarah ke penyakit vaskular paru, emfisema awal, ILD awal, atau anemia.
+? Pasien ALS: FVC 70%, TLC 72%, RV 130%, DLCO 78%, KCO 125%. Jelaskan. || Restriksi karena kelemahan otot. RV naik karena otot ekspirasi lemah, sedangkan KCO naik karena parenkim sehat tetapi tidak mengembang penuh.
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Dakin J, Mottershaw M, Kourteli E. Making Sense of Lung Function Tests. 2nd ed. Boca Raton: CRC Press; 2017.
+ref: Graham BL, Brusasco V, Burgos F, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J 2017;49:1600016. doi:10.1183/13993003.00016-2016
+ref: Bach JR, Ishikawa Y, Kim H. Prevention of pulmonary morbidity for patients with Duchenne muscular dystrophy. Chest 1997;112:1024-1028. doi:10.1378/chest.112.4.1024

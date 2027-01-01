@@ -1,0 +1,95 @@
+# g14 | B | Empat gangguan asam basa dan gangguan campuran | Mengetahui penyebab, gambaran, dan terapi setiap gangguan serta berlatih menyimpulkan gangguan campuran.
+
+## s1 | Asidosis metabolik anion gap tinggi
+Asam bertambah sehingga HCO3 dipakai sebagai dapar, dan anion asam tersebut menaikkan AG.
+T: Penyebab asidosis anion gap tinggi
+| Kelompok | Ciri |
+| Ketoasidosis diabetik | Glukosa tinggi, keton, kekurangan cairan |
+| Ketoasidosis alkohol atau kelaparan | Glukosa normal atau rendah, riwayat minum atau tidak makan; sering disertai muntah |
+| Asidosis laktat tipe A | Hipoksia jaringan: syok, hipoksemia berat, anemia berat |
+| Asidosis laktat tipe B | Metformin, linezolid, penyakit hati, keganasan, kelainan genetik |
+| Asidosis D-laktat | Usus pendek; ataksia, bingung, bicara pelo setelah makan karbohidrat |
+| Uremia | LFG biasanya di bawah 20 mL/menit |
+| Metanol | Gangguan penglihatan, osmolal gap tinggi |
+| Etilen glikol | Gagal ginjal, kristal oksalat, osmolal gap tinggi |
+| Salisilat | Awalnya alkalosis respiratorik, lalu disertai asidosis metabolik; tinitus |
+| Isoniazid dosis tinggi | Kejang yang sulit diatasi; beri piridoksin |
+
+## s2 | Asidosis metabolik anion gap normal
+HCO3 hilang atau H+ tidak dibuang, dan klorida naik sebagai penggantinya.
+T: Asidosis tubulus ginjal dan diare
+| Jenis | Masalah | K serum | pH urine | Petunjuk |
+| Diare | HCO3 hilang lewat usus | Rendah | Di bawah 5,5 atau sedikit naik | AG urine negatif |
+| RTA tipe 1 (distal) | Sekresi H+ distal gagal | Rendah | Di atas 5,5 | Batu ginjal, nefrokalsinosis |
+| RTA tipe 2 (proksimal) | Reabsorpsi HCO3 proksimal gagal | Rendah atau normal | Berubah menurut HCO3 serum | Sindrom Fanconi, tenofovir, asetazolamid |
+| RTA tipe 4 | Aldosteron kurang atau tidak bekerja | Tinggi | Di bawah 5,5 | Diabetes, penghambat ACE, spironolakton |
+| Infus NaCl banyak | Klorida berlebih | Normal | Rendah | Riwayat resusitasi cairan |
+| Penyakit ginjal tahap awal | NH4 berkurang | Normal atau naik | Rendah | LFG turun ringan sampai sedang |
+
+## s3 | Dampak dan terapi asidosis metabolik
+Gejalanya napas cepat dan dalam (Kussmaul), mual, lemah, dan gangguan kesadaran. Asidemia berat menurunkan kontraksi jantung, melebarkan arteri, dan menaikkan K serum.
+1. Obati penyebab: cairan dan insulin pada ketoasidosis, perbaikan perfusi pada laktat, antidotum atau dialisis pada keracunan.
+2. Pertimbangkan NaHCO3 bila pH di bawah 7,10, terutama pada asidosis anion gap normal atau gagal ginjal. Pada ketoasidosis, pertimbangan biasanya dimulai bila pH di bawah 6,9-7,0.
+3. Defisit HCO3 = 0,5 x BB x (HCO3 target - HCO3 pasien). Berikan sebagian, misalnya setengah, lalu periksa ulang.
+4. Pantau K karena kadarnya turun saat asidosis membaik.
+Contoh: BB 60 kg, HCO3 6, target 12. Defisit = 0,5 x 60 x 6 = 180 mEq.
+Risiko NaHCO3 adalah kelebihan natrium dan cairan, hipokalemia, hipokalsemia, serta kenaikan CO2 yang berbahaya bila ventilasi terbatas.
+
+## s4 | Alkalosis metabolik
+Alkalosis metabolik memerlukan pencetus (H+ hilang atau HCO3 masuk) dan faktor yang mempertahankannya, yaitu kekurangan volume, klorida, atau kalium, dan kelebihan mineralokortikoid.
+T: Dua kelompok menurut klorida urine
+| Kelompok | Cl urine | Penyebab | Terapi |
+| Responsif NaCl | Di bawah 20, sering di bawah 10 mEq/L | Muntah, penyedotan lambung, sesudah diuretik, pascahiperkapnia | NaCl 0,9% dan KCl |
+| Tidak responsif NaCl | Di atas 20 mEq/L | Hiperaldosteronisme, sindrom Cushing, stenosis arteri renalis, Bartter, Gitelman, hipokalemia berat; diuretik yang masih bekerja | Obati penyebab, KCl, spironolakton |
+Alkalosis pascahiperkapnia muncul ketika PaCO2 pasien PPOK diturunkan terlalu cepat oleh ventilator sementara HCO3 masih tinggi. Gejala alkalosis adalah kram, kesemutan, aritmia, dan hipoventilasi yang dapat menyulitkan pelepasan ventilator. Asetazolamid dapat dipakai bila volume sudah cukup.
+
+## s5 | Asidosis respiratorik
+T: Penyebab hipoventilasi menurut letak
+| Letak | Contoh |
+| Pusat napas | Opioid, sedatif, stroke batang otak, cedera kepala, hipoventilasi obesitas |
+| Medula spinalis dan saraf | Cedera servikal, poliomielitis, ALS, Guillain-Barré |
+| Sambungan dan otot | Miastenia, distrofi, hipofosfatemia |
+| Dinding dada dan pleura | Kifoskoliosis, flail chest, efusi besar, pneumotoraks |
+| Jalan napas dan paru | PPOK, asma berat, benda asing, edema paru berat |
+| Produksi CO2 berlebih | Hipertermia maligna, badai tiroid, kejang; hanya menjadi masalah bila ventilasi terbatas |
+Gejala akut berupa sesak, gelisah, sakit kepala, mengantuk, asteriksis, sampai koma. Gejala kronik berupa sakit kepala pagi, tidur buruk, dan penurunan konsentrasi.
+1. Amankan jalan napas dan obati penyebab.
+2. Berikan bronkodilator pada obstruksi, nalokson pada keracunan opioid.
+3. Berikan O2 dengan target SpO2 88-92% bila berisiko hiperkapnia.
+4. Mulai ventilasi noninvasif bila pH 7,35 atau kurang dengan PaCO2 45 mmHg atau lebih pada eksaserbasi PPOK. Siapkan intubasi bila kesadaran atau pH memburuk.
+5. Turunkan PaCO2 perlahan pada hiperkapnia kronik. Penurunan cepat menyebabkan alkalemia, vasokonstriksi otak, dan kejang.
+NaHCO3 tidak diberikan secara rutin.
+
+## s6 | Alkalosis respiratorik
+T: Penyebab alkalosis respiratorik
+| Kelompok | Contoh |
+| Hipoksemia | Pneumonia, emboli paru, ILD, edema paru, ketinggian, anemia berat |
+| Rangsang pusat | Nyeri, cemas, demam, stroke, infeksi SSP, tumor |
+| Obat dan hormon | Salisilat, progesteron, kehamilan, teofilin, nikotin |
+| Lain-lain | Sepsis, sirosis, hipertiroid, pemulihan asidosis metabolik |
+| Iatrogenik | Ventilator berlebihan |
+Hipokapnia menyempitkan pembuluh otak dan menurunkan kalsium ion, sehingga timbul pusing, kesemutan sekitar mulut, kram, dan sinkop. K dan fosfat ikut turun. Ginjal mulai membuang HCO3 dalam 2-6 jam.
+Terapinya mengikuti penyebab. Pada sindrom hiperventilasi, singkirkan emboli paru, sepsis, dan asidosis metabolik lebih dahulu, lalu ajarkan napas lambat dengan diafragma. Menghirup ulang udara dari kantong kertas tidak dianjurkan sebagai tindakan rutin karena dapat menimbulkan hipoksia.
+
+## s7 | Gangguan campuran
+T: Kombinasi yang sering
+| Kombinasi | pH | PaCO2 | HCO3 | Contoh |
+| Asidosis respiratorik + asidosis metabolik | Sangat rendah | Naik | Turun | Henti jantung, sepsis dengan gagal napas, edema paru berat |
+| Alkalosis respiratorik + alkalosis metabolik | Sangat tinggi | Turun | Naik | Sirosis dengan diuretik, hamil dengan muntah, ventilasi berlebih pada PPOK |
+| Asidosis respiratorik + alkalosis metabolik | Mendekati normal | Naik | Naik | PPOK dengan diuretik atau muntah |
+| Alkalosis respiratorik + asidosis metabolik | Mendekati normal | Turun | Turun | Sepsis, keracunan salisilat, gagal hati |
+| Asidosis metabolik + alkalosis metabolik | Mendekati normal | Mendekati normal | Mendekati normal | Ketoasidosis atau uremia dengan muntah |
+Asidosis dan alkalosis respiratorik tidak dapat terjadi bersamaan karena paru hanya memiliki satu PaCO2 pada satu waktu.
+
+## s8 | Latihan gas darah
+? pH 7,15, HCO3 6, PaCO2 18, Na 135, Cl 114 || Asidosis metabolik berat. Winter: 1,5 x 6 + 8 = 17, sehingga kompensasi sesuai. AG = 135 - 120 = 15, masih dalam rentang 8-16. Asidosis anion gap normal; pikirkan diare atau RTA.
+? pH 7,08, HCO3 10, PaCO2 35, AG 14 || Winter: 1,5 x 10 + 8 = 23. PaCO2 35 terlalu tinggi. Asidosis metabolik anion gap normal disertai asidosis respiratorik; pasien sedang kelelahan bernapas.
+? Sesak 2 minggu, pH 7,38, HCO3 40, PaCO2 70, AG 16 || Asidosis respiratorik kronik. HCO3 harapan = 24 + 3 x 3,5 = 34,5. HCO3 40 lebih tinggi, sehingga ada alkalosis metabolik, misalnya karena diuretik.
+? pH 7,28, PaCO2 26, HCO3 12, Na 142, Cl 100 || AG 30. Winter: 1,5 x 12 + 8 = 26, sesuai. Delta = 18 / 12 = 1,5. Asidosis anion gap tinggi murni.
+? pH 7,52, PaCO2 51, HCO3 40, Na 140, Cl 86, K 3,0 || Alkalosis metabolik. PaCO2 harapan = 40 + 0,7 x 16 = 51, sesuai. AG 14. Alkalosis metabolik murni dengan hipokalemia; periksa Cl urine.
+? pH 7,45, PaCO2 35, HCO3 22 tanpa keterangan waktu || Masih dalam batas normal. Bila awalnya alkalosis respiratorik, penurunan PaCO2 5 memberi harapan HCO3 23 pada akut dan 21,5-22 pada kronik. Keterangan waktu dari pasien lebih menentukan daripada selisih sekecil ini.
+? Demam dan hipotensi, pH 7,36, PaCO2 24, HCO3 13, AG 26 || Winter: 1,5 x 13 + 8 = 27,5 dengan rentang 25,5-29,5. PaCO2 24 lebih rendah. Asidosis anion gap tinggi dan alkalosis respiratorik, khas sepsis atau salisilat.
+ref: Preston RA. Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple. Miami: MedMaster.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Berend K, de Vries APJ, Gans ROB. Physiological approach to assessment of acid-base disturbances. N Engl J Med 2014;371:1434-1445. doi:10.1056/NEJMra1003327
+ref: Jameson JL, Fauci AS, Kasper DL, et al, editors. Harrison's Principles of Internal Medicine. 20th ed. New York: McGraw-Hill; 2018.

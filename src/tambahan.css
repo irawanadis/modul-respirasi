@@ -1,0 +1,20 @@
+.brand .tile.paru svg{fill:none}
+.lists.lists3{grid-template-columns:1fr}
+.lists.lists3 .grid{grid-template-columns:1fr 1fr}
+@media (max-width:720px){.lists.lists3 .grid{grid-template-columns:1fr}}
+.gsvg .tscroll{overflow-x:auto;padding:12px}
+.gsvg svg{display:block;width:100%;min-width:560px;max-width:760px;height:auto;margin:0 auto;color:var(--c-text);font-family:inherit}
+.gsvg svg text{fill:currentColor}
+.refs{margin:18px 0 6px;border:1px solid var(--c-border);border-radius:var(--r-md);background:var(--c-surface-2);padding:0 16px}
+.refs summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:14px}
+.refs summary::before{content:"+";margin-right:8px;color:var(--c-primary)}
+.refs[open] summary::before{content:"\2212"}
+.refs ol{margin:0 0 14px;padding-left:22px;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.refs li{text-align:left}
+@media print{.refs{border:0;padding:0}}
+
+@media (max-width:600px){table.sempit{min-width:0!important;width:100%}table.sempit th,table.sempit td{min-width:0!important;padding:10px;overflow-wrap:normal}.vout{position:static!important;margin-right:0!important;padding:14px!important}.calcres+p,.vout p{text-align:left}}
+:root .step.card{padding:16px 16px 16px 42px}
+.step.card:before{left:20px;top:22px;bottom:16px}
+.step.card:after{left:14px;top:20px}
+.bingkai a[href="#/print"]{display:none}

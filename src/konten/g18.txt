@@ -1,0 +1,94 @@
+# g18 | C | Terapi inhalasi pada asma | Memilih obat, alat, dan teknik inhalasi sesuai usia serta memberi terapi awal serangan asma di rumah dan fasilitas primer.
+
+## s1 | Mengapa lewat inhalasi
+Saat serangan asma, jalan napas menyempit karena otot polos berkontraksi, mukosa edema, dan sekret bertambah. Obat inhalasi bekerja langsung di jalan napas.
+T: Kelebihan dan keterbatasan
+| Kelebihan | Keterbatasan |
+| Mulai bekerja dalam menit | Bergantung pada teknik |
+| Dosis kecil dan efek samping sistemik sedikit | Sebagian obat tertinggal di mulut |
+| Tidak melewati metabolisme lintas pertama di hati | Alat perlu dirawat dan diganti |
+Ukuran partikel menentukan tempat obat menempel. Partikel di atas 5 mikrometer tertahan di orofaring, 1-5 mikrometer mencapai bronkus dan bronkiolus, dan di bawah 1 mikrometer sebagian besar dihembuskan kembali.
+
+## s2 | Obat pereda dan pengendali
+T: Obat inhalasi asma
+| Golongan | Contoh | Peran |
+| SABA | Salbutamol, terbutalin | Pereda cepat |
+| ICS + formoterol | Budesonid-formoterol, beklometason-formoterol | Pereda dan pengendali |
+| ICS | Budesonid, flutikason | Pengendali utama |
+| LABA | Formoterol, salmeterol | Selalu bersama ICS pada asma |
+| LAMA | Tiotropium | Tambahan pada asma berat |
+| SAMA | Ipratropium | Tambahan pada serangan sedang sampai berat |
+GINA tidak lagi menganjurkan SABA sebagai satu-satunya obat asma pada remaja dan dewasa, karena pemakaian tanpa ICS meningkatkan risiko serangan berat. Pilihan utama pereda adalah ICS-formoterol dosis rendah. Bila SABA dipakai, pasien tetap memerlukan ICS.
+T: Salbutamol pada serangan
+| Cara | Dosis |
+| MDI dengan spacer 100 mikrogram/semprot | 4-10 semprot setiap 20 menit pada jam pertama; batas panduan lain sampai 12 semprot per serangan |
+| Nebulizer | 2,5-5 mg per kali, diulang setiap 20 menit pada jam pertama |
+| Pencegahan asma karena latihan | 2 semprot, 15 menit sebelum aktivitas; ICS-formoterol dapat menjadi pilihan |
+!box err|Segera ke rumah sakit
+Rujuk bila pasien sulit berbicara satu kalimat, mengantuk, bingung, frekuensi napas di atas 30 kali/menit, denyut di atas 120 kali/menit, SpO2 di bawah 90%, APE 50% atau kurang dari nilai terbaik, dada terdengar sunyi, atau tidak membaik setelah 1 jam.
+!end
+Serangan sedang dan berat juga memerlukan kortikosteroid sistemik, misalnya prednisolon 1 mg/kg (paling banyak 50 mg) selama 5-7 hari pada dewasa.
+
+## s3 | Jenis alat
+T: Perbandingan alat inhalasi
+| Alat | Cara kerja | Tarikan napas | Kelebihan | Keterbatasan |
+| MDI | Propelan menyemprotkan dosis tetap | Lambat dan dalam, 3-5 detik | Kecil, murah | Perlu koordinasi |
+| MDI + spacer | Tabung menampung aerosol | Napas biasa atau lambat | Tidak perlu koordinasi, deposisi mulut berkurang | Lebih besar |
+| DPI | Serbuk pecah oleh tarikan napas pasien | Cepat dan kuat | Tanpa koordinasi semprot | Kurang sesuai pada serangan berat dan anak kecil; tidak dipakai dengan spacer |
+| Soft mist inhaler | Pegas menghasilkan kabut pelan | Lambat dan dalam | Deposisi paru tinggi | Harga |
+| Nebulizer jet | Udara bertekanan memecah cairan | Napas biasa | Dapat untuk pasien lemah dan dosis besar | Bising, listrik, 5-15 menit, risiko aerosol infeksius |
+| Nebulizer ultrasonik | Getaran kristal | Napas biasa | Cepat dan tenang | Tidak cocok untuk suspensi budesonid |
+| Nebulizer mesh | Membran berpori | Napas biasa | Portabel, sisa obat sedikit | Mahal, mudah tersumbat |
+
+## s4 | Memilih alat
+T: Pilihan menurut usia
+| Usia | Alat |
+| 0-3 tahun | MDI + spacer dengan masker wajah; nebulizer sebagai pilihan lain |
+| 4-5 tahun | MDI + spacer dengan mouthpiece; DPI untuk pengendali bila anak mampu |
+| 6 tahun ke atas dan dewasa | MDI + spacer, DPI, atau soft mist inhaler |
+Pertimbangkan juga kekuatan tarikan napas, koordinasi tangan, penglihatan, kognisi, harga, dan ketersediaan obat. Usahakan semua obat seorang pasien memakai jenis alat yang sama.
+T: MDI + spacer dibandingkan nebulizer
+| Hal | MDI + spacer | Nebulizer |
+| Efektivitas pada serangan ringan sampai sedang | Setara | Setara |
+| Waktu | 1-3 menit | 5-15 menit |
+| Takikardia dan tremor | Lebih sedikit | Lebih sering |
+| Penyebaran partikel infeksius | Lebih rendah | Lebih tinggi |
+| Listrik | Tidak perlu | Umumnya perlu |
+| Biaya dan perawatan | Lebih rendah | Lebih tinggi |
+
+## s5 | Teknik MDI dengan spacer
+1. Duduk tegak. Buka tutup, periksa isi, dan kocok MDI.
+2. Semprotkan ke udara bila alat baru atau lama tidak dipakai.
+3. Pasang MDI pada spacer. Rapatkan bibir pada mouthpiece atau tempelkan masker rapat di wajah.
+4. Hembuskan napas pelan.
+5. Tekan MDI satu kali.
+6. Tarik napas pelan dan dalam, lalu tahan 5-10 detik. Anak atau pasien sesak dapat bernapas biasa 5-6 kali.
+7. Tunggu 30-60 detik, kocok lagi, lalu ulangi untuk semprotan berikutnya. Jangan menyemprot beberapa dosis sekaligus.
+8. Berkumur dan buang airnya setelah memakai ICS.
+Cuci spacer plastik seminggu sekali dengan air sabun dan biarkan kering tanpa dilap agar listrik statis berkurang.
+### DPI
+1. Siapkan dosis sesuai alat.
+2. Hembuskan napas menjauhi alat.
+3. Tarik napas cepat dan kuat melalui mulut.
+4. Tahan 5-10 detik, lalu berkumur bila mengandung ICS.
+### Nebulizer
+1. Cuci tangan dan rakit alat.
+2. Masukkan obat; volume total umumnya 3-5 mL.
+3. Atur aliran 6-8 L/menit pada nebulizer jet.
+4. Duduk tegak dan pertahankan wadah dalam posisi tegak. Pakai mouthpiece bila mampu.
+5. Bernapas biasa sampai kabut habis.
+6. Bilas dan keringkan alat setelah dipakai, disinfeksi berkala.
+
+## s6 | Kesalahan yang sering
+T: Kesalahan dan perbaikan
+| Alat | Kesalahan | Perbaikan |
+| MDI | Tidak dikocok, menyemprot terlambat, menarik terlalu cepat, berhenti saat semprotan terasa dingin | Pakai spacer, latihan ulang |
+| MDI | Menyemprot lewat mulut tetapi menghirup lewat hidung | Klip hidung atau contoh langsung |
+| MDI + spacer | Banyak semprotan sekaligus, masker bocor | Satu semprot satu tarikan |
+| DPI | Menghembuskan ke alat, menarik terlalu lemah | Hembuskan menjauh, latih tarikan kuat |
+| Nebulizer | Rakitan salah, volume atau aliran kurang, alat miring, mouthpiece dilepas, masker bocor | Ikuti langkah dan pilih ukuran masker |
+Minta pasien memperagakan tekniknya pada setiap kunjungan. Sebagian besar kesalahan muncul kembali dalam beberapa minggu walaupun pernah diajarkan.
+? Ibu membawa anak 2 tahun dengan mengi ringan. Di rumah ada MDI salbutamol tanpa spacer. Apa saran Anda? || Gunakan spacer dengan masker wajah yang rapat. Beri satu semprot, biarkan anak bernapas 5-6 kali, lalu ulangi sesuai dosis. Anak 2 tahun tidak dapat mengoordinasikan MDI langsung. Jelaskan tanda bahaya dan kapan harus ke IGD.
+ref: Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention; 2024. Tersedia di https://ginasthma.org
+ref: Cates CJ, Welsh EJ, Rowe BH. Holding chambers (spacers) versus nebulisers for beta-agonist treatment of acute asthma. Cochrane Database Syst Rev 2013;(9):CD000052. doi:10.1002/14651858.CD000052.pub3
+ref: Laube BL, Janssens HM, de Jongh FHC, et al. What the pulmonary specialist should know about the new inhalation therapies. Eur Respir J 2011;37:1308-1331. doi:10.1183/09031936.00166410

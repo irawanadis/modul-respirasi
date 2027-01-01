@@ -1,0 +1,97 @@
+# g6 | A | Uji bronkodilator, provokasi, FeNO, dan MVV | Mengerjakan dan menafsirkan uji reversibilitas, hiperresponsivitas bronkus, peradangan jalan napas, dan cadangan ventilasi.
+
+## s1 | Uji bronkodilator
+1. Pastikan obat sudah ditunda sesuai [[g3-s3|tabel penundaan]].
+2. Kerjakan spirometri awal yang memenuhi syarat.
+3. Berikan salbutamol 400 mikrogram, yaitu 4 semprot 100 mikrogram satu per satu melalui spacer. Panduan Indonesia juga menerima 4 x 2 semprot dengan spacer atau nebulisasi 1 ampul 2,5 mL.
+4. Tunggu 10-15 menit setelah salbutamol, atau 30 menit setelah ipratropium 160 mikrogram.
+5. Ulangi spirometri dan hitung perubahannya.
+T: Kriteria respons bermakna
+| Acuan | Rumus | Batas |
+| ATS/ERS 2005 dan panduan Indonesia | (sesudah - sebelum) / sebelum x 100 | FEV1 atau FVC naik 12% atau lebih dan 200 mL atau lebih |
+| ERS/ATS 2022 | (sesudah - sebelum) / prediksi x 100 | FEV1 atau FVC naik lebih dari 10% nilai prediksi |
+| APE | (sesudah - sebelum) / sebelum x 100 | 20% atau lebih |
+Kriteria 2005 memberi respons positif lebih sering pada pasien dengan FEV1 awal yang sangat rendah, karena 12% dari angka kecil mudah tercapai. Kriteria 2022 membagi dengan nilai prediksi sehingga pengaruh nilai awal, tinggi, dan jenis kelamin lebih kecil.
+T: Tiga contoh hitungan dengan kriteria 2005
+| Sebelum | Sesudah | Perubahan | Kesimpulan |
+| 1.740 mL | 2.040 mL | 300 mL, 17% | Bermakna |
+| 1.800 mL | 2.010 mL | 210 mL, 11,7% | Belum bermakna karena kurang dari 12% |
+| 920 mL | 950 mL | 30 mL, 3% | Tidak bermakna |
+!box note|Membaca hasilnya
+Respons bermakna mendukung asma, tetapi juga ditemukan pada sebagian pasien PPOK. Hasil negatif tidak menyingkirkan asma dan tidak berarti bronkodilator tidak bermanfaat. Pada PPOK, obat dapat memperbaiki sesak dengan mengurangi hiperinflasi walaupun FEV1 hampir tidak berubah.
+!end
+Hitung di [[viz:bd|kalkulator uji bronkodilator]].
+
+## s2 | Uji provokasi metakolin
+Uji ini mencari hiperresponsivitas bronkus pada pasien yang gejalanya mirip asma tetapi spirometrinya normal. Metakolin merangsang otot polos bronkus. Pada orang dengan hiperresponsivitas, FEV1 turun pada dosis rendah.
+- Mulai dari larutan pengencer, lalu konsentrasi dinaikkan bertahap. Cara pernapasan tidal memakai kelipatan dua sampai 8-16 mg/mL. Cara dosimeter memakai 5 napas dengan 0,025, 0,25, 2,5, 10, dan 25 mg/mL.
+- FEV1 diukur setelah setiap tahap.
+- Hentikan bila FEV1 turun 20% atau lebih, lalu berikan salbutamol.
+PC20 adalah konsentrasi yang menurunkan FEV1 sebesar 20%.
+T: Arti PC20 metakolin
+| PC20 (mg/mL) | Arti |
+| Di atas 16 | Normal |
+| 4-16 | Hiperresponsivitas batas |
+| 1-4 | Ringan |
+| Di bawah 1 | Sedang sampai berat |
+Hasil negatif pada pasien yang masih bergejala hampir menyingkirkan asma. Hasil positif kurang spesifik karena juga muncul pada rinitis alergi, PPOK, sarkoidosis, fibrosis kistik, dan setelah infeksi saluran napas.
+T: Kontraindikasi uji metakolin
+| Absolut | Relatif |
+| FEV1 di bawah 1 L atau di bawah 50% prediksi | FEV1 di bawah 1,5 L atau di bawah 60% prediksi |
+| Infark miokard atau stroke dalam 3 bulan | Kehamilan atau menyusui |
+| Tekanan darah di atas 200/100 mmHg | Memakai penghambat kolinesterase, misalnya untuk miastenia gravis |
+| Aneurisma arteri | Epilepsi yang diobati, infeksi saluran napas baru |
+T: Penundaan obat sebelum uji metakolin
+| Obat | Waktu |
+| SABA | 8 jam |
+| Ipratropium | 24 jam |
+| LABA | 48 jam |
+| Teofilin | 48 jam |
+| Antagonis leukotrien | 24 jam |
+| Kafein dan cokelat | Hari pemeriksaan |
+
+## s3 | Provokasi latihan dan uji tidak langsung lain
+Bronkospasme karena latihan muncul setelah latihan berat, biasanya dalam 5-15 menit. Udara kering dan dingin mengeringkan mukosa dan melepas mediator.
+1. Ukur FEV1 awal.
+2. Naikkan beban treadmill atau sepeda dalam 2-4 menit sampai denyut jantung 80-90% maksimal. Pertahankan 4-6 menit sambil bernapas lewat mulut.
+3. Ukur FEV1 pada menit ke-5, 10, 15, 20, dan 30 setelah latihan.
+T: Penurunan FEV1 setelah latihan
+| Penurunan | Derajat |
+| 10-24% | Ringan |
+| 25-49% | Sedang |
+| 50% atau lebih | Berat |
+Uji tidak langsung lain adalah hiperventilasi eukapnik dengan udara kering berisi CO2 sekitar 5% selama 6 menit (target 30 x FEV1) dan inhalasi manitol bertahap sampai 635 mg. Pada manitol, penurunan FEV1 15% dianggap positif.
+!box rehab|Saat meresepkan latihan
+Pasien dengan bronkospasme karena latihan tetap dapat berlatih. Pemanasan 10-15 menit, latihan interval, bernapas lewat hidung atau memakai syal di udara dingin, dan obat inhalasi 15 menit sebelum latihan dapat mencegah gejala. Lihat [[g18-s2|terapi inhalasi]].
+!end
+
+## s4 | Asma kerja
+Asma kerja diperkirakan menyumbang sekitar 1 dari 6 kasus asma dewasa. Tanyakan apakah gejala membaik pada hari libur.
+- Ukur APE minimal 4 kali sehari, masing-masing 3 tiupan, selama 2 minggu atau lebih yang mencakup hari kerja dan hari libur.
+- Bandingkan uji metakolin saat terpapar dan setelah menjauh dari paparan.
+- Provokasi spesifik dengan bahan di tempat kerja hanya dikerjakan di pusat khusus.
+
+## s5 | FeNO
+Nitrogen oksida dalam udara ekspirasi (FeNO) meningkat pada peradangan jalan napas tipe 2 yang didominasi eosinofil.
+T: Interpretasi FeNO dewasa
+| FeNO | Arti |
+| Di bawah 25 ppb | Peradangan eosinofilik kecil kemungkinannya |
+| 25-50 ppb | Nilai bersama gejala |
+| Di atas 50 ppb | Peradangan eosinofilik dan respons terhadap kortikosteroid lebih mungkin |
+Merokok menurunkan FeNO, sedangkan rinitis alergi dan infeksi virus menaikkannya. FeNO dikerjakan sebelum spirometri karena ekspirasi paksa dapat mengubah hasilnya.
+
+## s6 | Ventilasi maksimal (MVV)
+Pasien bernapas secepat dan sedalam mungkin selama 12 detik, lalu volumenya dikali 5. Nilainya kira-kira 40 x FEV1, dengan batas bawah sekitar 30 x FEV1.
+T: MVV yang rendah tidak sebanding dengan FEV1
+| Kemungkinan | Petunjuk |
+| Usaha kurang | Volume atau irama napas tidak teratur |
+| Kelemahan otot napas | MIP dan MEP turun |
+| Obstruksi jalan napas besar | Kurva aliran-volume mendatar |
+Contoh: FEV1 2,0 L dan MVV 42 L/menit. Perkiraan 2,0 x 40 = 80 L/menit dengan batas bawah 60 L/menit. MVV 42 terlalu rendah, sehingga periksa otot napas dan jalan napas besar.
+MVV juga dipakai untuk menghitung cadangan ventilasi pada [[g8-s4|uji latih kardiopulmonal]].
+ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Pellegrino R, Viegi G, Brusasco V, et al. Interpretative strategies for lung function tests. Eur Respir J 2005;26:948-968. doi:10.1183/09031936.05.00035205
+ref: Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J 2022;60:2101499. doi:10.1183/13993003.01499-2021
+ref: Dweik RA, Boggs PB, Erzurum SC, et al. An official ATS clinical practice guideline: interpretation of exhaled nitric oxide levels (FENO) for clinical applications. Am J Respir Crit Care Med 2011;184:602-615. doi:10.1164/rccm.9120-11ST

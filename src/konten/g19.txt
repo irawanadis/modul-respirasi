@@ -1,0 +1,108 @@
+# g19 | C | Infeksi TB laten dan terapi pencegahan | Membedakan infeksi laten dari sakit TB, memilih serta membaca uji tuberkulin atau IGRA, dan memberikan terapi pencegahan.
+
+## s1 | Pengertian dan perjalanan infeksi
+Infeksi TB laten adalah respons imun menetap terhadap antigen Mycobacterium tuberculosis tanpa bukti sakit TB. WHO kini memakai istilah infeksi TB. Orang dengan infeksi laten tidak bergejala dan tidak menularkan kuman.
+1. Kuman terhirup dan mencapai alveolus.
+2. Makrofag alveolar menelan kuman, tetapi sebagian kuman bertahan hidup.
+3. Dalam 2-8 minggu terbentuk imunitas seluler. Limfosit T dan makrofag membentuk granuloma.
+4. Pada sebagian besar orang, kuman terkurung. Inilah infeksi laten.
+5. Bila imunitas turun, granuloma gagal mengurung kuman dan terjadi sakit TB.
+T: Risiko menjadi sakit TB
+| Kelompok | Risiko |
+| Imunitas normal | Sekitar 10% seumur hidup, separuhnya dalam 2 tahun pertama |
+| HIV tanpa terapi | 5-10% per tahun, lebih dari 30% seumur hidup |
+T: Infeksi laten dan sakit TB
+| Hal | Infeksi laten | Sakit TB |
+| Gejala | Tidak ada | Ada, walaupun dapat ringan |
+| TST atau IGRA | Positif | Biasanya positif; negatif tidak menyingkirkan |
+| Foto toraks | Normal atau bekas lama yang tidak aktif | Biasanya abnormal; dapat normal pada TB ekstraparu dan imunosupresi |
+| Dahak | Negatif | Sering positif |
+| Penularan | Tidak | Ya pada TB paru atau laring |
+| Obat | Terapi pencegahan | OAT kombinasi |
+
+## s2 | Uji tuberkulin (Mantoux)
+Uji ini menilai reaksi hipersensitivitas tipe lambat.
+1. Siapkan PPD 5 TU (atau 2 TU RT-23), semprit 1 mL, jarum 26-27, alkohol, dan penggaris transparan. Periksa tanggal kedaluwarsa.
+2. Bersihkan sisi volar lengan bawah kiri, 5-10 cm di bawah lipat siku.
+3. Suntikkan 0,1 mL intradermal dengan lubang jarum menghadap ke atas dan sudut 5-15 derajat.
+4. Pastikan timbul gelembung pucat berdiameter 6-10 mm. Bila tidak, ulangi di tempat lain berjarak 5 cm atau lebih.
+5. Baca setelah 48-72 jam. Ukur diameter melintang indurasi dengan palpasi atau metode bolpoin Sokal.
+6. Catat dalam milimeter, termasuk 0 mm. Kemerahan tanpa indurasi dicatat 0 mm.
+T: Batas positif
+| Indurasi | Kelompok |
+| 5 mm atau lebih | HIV; kontak baru dengan pasien TB menular; foto toraks dengan bekas TB; transplantasi organ; prednison 15 mg/hari atau lebih selama 1 bulan; penghambat TNF-alfa |
+| 10 mm atau lebih | Berasal dari daerah beban tinggi; petugas kesehatan dan laboratorium; penghuni lapas atau panti; pemakai narkoba suntik; diabetes, gagal ginjal, silikosis, berat badan kurang; anak di bawah 5 tahun |
+| 15 mm atau lebih | Tanpa faktor risiko |
+Gunakan [[viz:tst|kalkulator hasil Mantoux]].
+T: Hasil yang menyesatkan
+| Negatif palsu | Positif palsu |
+| Teknik atau pembacaan salah, larutan rusak | Vaksin BCG, terutama setelah usia 1 tahun |
+| HIV, kortikosteroid, keganasan limfoid | Infeksi mikobakteri nontuberkulosis |
+| TB milier atau meningitis, gizi sangat buruk | Mengukur kemerahan |
+| Campak, varisela, vaksin virus hidup | |
+| Infeksi kurang dari 8 minggu, bayi di bawah 6 bulan | |
+Ulangan setelah hasil negatif dilakukan paling cepat 2 minggu kemudian. TST tidak perlu diulang pada orang yang pernah positif karena tidak menambah informasi dan dapat menimbulkan reaksi berat.
+
+## s3 | IGRA
+IGRA mengukur interferon-gamma yang dilepas limfosit setelah darah dicampur antigen ESAT-6 dan CFP-10. Contohnya QuantiFERON dan T-SPOT.TB.
+T: TST dan IGRA
+| Hal | TST | IGRA |
+| Kunjungan | Dua | Satu |
+| Pengaruh BCG | Ada | Tidak ada |
+| Fenomena booster | Ada | Tidak ada |
+| Pembacaan | Bergantung petugas | Laboratorium, hasil dalam 24 jam |
+| Biaya | Lebih murah | Lebih mahal |
+| Sampel | Tidak ada | Darah segar harus diproses dalam 8-30 jam sesuai alat |
+| Lebih disukai pada | Anak di bawah 5 tahun | Penerima BCG dan orang yang sulit kembali untuk dibaca |
+Keduanya tidak membedakan infeksi laten dari sakit TB dan tidak dipakai untuk menilai keberhasilan pengobatan.
+
+## s4 | Siapa yang mendapat terapi pencegahan
+Sakit TB harus disingkirkan lebih dahulu dengan skrining gejala (batuk, demam, berat badan turun, keringat malam) dan foto toraks.
+T: Sasaran terapi pencegahan TB (TPT)
+| Kelompok | Uji TST atau IGRA |
+| Orang dengan HIV | Tidak wajib |
+| Kontak serumah berusia di bawah 5 tahun | Tidak wajib |
+| Kontak serumah berusia 5 tahun ke atas, remaja, dan dewasa | Dianjurkan bila tersedia; tidak menjadi penghalang |
+| Akan atau sedang memakai penghambat TNF, dialisis, persiapan transplantasi, silikosis | Dianjurkan |
+| Penghuni lapas, petugas kesehatan, tunawisma, pendatang dari daerah beban tinggi | Dipertimbangkan |
+Kontraindikasi TPT adalah hepatitis aktif, alkohol berat rutin, dan neuropati perifer berat. Kehamilan tidak melarang isoniazid.
+
+## s5 | Paduan terapi pencegahan
+T: Pilihan TPT
+| Paduan | Cara pakai dewasa | Jumlah dosis |
+| 6H atau 9H | Isoniazid 5 mg/kg, paling banyak 300 mg, tiap hari | 180 atau 270 |
+| 3HP | Isoniazid 15 mg/kg (paling banyak 900 mg) + rifapentin 900 mg untuk 50 kg ke atas, sekali seminggu | 12 |
+| 3HR | Isoniazid 5 mg/kg + rifampisin 10 mg/kg (paling banyak 600 mg), tiap hari | 84 |
+| 4R | Rifampisin 10 mg/kg, paling banyak 600 mg, tiap hari | 120 |
+| 1HP | Isoniazid 300 mg + rifapentin 600 mg, tiap hari, usia 13 tahun ke atas | 28 |
+| 6Lfx | Levofloksasin tiap hari untuk kontak TB MDR/RR | 180 |
+Paduan yang lebih pendek lebih sering selesai diminum. 3HP diberikan sekali seminggu selama 12 minggu. WHO 2024 menambahkan 6Lfx untuk kontak TB MDR/RR.
+Piridoksin 10-25 mg per hari diberikan bersama isoniazid pada HIV, gizi buruk, hamil, menyusui, alkohol, diabetes, atau gagal ginjal.
+T: Efektivitas dibandingkan tanpa obat (rasio odds sakit TB)
+| Paduan | Rasio odds |
+| Isoniazid 6 bulan | 0,61 |
+| Isoniazid 12-72 bulan | 0,53 |
+| Rifampisin 3-4 bulan | 0,48 |
+| Rifampisin + isoniazid 3-4 bulan | 0,52 |
+Rifampisin dan rifapentin menurunkan kadar kontrasepsi hormonal, warfarin, sulfonilurea, metadon, dan banyak antiretroviral. Periksa interaksi sebelum memilih.
+
+## s6 | Pemantauan dan hasil akhir
+- Periksa gejala, berat badan, kepatuhan, dan efek samping setiap bulan.
+- Periksa SGOT, SGPT, dan bilirubin pada riwayat penyakit hati, alkohol, HIV, usia lanjut, atau kehamilan.
+- Hentikan obat bila ada mual muntah menetap, ikterus, ruam, atau kesemutan berat, lalu segera periksa.
+T: Bila pengobatan terputus (isoniazid 6 bulan)
+| Lama terputus | Tindakan |
+| Kurang dari 1 bulan | Skrining gejala. Bila tidak ada TB aktif, lanjutkan sampai dosis lengkap |
+| 1 bulan atau lebih | Skrining gejala. Bila tidak ada TB aktif, mulai dari awal |
+T: Hasil akhir isoniazid 6 bulan
+| Hasil | Arti |
+| Lengkap | 180 dosis selesai |
+| Putus berobat | Tidak minum obat 1 bulan berturut-turut atau lebih |
+| Gagal selama terapi | Menjadi sakit TB saat masih minum obat |
+| Gagal setelah terapi | Menjadi sakit TB dalam 3 tahun setelah selesai |
+| Pindah, meninggal, efek samping berat | Dicatat terpisah |
+ref: World Health Organization. WHO consolidated guidelines on tuberculosis. Module 1: prevention. Tuberculosis preventive treatment. 2nd ed. Geneva: WHO; 2024.
+ref: World Health Organization. Guidelines on the management of latent tuberculosis infection. Geneva: WHO; 2015.
+ref: Centers for Disease Control and Prevention. Latent Tuberculosis Infection: A Guide for Primary Health Care Providers. Atlanta: CDC; 2013.
+ref: Mazurek GH, Jereb J, Vernon A, et al. Updated guidelines for using interferon gamma release assays to detect Mycobacterium tuberculosis infection, United States, 2010. MMWR Recomm Rep 2010;59(RR-5):1-25.
+ref: Druszczynska M, Kowalewicz-Kulbat M, Fol M, Wlodarczyk M, Rudnicka W. Latent M. tuberculosis infection: pathogenesis, diagnosis, treatment and prevention strategies. Pol J Microbiol 2012;61(1):3-10.

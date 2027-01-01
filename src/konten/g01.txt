@@ -1,0 +1,71 @@
+# g1 | A | Anatomi, fisiologi, dan kontrol napas | Menjelaskan jalur udara, mekanika napas, pertukaran gas, dan pengaturan napas sebagai dasar membaca uji faal paru.
+
+## s1 | Tiga proses respirasi
+Respirasi membawa oksigen dari udara ke sel dan membuang karbon dioksida ke udara. Prosesnya berlangsung berurutan, dan setiap tahap dapat terganggu sendiri.
+T: Tiga proses respirasi
+| Proses | Yang terjadi | Nilai normal saat istirahat | Cara menilai |
+| Ventilasi | Udara masuk dan keluar paru | 12-18 kali/menit, 400-500 mL per napas, 5-8 L/menit | Spirometri, volume statis, PaCO2 |
+| Difusi | O2 dan CO2 melintasi membran alveolus-kapiler | DLCO sekitar 20-30 mL/menit/mmHg | DLCO, desaturasi saat latihan |
+| Perfusi | Darah mengalir melewati kapiler paru | Sekitar 5 L/menit, setara curah jantung | Ekokardiografi, pencitraan perfusi |
+Ventilasi dan perfusi perlu bertemu di alveolus yang sama. Rasio ventilasi terhadap perfusi (V/Q) seluruh paru sekitar 0,8. Alveolus yang mendapat darah tetapi kurang udara menurunkan PaO2, sedangkan alveolus yang mendapat udara tanpa darah menjadi ruang rugi.
+!box exam|Yang perlu diingat
+Spirometri hanya mengukur ventilasi. Pasien dengan emboli paru atau hipertensi pulmonal dapat memiliki spirometri normal walaupun sesaknya berat.
+!end
+
+## s2 | Jalan napas dan alveolus
+Jalan napas terbagi menjadi dua zona.
+- Zona konduksi: hidung, faring, laring, trakea, bronkus, sampai bronkiolus terminalis. Zona ini menghangatkan, melembapkan, dan menyaring udara. Volumenya sekitar 150 mL dan disebut ruang rugi anatomik.
+- Zona respirasi: bronkiolus respiratorius, duktus alveolaris, dan alveolus. Pertukaran gas terjadi di sini.
+Ventilasi alveolar lebih menentukan PaCO2 daripada ventilasi semenit. Rumusnya (volume tidal dikurangi ruang rugi) dikali frekuensi. Dengan ruang rugi 150 mL, napas 500 mL x 12 memberi ventilasi alveolar 4,2 L/menit. Napas cepat dangkal 250 mL x 24 memiliki ventilasi semenit yang sama, yaitu 6 L/menit, tetapi ventilasi alveolarnya hanya 2,4 L/menit.
+!box clin|Arti klinis
+Pasien yang lelah bernapas cepat dan dangkal dapat mengalami kenaikan PaCO2 walaupun frekuensi napasnya tinggi. Latihan napas lambat dan dalam memperbaiki ventilasi alveolar dengan alasan yang sama.
+!end
+Alveolus dilapisi pneumosit tipe I yang tipis untuk difusi dan pneumosit tipe II yang menghasilkan surfaktan. Surfaktan menurunkan tegangan permukaan sehingga alveolus kecil tidak kolaps.
+
+## s3 | Otot dan mekanika napas
+T: Otot pernapasan
+| Fase | Otot utama | Otot bantu | Keterangan |
+| Inspirasi | Diafragma (C3-C5), interkostalis eksterna | Sternokleidomastoideus, skalenus, pektoralis | Selalu aktif |
+| Ekspirasi tenang | Tidak ada | Tidak ada | Pasif oleh daya lenting paru |
+| Ekspirasi paksa dan batuk | Otot abdomen (T6-L1), interkostalis interna | Latisimus dorsi, pektoralis mayor bagian klavikula pada tetraplegia | Menentukan MEP dan kekuatan batuk |
+Saat inspirasi, diafragma turun dan iga terangkat. Tekanan pleura turun dari sekitar -5 menjadi -8 cmH2O, tekanan alveolus menjadi lebih rendah daripada udara luar, lalu udara masuk. Saat ekspirasi tenang, otot relaks dan paru mengempis karena elastisitasnya.
+Dua sifat mekanik menentukan kerja napas.
+- Komplians, yaitu perubahan volume untuk setiap perubahan tekanan. Nilainya turun pada fibrosis, edema paru, dan kekurangan surfaktan, lalu naik pada emfisema.
+- Resistansi jalan napas, yang berbanding terbalik dengan pangkat empat jari-jari. Penyempitan jari-jari menjadi setengah menaikkan resistansi 16 kali. Edema mukosa yang tipis sudah terasa berat pada anak dan pada stenosis trakea.
+? Mengapa pasien fibrosis memilih napas cepat dan dangkal, sedangkan pasien PPOK cenderung memilih napas lambat? || Pada fibrosis, paru kaku sehingga setiap liter tambahan membutuhkan tekanan besar. Volume tidal kecil lebih hemat. Pada PPOK, resistansi tinggi sehingga aliran cepat mahal dan ekspirasi membutuhkan waktu lebih panjang.
+
+## s4 | Kontrol pernapasan
+Irama napas dibentuk di batang otak dan disesuaikan oleh kemoreseptor, reseptor paru, serta korteks.
+T: Pusat napas
+| Pusat | Letak | Fungsi |
+| Kelompok respirasi dorsal (DRG) | Medula | Menghasilkan dorongan inspirasi dan menerima masukan kemoreseptor perifer |
+| Kelompok respirasi ventral (VRG) | Medula | Membentuk irama; aktif untuk ekspirasi paksa |
+| Pusat pneumotaksik | Pons atas | Menghentikan inspirasi dan mengatur frekuensi |
+| Pusat apneustik | Pons bawah | Memperpanjang inspirasi |
+| Korteks | Serebrum | Kendali sadar: bicara, menahan napas, latihan napas |
+T: Kemoreseptor
+| Jenis | Letak | Rangsang utama | Catatan |
+| Sentral | Permukaan ventral medula | pH cairan serebrospinal, yang mengikuti PaCO2 | Penentu ventilasi terbesar sehari-hari |
+| Perifer | Badan karotis di bifurkasio karotis dan badan aorta di arkus aorta | PaO2 rendah (terutama di bawah 60 mmHg), PaCO2, H+ | Badan karotis merespons asidosis metabolik |
+CO2 menembus sawar darah otak dengan mudah, lalu membentuk H+ di cairan serebrospinal. Bila PaCO2 tinggi berlangsung lama, bikarbonat cairan serebrospinal ikut naik sehingga rangsang sentral menurun. Keadaan ini menjelaskan mengapa pasien hiperkapnia kronik perlu titrasi oksigen dengan target SpO2 88-92%.
+Reseptor regang di paru membatasi inspirasi berlebih (refleks Hering-Breuer). Reseptor iritan memicu batuk dan bronkospasme, sedangkan reseptor J di interstisium menimbulkan napas cepat dangkal pada edema paru.
+
+## s5 | Transpor O2 dan CO2
+Hampir semua oksigen dibawa oleh hemoglobin. Oksigen terlarut hanya 0,003 mL per dL darah untuk setiap mmHg PaO2.
+Kandungan O2 arteri (CaO2) = 1,34 x Hb x SaO2 + 0,003 x PaO2. Dengan Hb 15 g/dL, SaO2 98%, dan PaO2 95 mmHg, kandungannya sekitar 20 mL/dL. Pada Hb 7,5 g/dL nilainya tinggal setengah walaupun PaO2 tetap normal.
+CO2 dibawa dalam tiga bentuk: sekitar 70% sebagai bikarbonat, sekitar 20% terikat hemoglobin, dan sisanya terlarut. Bentuk bikarbonat dihasilkan di eritrosit melalui karbonik anhidrase:
+CO2 + H2O ↔ H2CO3 ↔ H+ + HCO3
+Persamaan ini menghubungkan paru dengan keseimbangan asam basa dan dibahas lagi di [[g12|bab asam basa]]. Kurva ikatan oksigen dibahas di [[g11-s2|bab oksigenasi]].
+
+## s6 | Pertahanan paru
+- Hidung dan nasofaring menahan partikel lebih besar dari 10 mikrometer.
+- Lendir dan silia mendorong partikel 2-10 mikrometer kembali ke faring. Merokok melumpuhkan silia.
+- Makrofag alveolar menangani partikel lebih kecil dari 2 mikrometer yang mencapai alveolus.
+- Batuk membersihkan jalan napas besar. Batuk memerlukan inspirasi cukup, penutupan glotis, dan otot ekspirasi yang kuat.
+!box rehab|Kaitan dengan rehabilitasi
+Gangguan pada salah satu fase batuk menentukan teknik bantuannya. Inspirasi lemah dibantu dengan air stacking, otot ekspirasi lemah dibantu dengan dorongan abdomen, dan sekret kental dibantu dengan hidrasi serta teknik bersihan jalan napas.
+!end
+ref: Hall JE, Hall ME. Guyton and Hall Textbook of Medical Physiology. 14th ed. Philadelphia: Elsevier; 2021.
+ref: West JB, Luks AM. West's Respiratory Physiology: The Essentials. 11th ed. Philadelphia: Wolters Kluwer; 2021.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Dakin J, Mottershaw M, Kourteli E. Making Sense of Lung Function Tests. 2nd ed. Boca Raton: CRC Press; 2017.

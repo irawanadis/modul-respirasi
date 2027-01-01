@@ -1,0 +1,96 @@
+# g11 | B | Oksigenasi, ventilasi, dan saturasi | Menilai oksigenasi dan ventilasi dari gas darah, menemukan mekanisme hipoksemia, dan menentukan target oksigen.
+
+## s1 | Pengambilan darah arteri dan nilai normal
+1. Periksa indikasi, obat antikoagulan, trombosit, dan kadar O2 yang sedang diberikan. Tunggu 20-30 menit setelah mengubah FiO2.
+2. Pilih arteri radialis. Kerjakan uji Allen bila ada keraguan aliran kolateral.
+3. Ekstensikan pergelangan, bersihkan kulit, tusuk 30-45 derajat ke arah denyut. Ambil 1-2 mL dengan semprit berheparin.
+4. Keluarkan gelembung udara, tutup semprit, bolak-balik perlahan, dan periksa segera. Simpan dalam es bila terlambat lebih dari 30 menit.
+5. Tekan lokasi tusukan 5 menit, lebih lama bila memakai antikoagulan.
+T: Nilai normal gas darah arteri
+| Parameter | Nilai normal | Menggambarkan |
+| pH | 7,35-7,45 | Keseimbangan asam basa |
+| PaCO2 | 35-45 mmHg | Ventilasi alveolar |
+| PaO2 | 80-100 mmHg, turun dengan usia | Oksigenasi |
+| HCO3 | 22-26 mEq/L | Komponen metabolik |
+| BE | -2 sampai +2 mEq/L | Komponen metabolik |
+| SaO2 | 95-100% | Kejenuhan hemoglobin |
+T: Kesalahan sampel
+| Masalah | Pengaruh |
+| Gelembung udara | PaO2 mendekati 150, PaCO2 turun, pH naik |
+| Terlambat diperiksa | PaO2 turun, PaCO2 naik, pH turun |
+| Heparin berlebih | PaCO2 dan HCO3 turun |
+| Darah vena | PO2 sekitar 40, PCO2 sekitar 6 mmHg lebih tinggi, pH 0,03-0,05 lebih rendah |
+
+## s2 | Kurva disosiasi oksihemoglobin
+fig: odc | Hubungan PaO2 dan SaO2. | Di atas 60 mmHg kurva mendatar; di bawahnya saturasi turun tajam.
+T: Titik yang perlu diingat
+| PaO2 (mmHg) | SaO2 |
+| 27 | 50% (P50) |
+| 40 | 75% |
+| 50 | Sekitar 83-85% |
+| 60 | 90% |
+| 80 | 95% |
+| 100 | 97-98% |
+- Kurva bergeser ke kanan pada asidosis, PaCO2 tinggi, demam, dan 2,3-DPG tinggi. Hemoglobin lebih mudah melepas O2 ke jaringan, seperti pada otot yang bekerja.
+- Kurva bergeser ke kiri pada alkalosis, hipotermia, 2,3-DPG rendah, hemoglobin janin, dan karboksihemoglobin. O2 lebih sulit dilepas.
+!box err|Batas pulse oximetry
+Oksimeter biasa membaca karboksihemoglobin sebagai oksihemoglobin, sehingga SpO2 tampak normal pada keracunan CO. Methemoglobin membuat bacaan mendekati 85%. Cat kuku, perfusi buruk, gerakan, dan kulit gelap juga mengurangi ketepatan.
+!end
+
+## s3 | Persamaan gas alveolar dan gradien A-a
+PAO2 = FiO2 x (Patm - 47) - PaCO2 / 0,8
+Di permukaan laut dengan udara ruangan: 0,21 x (760 - 47) - 40 / 0,8 = 150 - 50 = 100 mmHg.
+Gradien A-a = PAO2 - PaO2. Nilai normal di bawah 15 mmHg pada dewasa muda dan naik dengan usia. Perkiraannya 2,5 + 0,21 x usia, atau usia/4 + 4. Gradien juga naik bila FiO2 tinggi, sehingga paling tepat dibaca pada udara ruangan.
+Contoh: PaO2 60, PaCO2 60, udara ruangan, usia 40 tahun. PAO2 = 150 - 75 = 75. Gradien = 15 mmHg, masih sesuai usia. Hipoksemia disebabkan oleh hipoventilasi. Dengan PaCO2 30 dan PaO2 60, PAO2 = 112,5 dan gradien 52,5 mmHg, sehingga masalahnya ada di paru atau sirkulasinya.
+
+## s4 | Mekanisme hipoksemia
+T: Lima mekanisme hipoksemia
+| Mekanisme | PaCO2 | Gradien A-a | Respons terhadap O2 | Contoh |
+| FiO2 atau tekanan udara rendah | Turun | Normal | Baik | Ketinggian |
+| Hipoventilasi | Naik | Normal | Baik | Opioid, ALS, sindrom hipoventilasi obesitas |
+| Ketidaksesuaian V/Q | Normal atau berubah | Naik | Baik | PPOK, asma, emboli paru |
+| Gangguan difusi | Normal atau turun | Naik, terutama saat latihan | Baik | ILD, emfisema |
+| Pirau | Normal atau turun | Naik | Kurang | ARDS, pneumonia lobar, atelektasis, pirau jantung |
+Penyebab tersering di klinik adalah ketidaksesuaian V/Q. Pirau dicurigai bila PaO2 tetap rendah walaupun FiO2 tinggi.
+Hipoksia jaringan dapat terjadi tanpa hipoksemia.
+- Anemia dan keracunan CO menurunkan kandungan O2.
+- Syok menurunkan aliran darah.
+- Sianida menghalangi sel memakai O2.
+
+## s5 | Rasio PaO2/FiO2
+Rasio P/F = PaO2 / FiO2. Contoh: PaO2 80 dengan FiO2 0,4 memberi 200.
+T: ARDS menurut definisi Berlin 2012 (PEEP atau CPAP 5 cmH2O atau lebih)
+| P/F | Derajat |
+| Di atas 200 sampai 300 | Ringan |
+| Di atas 100 sampai 200 | Sedang |
+| 100 atau kurang | Berat |
+Diagnosis ARDS juga memerlukan awitan dalam 1 minggu, kekeruhan bilateral, dan edema yang tidak sepenuhnya dijelaskan oleh gagal jantung atau kelebihan cairan. Istilah ALI sudah ditinggalkan. Definisi global 2023 menambahkan pasien HFNO minimal 30 L/menit dan boleh memakai SpO2/FiO2 315 atau kurang dengan SpO2 97% atau kurang.
+
+## s6 | Menilai ventilasi dan gagal napas
+PaCO2 berbanding terbalik dengan ventilasi alveolar. Bila ventilasi alveolar turun menjadi setengah, PaCO2 menjadi dua kali.
+T: Jenis gagal napas
+| Jenis | Batas | Mekanisme | Contoh |
+| Tipe 1, hipoksemik | PaO2 di bawah 60 mmHg, PaCO2 normal atau rendah | V/Q, pirau, difusi | Pneumonia, ARDS, emboli paru, ILD |
+| Tipe 2, hiperkapnik | PaCO2 di atas 45-50 mmHg, biasanya dengan PaO2 rendah | Hipoventilasi alveolar | PPOK, neuromuskular, obat penekan napas |
+T: Membedakan hiperkapnia akut dan kronik
+| Keadaan | pH | PaCO2 | HCO3 |
+| Akut | Rendah | Tinggi | Normal atau naik sedikit |
+| Kronik | Normal atau hampir normal | Tinggi | Tinggi |
+| Akut pada kronik | Rendah | Sangat tinggi | Tinggi |
+!box err|PaCO2 normal pada serangan asma
+Pasien serangan asma biasanya hiperventilasi sehingga PaCO2 rendah. PaCO2 yang normal atau naik menandakan kelelahan dan ancaman henti napas.
+!end
+
+## s7 | Target terapi oksigen
+T: Target SpO2
+| Kelompok | Target |
+| Sebagian besar pasien akut | 94-98% |
+| Risiko hiperkapnia: PPOK, neuromuskular, kifoskoliosis, obesitas hipoventilasi | 88-92% |
+| Keracunan CO | O2 100% tanpa memandang SpO2 |
+Pada risiko hiperkapnia, mulai O2 24-28% dengan masker Venturi dan ulangi gas darah dalam 30-60 menit. O2 berlebih menaikkan PaCO2 terutama karena mengganggu penyesuaian V/Q dan melepas CO2 dari hemoglobin. Penurunan dorongan napas memberi pengaruh yang lebih kecil.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Dakin J, Mottershaw M, Kourteli E. Making Sense of Lung Function Tests. 2nd ed. Boca Raton: CRC Press; 2017.
+ref: West JB, Luks AM. West's Respiratory Physiology: The Essentials. 11th ed. Philadelphia: Wolters Kluwer; 2021.
+ref: ARDS Definition Task Force. Acute respiratory distress syndrome: the Berlin Definition. JAMA 2012;307:2526-2533. doi:10.1001/jama.2012.5669
+ref: Matthay MA, Arabi Y, Arroliga AC, et al. A new global definition of acute respiratory distress syndrome. Am J Respir Crit Care Med 2024;209:37-47. doi:10.1164/rccm.202303-0558WS
+ref: O'Driscoll BR, Howard LS, Earis J, Mak V. BTS guideline for oxygen use in adults in healthcare and emergency settings. Thorax 2017;72(Suppl 1):ii1-ii90. doi:10.1136/thoraxjnl-2016-209729

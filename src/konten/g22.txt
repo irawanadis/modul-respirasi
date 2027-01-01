@@ -1,0 +1,150 @@
+# g22 | C | Efek samping obat TB resistan | Mengenali, menilai derajat, dan menangani efek samping OAT RO tanpa menghentikan pengobatan lebih awal dari yang diperlukan.
+
+## s1 | Prinsip penanganan
+1. Pantau setiap hari saat pasien minum obat dan secara terjadwal setiap bulan.
+2. Cari penyebab lain. Ikterus, misalnya, dapat berasal dari hepatitis virus atau sumbatan empedu.
+3. Tentukan derajatnya.
+4. Derajat ringan sampai sedang: lanjutkan OAT dan berikan obat penunjang.
+5. Derajat berat: turunkan dosis atau hentikan obat penyebab. Keputusan menghentikan permanen diambil tim ahli klinis.
+6. Catat dan laporkan semua kejadian.
+T: Derajat umum
+| Derajat | Arti |
+| 1 | Ringan, aktivitas tidak terganggu |
+| 2 | Sedang, aktivitas terganggu sebagian |
+| 3 | Berat, aktivitas sangat terganggu dan perlu tindakan |
+| 4 | Mengancam jiwa atau cacat |
+Risiko lebih tinggi pada usia lanjut, berat badan sangat kurang, diabetes, HIV, serta penyakit ginjal dan hati.
+
+## s2 | Obat dan efek samping utamanya
+T: Efek samping menurut obat
+| Obat | Yang paling perlu dipantau |
+| Bedaquilin | QT panjang, SGOT dan SGPT naik |
+| Levofloksasin, moksifloksasin | QT panjang, tendinopati, gangguan tidur |
+| Linezolid | Anemia dan trombositopenia, neuropati, neuritis optik, asidosis laktat |
+| Klofazimin | Kulit dan mata menggelap, QT panjang, nyeri perut |
+| Sikloserin | Depresi, psikosis, kejang |
+| Delamanid | QT panjang, terutama pada albumin rendah |
+| Pretomanid | Hepatotoksik |
+| Etambutol | Neuritis optik |
+| Pirazinamid | Hepatotoksik, asam urat naik |
+| Etionamid | Mual berat, hipotiroid, hepatotoksik; teratogenik |
+| Isoniazid dosis tinggi | Neuropati, hepatotoksik |
+| Amikasin, streptomisin | Gangguan pendengaran permanen, nefrotoksik |
+| PAS | Diare, hipotiroid |
+T: Penghentian permanen karena efek samping (rerata tertimbang meta-analisis)
+| Obat | Persen |
+| Bedaquilin | 2,4 |
+| Moksifloksasin | 2,9 |
+| Klofazimin | 3,6 |
+| Etambutol | 4,0 |
+| Levofloksasin | 4,1 |
+| Streptomisin | 4,5 |
+| Sikloserin | 7,8 |
+| Pirazinamid | 8,8 |
+| Etionamid | 9,5 |
+| Amikasin | 10,3 |
+| PAS | 14,3 |
+| Linezolid | 17,2 |
+Angka linezolid sebagian besar berasal dari dosis 1.200 mg atau pemakaian panjang. Dosis 600 mg lebih dapat ditoleransi.
+
+## s3 | Saluran cerna dan hati
+Mual dan muntah adalah efek samping tersering. Singkirkan hepatitis, lalu atur waktu minum obat, beri makanan ringan, ondansetron atau metoklopramid, serta penghambat pompa proton bila ada gastritis. Ondansetron juga memperpanjang QT. Antasida berisi magnesium atau aluminium dan sukralfat diberi jarak minimal 2 jam dari fluorokuinolon. Muntah berat memerlukan cairan dan pemeriksaan K, Mg, Ca, serta kreatinin.
+T: Gangguan hati
+| Keadaan | Tindakan |
+| SGPT kurang dari 3 kali batas atas tanpa gejala | Lanjutkan, periksa mingguan |
+| SGPT 3 kali atau lebih dengan gejala, 5 kali atau lebih tanpa gejala, atau bilirubin di atas 2 mg/dL | Hentikan semua obat yang mungkin menyebabkan |
+| Sudah hampir normal | Mulai obat berisiko rendah (E, fluorokuinolon, Cfz, Cs), lalu obat lain satu per satu tiap 3 hari sambil memeriksa SGPT |
+| Naik lagi | Hentikan obat yang terakhir ditambahkan secara permanen |
+Pirazinamid menyebabkan hepatotoksisitas paling berat dan dapat menetap setelah obat dihentikan. Bedaquilin dan pretomanid juga dapat menaikkan SGPT.
+
+## s4 | Jantung: QT panjang
+Hitung QTcF dari sadapan II atau V5. Ukur QT dari awal QRS sampai akhir gelombang T, ambil yang terpanjang dari 3 denyut.
+QTcF = QT / akar pangkat tiga dari RR (detik). Contoh: QT 320 ms dan RR 0,8 detik. Akar pangkat tiga 0,8 = 0,928, sehingga QTcF = 345 ms. Hitung di [[viz:qtcf|kalkulator QTcF]].
+T: Batas QTcF
+| Hasil | Pria | Wanita |
+| Normal | Di bawah 430 ms | Di bawah 450 ms |
+| Batas | 430-450 ms | 450-470 ms |
+| Memanjang | Di atas 450 ms | Di atas 470 ms |
+| Berbahaya | 500 ms atau lebih, atau naik 60 ms dari awal | Sama |
+T: Tindakan
+| QTcF | Tindakan |
+| Batas atas sampai 499 ms, tanpa gejala | Periksa K, Mg, Ca, dan TSH; koreksi; ganti obat lain yang memperpanjang QT; pertimbangkan Mfx diganti Lfx; EKG tiap minggu |
+| 500 ms atau lebih, tanpa gejala | Ulangi setelah 30 menit. Bila tetap, hentikan obat penunjang penyebab dan Mfx, lalu Cfz dan Bdq menurut keputusan tim; rawat dan monitor |
+| Sinkop, palpitasi, atau aritmia | Rawat, hentikan semua obat pemanjang QT, koreksi elektrolit, monitor jantung |
+Target elektrolit: K di atas 4 mEq/L dan Mg di atas 1,8 mg/dL. Penyebab lain mencakup infark, gagal jantung, hipotiroid, makrolid, amiodaron, antihistamin tertentu, antidepresan, antipsikotik, dan ondansetron.
+
+## s5 | Saraf, penglihatan, dan pendengaran
+T: Neuropati perifer
+| Derajat | Ciri | Tindakan |
+| 1 | Kesemutan ringan | Hentikan Lzd dan Cs sementara; bila membaik, mulai lagi Lzd 300 mg/hari atau 600 mg 3 kali seminggu |
+| 2 atau lebih | Nyeri, kelemahan, gangguan aktivitas | Hentikan Lzd permanen |
+Cari diabetes, HIV, alkohol, hipotiroid, defisiensi B12, dan spondilitis. Berikan piridoksin sampai 100-200 mg/hari, amitriptilin 25 mg malam bila EKG aman, atau gabapentin. Ajarkan perawatan kaki, latihan keseimbangan, dan alas kaki yang aman.
+Neuritis optik menurunkan tajam penglihatan dan penglihatan warna, mulai dari hijau dan merah. Uji Ishihara dan tajam penglihatan setiap bulan. Hentikan etambutol dan linezolid segera bila dicurigai karena kerusakan dapat permanen.
+T: Ototoksisitas karena obat injeksi
+| Hal | Batas |
+| Ambang dengar awal 25 dB atau kurang | Dapat dipakai dengan audiometri tiap bulan |
+| Ambang dengar awal 26 dB atau lebih | Hindari obat injeksi |
+| Ototoksik | Turun 20 dB atau lebih pada satu frekuensi, 10 dB atau lebih pada dua frekuensi berdekatan, atau hilang respons pada tiga frekuensi berurutan |
+Hentikan obat injeksi begitu kriteria terpenuhi. Gangguan pendengaran tidak pulih.
+
+## s6 | Kejiwaan, kejang, dan tidur
+- Depresi dan psikosis: sikloserin, isoniazid, fluorokuinolon, etionamid. Skrining setiap bulan dan tanyakan pikiran bunuh diri secara langsung. Hentikan sikloserin bila ada psikosis atau risiko bunuh diri, lalu rujuk ke psikiater.
+- SSRI dan antidepresan trisiklik tidak dipakai bersama linezolid tanpa pertimbangan ahli karena risiko sindrom serotonin.
+- Kejang: hentikan sikloserin, isoniazid dosis tinggi, dan fluorokuinolon sementara. Periksa glukosa, Na, Ca, Mg, kreatinin, dan kemungkinan tuberkuloma.
+- Gangguan tidur: minum fluorokuinolon pada pagi hari.
+
+## s7 | Ginjal dan elektrolit
+Klirens kreatinin Cockcroft-Gault = (140 - usia) x BB / (72 x kreatinin), dikali 0,85 pada wanita. Hitung di [[viz:cg|kalkulator klirens kreatinin]].
+T: Dosis bila klirens di bawah 30 mL/menit atau hemodialisis
+| Obat | Dosis |
+| Isoniazid | 300 mg tiap hari, atau 900 mg 3 kali seminggu |
+| Pirazinamid | 25-35 mg/kg 3 kali seminggu |
+| Etambutol | 15-25 mg/kg 3 kali seminggu |
+| Levofloksasin | 750-1.000 mg 3 kali seminggu |
+| Moksifloksasin | 400 mg tiap hari |
+| Sikloserin | 250 mg tiap hari, atau 500 mg 3 kali seminggu |
+| Etionamid | Tidak berubah |
+| Linezolid, klofazimin | Tidak berubah |
+| Amikasin, streptomisin | 12-15 mg/kg 2-3 kali seminggu; sebaiknya dihindari |
+Obat diberikan setelah hemodialisis. Obat injeksi dihentikan bila fungsi ginjal memburuk. Aminoglikosida dan kapreomisin juga dapat menimbulkan hipokalemia serta hipomagnesemia; koreksinya dibahas di [[g16-s3|bab kalium]].
+
+## s8 | Darah dan asidosis laktat
+T: Supresi sumsum tulang karena linezolid
+| Parameter | Derajat 1 | Derajat 2 | Derajat 3 | Derajat 4 |
+| Hb (g/dL) | 10,5-9,5 | 9,4-8,0 | 7,9-6,5 | Di bawah 6,5 |
+| Trombosit (/µL) | 75.000-99.999 | 50.000-74.999 | 20.000-49.999 | Di bawah 20.000 |
+| Neutrofil (/µL) | 1.000-1.500 | 750-999 | 500-749 | Di bawah 500 |
+Derajat 1 dipantau ketat dan dosis linezolid dapat diturunkan. Derajat 2 memerlukan penghentian sementara, lalu mulai lagi dengan dosis lebih rendah setelah membaik. Derajat 3-4 memerlukan penghentian dan transfusi sesuai indikasi.
+Asidosis laktat karena linezolid menimbulkan mual, muntah, nyeri perut, dan napas Kussmaul. Periksa gas darah dan laktat, hentikan linezolid, dan jangan memulainya lagi.
+
+## s9 | Tiroid, sendi, tendon, dan kulit
+T: Hipotiroid karena etionamid atau PAS
+| Derajat | Tindakan |
+| 1, TSH naik tanpa gejala | Lanjutkan obat, pantau |
+| 2-3, bergejala | Lanjutkan obat dan beri levotiroksin |
+| 4, mengancam jiwa | Hentikan obat penyebab dan beri levotiroksin |
+Diagnosis ditegakkan dengan TSH. Skor Billewicz membantu bila TSH belum tersedia: lebih dari +19 mendukung hipotiroid, -24 sampai +19 meragukan, dan kurang dari -24 mendukung eutiroid. Hitung di [[viz:billewicz|kalkulator Billewicz]]. Fungsi tiroid biasanya pulih setelah obat selesai.
+- Nyeri sendi dan asam urat naik sering terjadi pada pirazinamid. Beri antinyeri dan latihan ruang gerak. Asam urat tinggi tanpa gejala tidak diobati. Hentikan pirazinamid pada gout akut.
+- Tendinopati fluorokuinolon paling sering mengenai Achilles, terutama pada usia di atas 60 tahun dan pemakai steroid. Istirahatkan tendon, hentikan fluorokuinolon, dan kerjakan uji Thompson. Setelah nyeri turun, mulai latihan isometrik lalu eksentrik bertahap. Ruptur dirujuk ke ortopedi.
+- Warna kulit menggelap karena klofazimin memudar dalam beberapa bulan sampai tahun setelah obat dihentikan.
+- Ruam ringan diberi antihistamin. Hentikan semua obat bila ada demam, lepuh, luka mukosa, atau sesak.
+
+## s10 | Gambaran di RSUP Dr. Kariadi
+T: Efek samping pada 92 pasien TB MDR, Maret 2013 sampai Juni 2015
+| Efek samping | Jumlah | Persen |
+| Mual dan muntah | 69 | 75,0 |
+| Hiperurisemia | 54 | 58,7 |
+| Artralgia | 43 | 46,7 |
+| Ototoksik | 18 | 19,6 |
+| Gangguan jiwa | 7 | 7,6 |
+| Hipokalemia | 6 | 6,5 |
+| Hipotiroid | 3 | 3,3 |
+| Hepatotoksik | 1 | 1,1 |
+Data ini berasal dari masa pemakaian kanamisin. Penggunaan paduan oral menurunkan ototoksisitas, sehingga perhatian bergeser ke QT, neuropati, dan supresi sumsum tulang.
+ref: World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment and care. Geneva: WHO; 2025.
+ref: Kementerian Kesehatan Republik Indonesia. Petunjuk Teknis Penatalaksanaan Tuberkulosis Resistan Obat di Indonesia. Jakarta: Kemenkes RI; 2020.
+ref: Lan Z, Ahmad N, Baghaei P, et al. Drug-associated adverse events in the treatment of multidrug-resistant tuberculosis: an individual patient data meta-analysis. Lancet Respir Med 2020;8:383-394. doi:10.1016/S2213-2600(20)30047-3
+ref: Curry International Tuberculosis Center. Drug-Resistant Tuberculosis: A Survival Guide for Clinicians. 3rd ed. Oakland: Curry International Tuberculosis Center; 2016.
+ref: Piubello A, Ait-Khaled N, Caminero JA, et al. Field Guide for the Management of Drug-Resistant Tuberculosis. Paris: International Union Against Tuberculosis and Lung Disease; 2018.
+ref: Tsai WC, Yang YM. Fluoroquinolone-associated tendinopathy. Chang Gung Med J 2011;34(5):461-467.
+ref: Pawa LD. Studi Epidemiologi Efek Samping Pasien TB MDR di RSUP Dr. Kariadi Semarang; 2016.

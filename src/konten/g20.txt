@@ -1,0 +1,129 @@
+# g20 | C | TB sensitif obat | Mendiagnosis TB dengan tes cepat molekuler, mengklasifikasikan pasien, memberikan OAT kombinasi dosis tetap, dan memantau hasilnya.
+
+## s1 | Gejala dan klasifikasi
+Gejala TB paru adalah batuk, dahak yang dapat bercampur darah, sesak, nyeri dada, demam lama, keringat malam, nafsu makan dan berat badan turun, serta lemah. Kecurigaan lebih tinggi pada kontak erat, HIV, diabetes, penghuni lapas, asrama, atau panti.
+T: Definisi pasien
+| Jenis | Isi |
+| Terkonfirmasi bakteriologis | Mikroskopis, TCM, atau biakan positif dari dahak atau spesimen lain |
+| Terdiagnosis klinis | Bakteriologis negatif atau tidak diperiksa, tetapi klinis, foto toraks, histopatologi, atau sistem skor anak mendukung |
+T: Klasifikasi yang dicatat
+| Dasar | Kategori |
+| Letak | Paru atau ekstraparu. TB milier termasuk TB paru. Limfadenitis toraks atau efusi tanpa lesi paru termasuk ekstraparu |
+| Riwayat | Baru (OAT kurang dari 1 bulan), kambuh, gagal, putus berobat, lain-lain |
+| Uji kepekaan | Sensitif, monoresisten, poliresisten, RR, MDR, pre-XDR, XDR |
+| HIV | Positif, negatif, tidak diketahui |
+
+## s2 | Pemeriksaan bakteriologis
+Dahak yang baik bervolume 3-5 mL dan mukopurulen. Kumpulkan dua dahak. Spesimen lain mencakup cairan serebrospinal, jaringan, kelenjar limfe, dan bilas lambung.
+T: Pilihan pemeriksaan
+| Pemeriksaan | Yang ditemukan | Lama | Keterbatasan |
+| TCM (Xpert) | M. tuberculosis dan resistansi rifampisin | Sekitar 2 jam | Tidak dipakai untuk memantau pengobatan karena DNA kuman mati tetap terbaca |
+| Mikroskopis BTA | Basil tahan asam | Hari yang sama | Tidak membedakan M. tuberculosis dari mikobakteri lain |
+| LPA lini 1 | Resistansi isoniazid dan rifampisin | 2 hari | Membutuhkan bakteri cukup |
+| LPA lini 2 | Resistansi fluorokuinolon dan injeksi | 2 hari | Sama |
+| Biakan cair | Pertumbuhan kuman | 2-6 minggu | Mahal, risiko kontaminasi |
+| Biakan padat | Pertumbuhan kuman | 2-8 minggu | Lama |
+| Uji kepekaan fenotipik | Resistansi banyak obat | 1-4 minggu setelah biakan | Lama |
+TCM adalah pemeriksaan awal untuk semua terduga TB, dewasa maupun anak, paru maupun ekstraparu. Fasilitas tanpa TCM merujuk dahak. Bila tetap memakai mikroskopis karena kendala jarak, hasil positif dilanjutkan dengan TCM untuk mengetahui resistansi rifampisin.
+
+## s3 | Menindaklanjuti hasil TCM
+T: Hasil pertama
+| Hasil | Tindakan |
+| MTB positif, rifampisin sensitif | Mulai OAT lini pertama. Pada riwayat pengobatan, periksa juga kepekaan isoniazid |
+| MTB positif, rifampisin resisten, risiko tinggi RO | Mulai alur TB RO dan kirim LPA lini 2 serta uji kepekaan |
+| MTB positif, rifampisin resisten, risiko rendah RO | Ulangi TCM satu kali; pakai hasil ulangan yang memberi MTB positif |
+| MTB positif, rifampisin indeterminate | Mulai OAT lini pertama dan ulangi TCM satu kali |
+| MTB negatif | Foto toraks, pertimbangkan antibiotik spektrum luas, nilai kemungkinan TB klinis |
+| Error, invalid, tidak ada hasil | Ulangi satu kali |
+T: Setelah TCM diulang
+| Hasil pertama | Hasil kedua | Risiko tinggi RO | Risiko rendah RO |
+| Rif resisten | Rif resisten | Tidak perlu diulang | TB RO |
+| Rif resisten | Rif sensitif | Tidak perlu diulang | TB SO |
+| Rif resisten | Indeterminate, negatif, atau gagal | Tidak perlu diulang | TB SO |
+| Gagal | Rif resisten | TB RO | TB SO |
+| Gagal atau indeterminate | Rif sensitif | TB SO | TB SO |
+| Gagal | Negatif | Cari diagnosis lain | Cari diagnosis lain |
+| Gagal | Indeterminate | Tim ahli klinis | TB SO |
+| Gagal | Gagal | Tim ahli klinis | Tim ahli klinis |
+| Indeterminate | Rif resisten | TB RO | TB SO |
+| Indeterminate | Negatif, indeterminate, atau gagal | Tim ahli klinis | TB SO |
+Tabel ini mengikuti alur program Indonesia tahun 2021. Hasil rifampisin resisten pada pasien risiko rendah tetap perlu dibahas bersama tim ahli bila klinis memburuk.
+Tulisan very low, low, medium, dan high pada hasil TCM menunjukkan jumlah kuman. Tulisan itu tidak menunjukkan risiko resistansi.
+
+## s4 | Prinsip OAT
+T: Peran obat lini pertama
+| Obat | Membunuh kuman cepat | Mensterilkan lesi | Mencegah resistansi |
+| Isoniazid (H) | Tinggi | Rendah | Tinggi |
+| Rifampisin (R) | Tinggi | Tinggi | Tinggi |
+| Pirazinamid (Z) | Rendah | Tinggi pada suasana asam | Rendah |
+| Etambutol (E) | Sedang | Rendah | Tinggi |
+Kuman hidup dalam beberapa populasi. Kuman yang tumbuh cepat berada di kavitas kaya oksigen dan jumlahnya besar. Kuman yang tumbuh lambat berada di makrofag yang asam dan dihambat pirazinamid. Kuman yang aktif sesekali dibunuh terutama oleh rifampisin. Kombinasi obat mencegah mutan resisten terseleksi, sedangkan fase lanjutan mencegah kambuh.
+Syarat pengobatan: minimal 4 obat pada fase awal, dosis sesuai berat badan, diminum teratur dengan pengawas menelan obat, dan selesai sampai akhir. Daya tular biasanya turun setelah 2 minggu pengobatan yang efektif.
+
+## s5 | Paduan dan dosis harian
+Paduan standar 2RHZE/4RH setiap hari. Paduan ini dipakai untuk pasien baru, kambuh, dan kembali setelah putus berobat selama rifampisinnya sensitif. Kategori 2 dengan streptomisin tidak lagi dianjurkan.
+T: KDT harian dewasa
+| Berat badan | Fase awal 2 bulan: RHZE 150/75/400/275 mg | Fase lanjutan 4 bulan: RH 150/75 mg |
+| 30-39 kg | 2 tablet | 2 tablet |
+| 40-54 kg | 3 tablet | 3 tablet |
+| 55-70 kg | 4 tablet | 4 tablet |
+| Di bawah 30 kg atau di atas 70 kg | Rujuk untuk penentuan dosis | Rujuk untuk penentuan dosis |
+Panduan WHO memakai 5 tablet untuk berat di atas 70 kg. Ikuti juknis nasional yang berlaku. Hitung di [[viz:kdt|kalkulator dosis KDT]].
+T: Dosis obat lepas dewasa
+| Obat | Dosis harian | Paling banyak |
+| Isoniazid | 5 mg/kg (4-6) | 300 mg |
+| Rifampisin | 10 mg/kg (8-12) | 600 mg |
+| Pirazinamid | 25 mg/kg (20-30) | 2.000 mg |
+| Etambutol | 15 mg/kg (15-20) | 1.600 mg |
+Meningitis dan TB tulang umumnya diobati 9-12 bulan. Kortikosteroid diberikan pada meningitis TB. Pada HIV, antiretroviral dimulai dalam 2 minggu setelah OAT, kecuali pada meningitis.
+
+## s6 | Efek samping OAT lini pertama
+T: Efek samping dan tindakan
+| Obat | Efek samping | Tindakan |
+| Isoniazid | Kesemutan, psikosis, kejang, hepatitis | Piridoksin; hentikan pada hepatitis |
+| Rifampisin | Urine dan keringat merah, mual, sindrom flu, trombositopenia, anemia hemolitik, sesak | Warna merah tidak berbahaya; hentikan permanen pada trombositopenia atau hemolisis |
+| Pirazinamid | Hepatitis, mual, nyeri sendi, asam urat naik | Antinyeri; hentikan pada hepatitis atau gout akut |
+| Etambutol | Tajam penglihatan turun, buta warna merah hijau | Hentikan segera dan rujuk ke dokter mata |
+| Streptomisin | Gangguan pendengaran dan keseimbangan, nefrotoksik, anafilaksis | Hentikan; dilarang saat hamil |
+T: Hepatitis akibat OAT
+| Keadaan | Tindakan |
+| SGPT 3 kali batas atas atau lebih dengan gejala | Hentikan H, R, dan Z |
+| SGPT 5 kali batas atas atau lebih tanpa gejala | Hentikan H, R, dan Z |
+| Bilirubin di atas 2 mg/dL atau ikterus | Hentikan H, R, dan Z |
+| SGPT turun di bawah 2 kali batas atas | Mulai lagi satu per satu, dimulai dengan rifampisin, lalu isoniazid, dengan jeda 3-7 hari |
+T: Reaksi hipersensitivitas menurut Gell dan Coombs
+| Tipe | Mekanisme | Contoh pada obat |
+| I | IgE, dalam menit | Urtikaria, anafilaksis |
+| II | Antibodi terhadap sel | Anemia hemolitik, trombositopenia |
+| III | Kompleks imun | Vaskulitis, serum sickness |
+| IV | Sel T, hari sampai minggu | Ruam makulopapular, SJS/TEN, DRESS |
+Reaksi obat tipe A berhubungan dengan dosis dan dapat diduga. Reaksi tipe B tidak dapat diduga dan mencakup alergi.
+
+## s7 | Pemantauan dan hasil akhir
+T: Jadwal dahak pada TB paru terkonfirmasi
+| Waktu | Bila BTA negatif | Bila BTA positif |
+| Akhir bulan ke-2 | Lanjut RH | Lanjut RH, ulangi pada akhir bulan ke-3 |
+| Akhir bulan ke-5 | Lanjut | Gagal; periksa TCM dan uji kepekaan |
+| Akhir pengobatan | Sembuh atau lengkap | Gagal |
+Pemantauan TB SO memakai mikroskopis. Pantau juga berat badan, kepatuhan, dan gejala.
+T: Hasil pengobatan
+| Hasil | Arti |
+| Sembuh | Bakteriologis positif di awal, lalu negatif pada akhir pengobatan dan satu pemeriksaan sebelumnya |
+| Lengkap | Obat selesai tanpa bukti gagal, tetapi dahak akhir tidak diperiksa |
+| Gagal | Dahak tetap atau kembali positif pada bulan ke-5 atau lebih |
+| Putus berobat | Berhenti 2 bulan berturut-turut atau lebih |
+| Meninggal | Sebab apa pun selama pengobatan |
+T: Yang memperburuk hasil
+| Faktor | Contoh |
+| Pasien | Diabetes, HIV, gizi kurang, merokok, usia lanjut, penyakit ginjal atau hati, putus obat |
+| Kuman dan lesi | Jumlah kuman besar, kavitas, resistansi |
+| Layanan | Obat tidak tersedia, jarak jauh, efek samping tidak ditangani, biaya |
+!box rehab|Peran rehabilitasi
+Gejala sisa TB mencakup obstruksi, restriksi, bronkiektasis, dan dekondisi. Latihan terawasi dimulai setelah pasien tidak menular dan stabil. Nilai spirometri, 6MWT, serta kekuatan otot, lalu ajarkan bersihan jalan napas dan naikkan latihan bertahap.
+!end
+ref: Kementerian Kesehatan Republik Indonesia. Peraturan Menteri Kesehatan Nomor 67 Tahun 2016 tentang Penanggulangan Tuberkulosis. Jakarta: Kemenkes RI; 2016.
+ref: Kementerian Kesehatan Republik Indonesia, Direktorat Jenderal P2P. Surat Edaran Nomor 936 Tahun 2021 tentang Perubahan Alur Diagnosis dan Pengobatan Tuberkulosis di Indonesia. Jakarta: Kemenkes RI; 2021.
+ref: World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment and care. Geneva: WHO; 2025.
+ref: World Health Organization. WHO operational handbook on tuberculosis. Module 3: diagnosis. Geneva: WHO; 2020.
+ref: Caminero JA, editor. Guidelines for Clinical and Operational Management of Drug-Resistant Tuberculosis. Paris: International Union Against Tuberculosis and Lung Disease; 2013.
+ref: Saukkonen JJ, Cohn DL, Jasmer RM, et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. Am J Respir Crit Care Med 2006;174:935-952. doi:10.1164/rccm.200510-1666ST

@@ -1,0 +1,76 @@
+# g12 | B | Dasar keseimbangan asam basa | Menjelaskan sumber asam, peran dapar, paru, dan ginjal, serta istilah yang dipakai dalam gas darah.
+
+## s1 | Asam, basa, dan pH
+Asam melepas ion H+, sedangkan basa menerimanya. pH adalah logaritma negatif kadar H+. Kadar H+ normal hanya 40 nmol/L, sekitar sejuta kali lebih kecil daripada bikarbonat.
+T: Hubungan pH dan H+
+| pH | H+ (nmol/L) | pH | H+ (nmol/L) |
+| 7,00 | 100 | 7,35 | 45 |
+| 7,05 | 89 | 7,40 | 40 |
+| 7,10 | 79 | 7,45 | 35 |
+| 7,15 | 71 | 7,50 | 32 |
+| 7,20 | 63 | 7,55 | 28 |
+| 7,25 | 56 | 7,60 | 25 |
+| 7,30 | 50 | 7,65 | 22 |
+Di sekitar pH normal, kenaikan H+ 1 nmol/L menurunkan pH kira-kira 0,01. pH yang masih dapat ditoleransi sekitar 6,8-7,8.
+Sumber asam harian:
+- Asam volatil: sekitar 15.000-20.000 mmol CO2 dari metabolisme, dibuang paru.
+- Asam nonvolatil: sekitar 1 mEq/kg (50-100 mEq) dari protein, misalnya asam sulfat dan fosfat, dibuang ginjal.
+
+## s2 | Persamaan Henderson-Hasselbalch
+pH = 6,1 + log (HCO3 / (0,03 x PaCO2))
+Dengan HCO3 24 dan PaCO2 40, perbandingannya 24 : 1,2 atau 20 : 1, sehingga pH 7,40. pH ditentukan oleh perbandingan tersebut. HCO3 diatur ginjal, PaCO2 diatur paru.
+Bentuk praktisnya: H+ = 24 x PaCO2 / HCO3.
+Contoh memeriksa konsistensi: pH 7,34, PaCO2 35, HCO3 18. H+ = 24 x 35 / 18 = 46,7. Selisih 6,7 dari 40 setara penurunan pH sekitar 0,07, sehingga pH perkiraan 7,33. Hasil ini konsisten dengan pH terukur.
+
+## s3 | Tiga lapis pertahanan
+T: Pertahanan pH
+| Sistem | Waktu kerja | Cara |
+| Dapar kimia | Detik sampai menit | Bikarbonat, hemoglobin, albumin, fosfat, protein sel, dan tulang mengikat atau melepas H+ |
+| Paru | Mulai dalam menit, lengkap dalam 12-24 jam | Mengubah ventilasi dan PaCO2 |
+| Ginjal | Mulai dalam jam, lengkap dalam 3-5 hari | Menyerap kembali HCO3, membuang H+ sebagai asam tertitrasi dan NH4, membentuk HCO3 baru |
+Saat asidosis metabolik, kemoreseptor merangsang hiperventilasi dan PaCO2 turun. Saat hiperkapnia, ginjal menahan HCO3. Kompensasi mendekatkan pH ke normal tetapi jarang mengembalikannya sampai tepat normal. Alkalosis respiratorik kronik adalah pengecualian yang dapat mencapai pH normal.
+
+## s4 | Kerja ginjal
+Glomerulus menyaring sekitar 4.300-4.500 mEq HCO3 setiap hari. Hampir semuanya diserap kembali, terutama di tubulus proksimal (sekitar 80-90%). Duktus koligens membuang H+ dengan pompa proton, dan setiap H+ yang dibuang menghasilkan satu HCO3 baru.
+T: Faktor yang mengubah pembuangan H+
+| Menaikkan sekresi H+ dan reabsorpsi HCO3 | Menurunkan |
+| PaCO2 naik | PaCO2 turun |
+| H+ naik atau HCO3 turun | H+ turun atau HCO3 naik |
+| Volume ekstrasel turun | Volume ekstrasel naik |
+| Angiotensin II naik | Angiotensin II turun |
+| Aldosteron naik | Aldosteron turun |
+| Hipokalemia | Hiperkalemia |
+!box mech|Mengapa muntah memperpanjang alkalosis
+Muntah membuang HCl dan volume. Kekurangan volume menaikkan angiotensin II dan aldosteron, sehingga ginjal terus menyerap HCO3 dan membuang H+ serta K walaupun darah sudah alkalis. Cairan NaCl dan KCl memutus siklus ini.
+!end
+
+## s5 | Istilah yang sering tertukar
+T: Istilah dalam gas darah
+| Istilah | Arti |
+| Asidemia | pH darah di bawah 7,35 |
+| Alkalemia | pH darah di atas 7,45 |
+| Asidosis | Proses yang cenderung menurunkan pH |
+| Alkalosis | Proses yang cenderung menaikkan pH |
+| HCO3 aktual (ABC) | HCO3 pada PaCO2 pasien saat itu |
+| HCO3 standar (SBC) | HCO3 bila darah disetarakan ke PaCO2 40 mmHg, 37°C, dan hemoglobin jenuh O2 |
+| Base excess (BE) | Jumlah asam atau basa untuk mengembalikan pH ke 7,40 pada PaCO2 40 mmHg |
+| CO2 total | HCO3 ditambah CO2 terlarut, sekitar 1-2 mEq/L lebih tinggi daripada HCO3 |
+T: Membandingkan ABC dan SBC
+| Temuan | Arti |
+| Keduanya turun | Asidosis metabolik |
+| Keduanya naik | Alkalosis metabolik |
+| ABC lebih besar daripada SBC | Asidosis respiratorik |
+| ABC lebih kecil daripada SBC | Alkalosis respiratorik |
+Pasien dapat memiliki asidosis dan alkalosis bersamaan dengan pH normal. Karena itu kata asidosis dan alkalosis menunjuk pada proses, sedangkan asidemia dan alkalemia menunjuk pada hasil pH.
+
+## s6 | Tiga pendekatan
+T: Pendekatan asam basa
+| Pendekatan | Komponen metabolik | Kelebihan | Keterbatasan |
+| Boston | HCO3 dan rumus kompensasi, ditambah anion gap | Praktis, membedakan akut dan kronik | Menganggap HCO3 berdiri sendiri |
+| Kopenhagen | BE standar | Mudah di ICU | Tidak menjelaskan penyebab |
+| Stewart | Selisih ion kuat (SID), asam lemah total (Atot), dan PCO2 | Menjelaskan pengaruh klorida dan albumin | Perhitungan lebih banyak |
+SID kira-kira Na + K - Cl, normalnya sekitar 40 mEq/L. Infus NaCl 0,9% dalam jumlah besar menaikkan klorida, menurunkan SID, dan menyebabkan asidosis hiperkloremik. Albumin rendah mengurangi asam lemah dan cenderung menimbulkan alkalosis.
+ref: Preston RA. Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple. Miami: MedMaster.
+ref: Hall JE, Hall ME. Guyton and Hall Textbook of Medical Physiology. 14th ed. Philadelphia: Elsevier; 2021.
+ref: Berend K, de Vries APJ, Gans ROB. Physiological approach to assessment of acid-base disturbances. N Engl J Med 2014;371:1434-1445. doi:10.1056/NEJMra1003327
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.

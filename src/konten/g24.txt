@@ -1,0 +1,104 @@
+# g24 | C | Rangkuman angka dan ambang | Mengulang angka yang paling sering dipakai saat membaca hasil dan mengambil keputusan.
+
+## s1 | Faal paru
+T: Angka faal paru
+| Hal | Angka |
+| Ventilasi istirahat | 12-18 kali/menit, 400-500 mL, 5-8 L/menit |
+| Normal FEV1, FVC, TLC | 80-120% prediksi atau di atas LLN |
+| Normal FRC dan RV | 75-120% prediksi |
+| LLN | Persentil ke-5, z-score -1,645 |
+| Obstruksi | FEV1/FVC di bawah LLN; GOLD di bawah 0,70 pascabronkodilator |
+| Restriksi | TLC di bawah LLN |
+| Hiperinflasi | TLC di atas 120% |
+| Keterulangan | 0,150 L atau kurang |
+| BEV | 5% FVC atau 0,100 L |
+| Kalibrasi | 3 L, toleransi 3% |
+| Respons bronkodilator 2005 | 12% dan 200 mL |
+| Respons bronkodilator 2022 | Lebih dari 10% nilai prediksi |
+| Metakolin positif | FEV1 turun 20%; normal bila PC20 di atas 16 mg/mL |
+| Provokasi latihan positif | FEV1 turun 10% |
+| MVV | Sekitar 40 x FEV1 |
+| DLCO berat | Di bawah 40% |
+| FVC berbaring | Turun lebih dari 30% mengarah ke paralisis diafragma bilateral |
+| Batuk tidak efektif | PCF di bawah 160 L/menit atau MEP di bawah 40 cmH2O |
+| Penurunan FEV1 | Sekitar 30 mL/tahun; perokok rentan 60 mL/tahun |
+
+## s2 | Uji latih dan prabedah
+T: Angka uji latih dan prabedah
+| Hal | Angka |
+| MCID 6MWT | 30 m |
+| Hentikan 6MWT | SpO2 di bawah 80%, nyeri dada, sesak berat |
+| VO2 puncak normal | Di atas 84% prediksi |
+| VO2 puncak aman untuk reseksi paru | Di atas 20 mL/kg/menit |
+| VO2 puncak risiko sangat tinggi | Di bawah 10 mL/kg/menit |
+| Cadangan napas habis | VE/MVV di atas 85% |
+| Pneumonektomi | FEV1 di atas 2 L atau 80% |
+| Lobektomi | FEV1 di atas 1,5 L |
+| ppoFEV1 tidak dianjurkan | Di bawah 30% |
+| STOP-Bang tinggi | 5-8 |
+| AHI berat | 30 per jam atau lebih |
+
+## s3 | Gas darah dan elektrolit
+T: Angka gas darah
+| Hal | Angka |
+| pH, PaCO2, HCO3 | 7,35-7,45; 35-45 mmHg; 22-26 mEq/L |
+| PaO2 60 mmHg | SaO2 sekitar 90% |
+| Gradien A-a | Di bawah 15 mmHg pada dewasa muda |
+| ARDS | P/F 300 atau kurang |
+| Gagal napas | PaO2 di bawah 60 atau PaCO2 di atas 45-50 mmHg |
+| Winter | 1,5 x HCO3 + 8, plus minus 2 |
+| Alkalosis metabolik | 40 + 0,7 x (HCO3 - 24) |
+| Asidosis respiratorik | HCO3 naik 1 akut dan 3,5 kronik per 10 mmHg |
+| Alkalosis respiratorik | HCO3 turun 2 akut dan 4-5 kronik per 10 mmHg |
+| Anion gap | 8-16; koreksi 2,5 untuk setiap 1 g/dL albumin di bawah 4,5 |
+| Delta rasio | 1-2 |
+| Osmolal gap | Di bawah 10 |
+T: Angka elektrolit
+| Hal | Angka |
+| Na | 135-145 mEq/L |
+| Batas koreksi hiponatremia | 8-10 mEq/L per 24 jam, paling banyak 10-12 |
+| NaCl 3% | 513 mEq Na per liter; bolus 100-150 mL |
+| Batas penurunan hipernatremia | 10-12 mEq/L per 24 jam |
+| K | 3,5-5,0 mEq/L |
+| KCl perifer | 10 mEq/jam |
+| Hiperkalemia dengan EKG berubah | Kalsium glukonas 10% 10 mL |
+
+## s4 | PPOK dan asma
+T: Angka PPOK dan asma
+| Hal | Angka |
+| GOLD 1, 2, 3, 4 | FEV1 80, 50-79, 30-49, di bawah 30% |
+| Gejala bermakna | mMRC 2 atau CAT 10 |
+| Kelompok E GOLD 2026 | 1 eksaserbasi sedang atau berat |
+| Eosinofil untuk ICS | 300/µL atau lebih; di bawah 100 dihindari |
+| LTOT | PaO2 55 mmHg atau SaO2 88%; lebih dari 15 jam per hari |
+| Target O2 | 88-92% |
+| NIV | pH 7,35 atau kurang dan PaCO2 45 mmHg atau lebih |
+| Steroid eksaserbasi PPOK | Prednison 40 mg selama 5 hari |
+| Salbutamol nebulisasi | 2,5-5 mg |
+
+## s5 | Tuberkulosis
+T: Angka TB
+| Hal | Angka |
+| Risiko sakit dari infeksi laten | 10% seumur hidup; HIV 5-10% per tahun |
+| Mantoux | Batas 5, 10, 15 mm; dibaca 48-72 jam |
+| TCM | Sekitar 2 jam, dahak 3-5 mL |
+| KDT harian | 30-39 kg 2 tablet, 40-54 kg 3 tablet, 55-70 kg 4 tablet |
+| Hepatitis OAT | SGPT 3 kali dengan gejala, 5 kali tanpa gejala |
+| BPaLM | 26 minggu, usia 14 tahun ke atas |
+| Bedaquilin | 400 mg 2 minggu, lalu 200 mg 3 kali seminggu |
+| QTcF berbahaya | 500 ms atau naik 60 ms |
+| Pantauan setelah TB RO | Tiap 6 bulan selama 2 tahun |
+
+## s6 | Zat toksik
+T: Angka zat toksik
+| Hal | Angka |
+| Afinitas CO terhadap Hb | 200-300 kali O2 |
+| Waktu paruh COHb | 4-6 jam udara ruangan, 60-90 menit O2 100%, 20-30 menit hiperbarik |
+| Laktat yang mengarah ke sianida | 8-10 mmol/L atau lebih |
+| Hidroksokobalamin | 5 g IV dalam 15 menit |
+| Observasi fosgen dan NO2 | 24 jam atau lebih |
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Preston RA. Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple. Miami: MedMaster.
+ref: Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report. Tersedia di https://goldcopd.org
+ref: World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment and care. Geneva: WHO; 2025.

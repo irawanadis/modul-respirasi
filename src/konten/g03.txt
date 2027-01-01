@@ -1,0 +1,85 @@
+# g3 | A | Spirometri: indikasi, persiapan, dan prosedur | Menentukan kapan spirometri dikerjakan, menyiapkan pasien serta alat, dan memandu manuver sampai hasilnya dapat dibaca.
+
+## s1 | Indikasi
+T: Indikasi spirometri
+| Tujuan | Contoh |
+| Diagnosis | Sesak, batuk kronik, mengi, foto toraks atau gas darah abnormal; skrining perokok dan pekerja terpapar |
+| Pemantauan | Respons bronkodilator dan steroid, perjalanan PPOK, asma, ILD, penyakit neuromuskular; efek obat toksik paru |
+| Penilaian kecacatan | Program rehabilitasi, asuransi, kelayakan kerja |
+| Risiko tindakan | Persiapan operasi toraks atau abdomen atas |
+| Kesehatan masyarakat | Survei epidemiologi dan penyusunan nilai rujukan |
+Spirometri tidak menghasilkan diagnosis penyakit. Alat ini menunjukkan pola gangguan ventilasi, derajatnya, dan perubahannya dari waktu ke waktu.
+
+## s2 | Kontraindikasi
+Ekspirasi maksimal menaikkan tekanan toraks, abdomen, intrakranial, dan intraokular. Risiko manuver berasal dari kenaikan tekanan tersebut.
+T: Kontraindikasi spirometri
+| Kelompok | Panduan pemeriksaan spirometri Indonesia | ATS/ERS 2019 (semuanya relatif) |
+| Mata dan otak | Absolut: ablasio retina, tekanan intrakranial tinggi, lesi desak ruang otak | Aneurisma serebral, operasi otak dalam 4 minggu, gegar otak dengan gejala, operasi mata dalam 1 minggu |
+| Jantung dan pembuluh | Relatif: angina tidak stabil | Infark miokard dalam 1 minggu, tekanan darah sangat tinggi atau sangat rendah, aritmia bermakna, gagal jantung dekompensasi, hipertensi pulmonal tidak terkontrol, emboli paru tidak stabil, sinkop karena batuk |
+| Paru dan toraks | Relatif: hemoptisis tanpa sebab jelas, pneumotoraks | Pneumotoraks, operasi toraks dalam 4 minggu |
+| Abdomen dan lain-lain | Relatif: hernia, hernia nukleus pulposus | Operasi abdomen dalam 4 minggu, kehamilan trimester akhir, operasi sinus atau telinga dalam 1 minggu |
+| Infeksi | Tunda pada infeksi menular lewat udara | Dugaan infeksi saluran napas menular, termasuk TB |
+Panduan ATS/ERS 2019 tidak lagi memakai istilah kontraindikasi absolut. Manfaat dan risiko ditimbang untuk setiap pasien, lalu pemeriksaan dihentikan bila timbul nyeri, pusing, atau sinkop.
+
+## s3 | Persiapan pasien
+T: Yang dihindari sebelum pemeriksaan
+| Hal | Panduan Indonesia | ATS/ERS 2019 |
+| Merokok, termasuk vape | Lebih dari 1 jam | 1 jam |
+| Alkohol atau zat memabukkan | 4 jam | 8 jam |
+| Aktivitas berat | 30 menit | 1 jam |
+| Makan berat | 2 jam | Tidak dicantumkan |
+| Pakaian ketat | Dihindari | Dihindari |
+Obat inhalasi ditunda bila tujuannya diagnosis atau uji bronkodilator. Bila tujuannya menilai respons terapi yang sedang berjalan, obat tetap dipakai.
+T: Waktu penundaan bronkodilator sebelum uji bronkodilator
+| Obat | Panduan Indonesia | ATS/ERS 2019 |
+| SABA (salbutamol) | 6 jam | 4-6 jam |
+| SAMA (ipratropium) | Tidak dicantumkan | 12 jam |
+| LABA (formoterol, salmeterol) | 24 jam | 24 jam |
+| LABA 24 jam (indakaterol, vilanterol) | Tidak dicantumkan | 36 jam |
+| LAMA (tiotropium) | 48 jam | 36-48 jam |
+Sebelum mulai, catat identitas, usia, jenis kelamin, tinggi tanpa alas kaki, berat badan, riwayat merokok, obat terakhir, dan alasan rujukan.
+
+## s4 | Persiapan alat dan ruangan
+- Kalibrasi volume memakai syringe 3 L. Selisih yang diterima paling besar 3%, yaitu 2,91-3,09 L. ATS/ERS menganjurkan verifikasi setiap hari pemakaian; batas paling jarang dalam panduan Indonesia adalah sekali seminggu.
+- Ulangi verifikasi bila suhu ruangan berubah atau alat dipindahkan.
+- Suhu ruangan 17-35°C. Masukkan suhu agar alat mengoreksi volume ke kondisi tubuh (BTPS).
+- Pakai corong sekali pakai dan filter bakteri. Siapkan klip hidung, kursi bersandaran tangan, air minum, serta obat bronkodilator.
+T: Faktor koreksi BTPS
+| Suhu udara alat | Faktor |
+| 20°C | 1,102 |
+| 27°C | 1,063 |
+| 37°C | 1,000 |
+Udara yang dihembuskan mendingin dan menyusut di dalam alat. Volume 4,00 L yang terbaca pada 20°C setara dengan 4,00 x 1,102 = 4,41 L di dalam paru.
+
+## s5 | Prosedur kapasitas vital dan kapasitas vital paksa
+1. Jelaskan tujuan dan peragakan manuvernya.
+2. Dudukkan pasien tegak, kaki menapak lantai, dagu sedikit terangkat. Catat bila pemeriksaan dilakukan sambil berdiri.
+3. Pasang klip hidung. Gigi mengapit corong, lidah di bawah corong, bibir rapat.
+4. Minta pasien menarik napas sampai paru benar-benar penuh. Jeda di puncak inspirasi tidak lebih dari 2 detik.
+5. Minta pasien meniup sekeras dan secepat mungkin, lalu terus meniup sampai petugas menyuruh berhenti.
+6. Minta pasien menarik napas maksimal lagi agar terbentuk kurva inspirasi.
+7. Periksa bentuk kurva sebelum mengulang. Perbaiki instruksi sesuai kesalahan.
+8. Ulangi sampai ada 3 manuver yang layak dan 2 nilai terbesar berdekatan. Batas umumnya 8 manuver.
+Untuk kapasitas vital lambat, pasien bernapas biasa, menarik napas maksimal, lalu menghembuskan udara perlahan sampai habis. Selisih VC lambat yang lebih besar dari FVC menunjukkan udara terperangkap saat ekspirasi paksa.
+Contoh aba-aba: "Tarik napas dalam, dalam, penuh. Tiup! Terus, terus, terus. Tarik lagi sampai penuh."
+!box err|Hentikan pemeriksaan
+Hentikan bila pasien pusing berat, nyeri dada, sinkop, hemoptisis, atau FEV1 turun sampai di bawah 80% nilai awal.
+!end
+
+## s6 | Arus puncak ekspirasi
+Arus puncak ekspirasi (APE) diukur dengan peak flow meter yang mudah dibawa pulang.
+1. Posisikan jarum di angka nol.
+2. Pasien berdiri atau duduk tegak, menarik napas maksimal, lalu meniup sekuat tenaga dalam satu hentakan pendek.
+3. Ulangi 3 kali dan ambil nilai tertinggi.
+T: Penggunaan APE
+| Situasi | Cara membaca |
+| Asma di gawat darurat | Derajat serangan dan respons terapi |
+| Variabilitas harian | (tertinggi - terendah) dibagi rerata harian; rerata lebih dari 10% selama 2 minggu pada dewasa mendukung asma |
+| Respons bronkodilator | Naik 20% atau lebih mendukung asma bila spirometri tidak tersedia |
+| Asma kerja | Diukur 4 kali sehari atau lebih selama minimal 2 minggu, di hari kerja dan hari libur |
+| Asma karena latihan | Sebelum latihan dan beberapa kali setelahnya |
+APE sangat bergantung pada usaha dan tidak dapat membedakan obstruksi dari restriksi. Nilai terbaik pribadi lebih berguna daripada nilai prediksi. Hitung nilai prediksi Indonesia di [[viz:pneumo|kalkulator prediksi Pneumobile]].
+ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
+ref: Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS/ERS technical statement. Am J Respir Crit Care Med 2019;200(8):e70-e88. doi:10.1164/rccm.201908-1590ST
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention; 2024.

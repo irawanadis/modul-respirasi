@@ -1,0 +1,131 @@
+g1 | Anatomi | Luas permukaan pertukaran gas dewasa | Sekitar 50-100 m²
+g1 | Saraf | Persarafan diafragma | N. frenikus, C3-C5
+g1 | Transpor | Kandungan O2 arteri | 1,34 x Hb x SaO2 + 0,003 x PaO2
+g1 | Transpor | Bentuk utama pengangkutan CO2 | Bikarbonat
+g1 | Mekanika | Fungsi surfaktan | Menurunkan tegangan permukaan dan mencegah alveolus kecil kolaps
+g2 | Volume | TLC | IRV + TV + ERV + RV
+g2 | Volume | FRC | ERV + RV
+g2 | Volume | VC | IRV + TV + ERV
+g2 | Batas | LLN | Persentil ke-5 atau z-score -1,645
+g2 | Pola | Obstruksi | RV dan FRC naik; rasio FEV1/FVC turun
+g2 | Pola | Restriksi | TLC turun; rasio normal atau naik
+g3 | Persiapan | Jeda salbutamol sebelum spirometri | 4 jam
+g3 | Posisi | Posisi uji yang dianjurkan | Duduk tegak, kaki menapak, klip hidung
+g3 | APE | Zona hijau, kuning, merah | 80-100%, 50-79%, di bawah 50% nilai terbaik
+g3 | Alat | Batas kalibrasi semprit 3 L | Toleransi 3%
+g4 | Kelayakan | Batas BEV | 5% FVC atau 0,100 L, dipilih yang lebih besar
+g4 | Kelayakan | Keterulangan dewasa | Selisih dua FVC dan dua FEV1 terbesar 0,150 L atau kurang
+g4 | Mutu | Jumlah manuver | Minimal 3 yang layak, umumnya paling banyak 8
+g4 | Kesalahan | Kurva mendatar tiba-tiba sebelum 6 detik | Penghentian dini atau penutupan glotis
+g5 | Urutan | Tiga angka pertama | FEV1/FVC, FVC, lalu FEV1
+g5 | Obstruksi | Bentuk kurva | Cekung pada sisi ekspirasi
+g5 | Restriksi | Bentuk kurva | Kecil, tinggi, dan sempit
+g5 | Campuran | Syarat | Rasio dan TLC di bawah LLN
+g5 | Jalan napas besar | Ekstratoraks variabel | Kurva inspirasi mendatar
+g5 | Jalan napas besar | Intratoraks variabel | Kurva ekspirasi mendatar
+g5 | Jalan napas besar | Obstruksi menetap | Kedua kurva mendatar
+g6 | Bronkodilator | Kriteria 2005 | Naik 12% dan 200 mL
+g6 | Bronkodilator | Kriteria 2022 | Naik lebih dari 10% nilai prediksi
+g6 | Metakolin | PC20 normal | Di atas 16 mg/mL
+g6 | Latihan | Positif | FEV1 turun 10% atau lebih
+g6 | FeNO | Nilai tinggi pada dewasa | Di atas 50 ppb
+g6 | MVV | Perkiraan | 40 x FEV1
+g7 | Metode | Alat terbaik untuk TLC pada bula | Pletismografi tubuh
+g7 | DLCO | Hubungan dasar | DLCO = KCO x VA
+g7 | DLCO | Derajat berat | Di bawah 40% prediksi
+g7 | DLCO | Penyebab naik | Polisitemia, perdarahan alveolus, asma, obesitas
+g7 | Otot | PCF batuk tidak efektif | Di bawah 160 L/menit
+g7 | Otot | FVC berbaring turun lebih dari 30% | Paralisis diafragma bilateral
+g8 | 6MWT | Panjang lintasan baku | 30 m
+g8 | 6MWT | Perubahan bermakna | 30 m
+g8 | 6MWT | SpO2 untuk menghentikan uji | Di bawah 80%
+g8 | CPET | VO2 puncak normal | Di atas 84% prediksi
+g8 | CPET | Pembatas ventilasi | VE/MVV di atas 85%
+g8 | Tidur | AHI berat | 30 atau lebih per jam
+g8 | Tidur | Epworth abnormal | Di atas 10
+g9 | Reseksi | FEV1 aman untuk pneumonektomi | Di atas 2 L atau di atas 80%
+g9 | Reseksi | FEV1 aman untuk lobektomi | Di atas 1,5 L
+g9 | Reseksi | Rumus ppoFEV1 | FEV1 x (19 - segmen diangkat) / 19
+g9 | Reseksi | VO2 puncak risiko sangat tinggi | Di bawah 10 mL/kg/menit
+g10 | Pola | FVC dan FEV1 turun, rasio normal, TLC dan DLCO turun | Restriksi parenkim, misalnya ILD
+g10 | Pola | TLC turun, KCO naik, MIP turun | Kelemahan otot napas
+g10 | Pola | Rasio turun, TLC naik, DLCO turun | Emfisema
+g11 | Gas darah | PAO2 pada permukaan laut | FiO2 x 713 - PaCO2/0,8
+g11 | Gas darah | PaO2 60 mmHg | SaO2 sekitar 90%
+g11 | Gas darah | P50 | 27 mmHg
+g11 | Hipoksemia | Dua mekanisme dengan gradien normal | Hipoventilasi dan FiO2 rendah
+g11 | Hipoksemia | Kurang membaik dengan O2 | Pirau
+g11 | ARDS | Ringan, sedang, berat | Di atas 200-300; di atas 100-200; 100 atau kurang
+g11 | Kurva | Pergeseran ke kanan | Asidosis, CO2, demam, 2,3-DPG
+g12 | Asam basa | Kadar H+ | 24 x PaCO2 / HCO3
+g12 | Asam basa | H+ pada pH 7,40 | 40 nmol/L
+g12 | Asam basa | Waktu kompensasi | Dapar detik, paru menit sampai jam, ginjal 3-5 hari
+g12 | Asam basa | HCO3 aktual lebih besar daripada standar | Asidosis respiratorik
+g13 | Rumus | Winter | PaCO2 = 1,5 x HCO3 + 8, plus minus 2
+g13 | Rumus | Alkalosis metabolik | PaCO2 = 40 + 0,7 x (HCO3 - 24)
+g13 | Rumus | Asidosis respiratorik | HCO3 naik 1 akut, 3,5 kronik per 10 mmHg
+g13 | Rumus | Alkalosis respiratorik | HCO3 turun 2 akut, 4-5 kronik per 10 mmHg
+g13 | Rumus | Anion gap | Na - (Cl + HCO3)
+g13 | Rumus | Koreksi albumin | AG + 2,5 x (4,5 - albumin)
+g13 | Rumus | Delta rasio | (AG - 12) / (24 - HCO3); normal 1-2
+g13 | Rumus | Osmolalitas | 2 x Na + glukosa/18 + BUN/2,8
+g14 | Penyebab | Anion gap tinggi | Laktat, keton, uremia, metanol, etilen glikol, salisilat
+g14 | Penyebab | Anion gap normal | Diare, asidosis tubulus ginjal, NaCl berlebih
+g14 | Penyebab | Alkalosis metabolik responsif klorida | Muntah dan diuretik; Cl urine rendah
+g14 | Campuran | PPOK dengan diuretik | Asidosis respiratorik dan alkalosis metabolik
+g15 | Cairan | TBW pria dan wanita | 0,6 dan 0,5 x BB
+g15 | Natrium | Koreksi glukosa | Na naik 1,6 untuk setiap 100 mg/dL di atas 100
+g15 | Natrium | Batas koreksi hiponatremia | 8-10 mEq/L per 24 jam
+g15 | Natrium | Na dalam 1 L NaCl 3% | 513 mEq
+g15 | Natrium | Defisit air | TBW x (Na - 140) / 140
+g16 | Kalium | EKG hipokalemia | T mendatar, U, ST turun
+g16 | Kalium | EKG hiperkalemia | T runcing, P hilang, QRS lebar
+g16 | Kalium | Kecepatan KCl perifer | 10 mEq/jam
+g16 | Kalium | Urutan terapi hiperkalemia | Kalsium, pindahkan K ke sel, lalu buang K
+g17 | PPOK | Batas diagnosis | FEV1/FVC pascabronkodilator di bawah 0,70
+g17 | PPOK | GOLD 1-4 | 80; 50-79; 30-49; di bawah 30%
+g17 | PPOK | Kelompok E GOLD 2026 | 1 atau lebih eksaserbasi sedang atau berat
+g17 | PPOK | Obat awal kelompok B | LABA + LAMA
+g17 | PPOK | Eosinofil untuk menambah ICS saat kontrol | 100 atau lebih bila eksaserbasi dengan LABA + LAMA
+g17 | PPOK | Steroid eksaserbasi | Prednison 40 mg selama 5 hari
+g17 | PPOK | Komponen BODE | IMT, FEV1, mMRC, 6MWD
+g17 | Rehabilitasi | Waktu mulai setelah eksaserbasi | Dalam 4 minggu setelah pulang
+g18 | Inhalasi | Ukuran partikel untuk bronkus dan bronkiolus | 1-5 mikrometer
+g18 | Inhalasi | Tarikan napas MDI | Lambat dan dalam
+g18 | Inhalasi | Tarikan napas DPI | Cepat dan kuat
+g18 | Inhalasi | Pencegahan asma karena latihan | Salbutamol 2 semprot 15 menit sebelumnya
+g18 | Inhalasi | Setelah ICS | Berkumur dan buang airnya
+g19 | TB laten | Risiko sakit TB tanpa HIV | 10% seumur hidup
+g19 | TB laten | Dosis tuberkulin | 0,1 mL intradermal (5 TU PPD atau 2 TU RT-23)
+g19 | TB laten | Batas 5 mm | HIV, kontak baru, bekas TB, imunosupresi
+g19 | TB laten | Antigen IGRA | ESAT-6 dan CFP-10
+g19 | TB laten | 3HP | Isoniazid dan rifapentin sekali seminggu, 12 dosis
+g19 | TB laten | 1HP | Isoniazid dan rifapentin tiap hari, 28 dosis
+g20 | TB SO | Paduan | 2RHZE/4RH tiap hari
+g20 | TB SO | Isi 4KDT | R 150, H 75, Z 400, E 275 mg
+g20 | TB SO | Volume dahak | 3-5 mL mukopurulen
+g20 | TB SO | Arti very low pada TCM | Jumlah kuman sangat sedikit
+g20 | TB SO | Obat penyebab buta warna merah hijau | Etambutol
+g20 | TB SO | Gagal pengobatan | Dahak positif pada bulan ke-5 atau lebih
+g21 | TB RO | MDR | Resisten isoniazid dan rifampisin
+g21 | TB RO | Pre-XDR | MDR/RR dan fluorokuinolon
+g21 | TB RO | Grup A | Levofloksasin atau moksifloksasin, bedaquilin, linezolid
+g21 | TB RO | Grup B | Klofazimin, sikloserin atau terizidon
+g21 | TB RO | BPaLM | Bedaquilin, pretomanid, linezolid, moksifloksasin
+g21 | TB RO | Dosis bedaquilin | 400 mg/hari 2 minggu, lalu 200 mg 3 kali seminggu
+g21 | TB RO | Monoresisten isoniazid | 6 bulan R(H)ZE dan levofloksasin
+g22 | Efek samping | Obat pemanjang QT | Bedaquilin, moksifloksasin, klofazimin, delamanid
+g22 | Efek samping | QTcF | QT / akar pangkat tiga RR dalam detik
+g22 | Efek samping | Sikloserin | Depresi, psikosis, kejang
+g22 | Efek samping | Linezolid | Anemia, neuropati, neuritis optik, asidosis laktat
+g22 | Efek samping | Etionamid | Mual, hipotiroid, hepatotoksik
+g22 | Efek samping | Cockcroft-Gault | (140 - usia) x BB / (72 x kreatinin), x 0,85 pada wanita
+g23 | Toksik | Gas mudah larut | Amonia, HCl, HF, SO2; jalan napas atas
+g23 | Toksik | Gas sukar larut | Fosgen, NO2, ozon; edema paru tertunda
+g23 | Toksik | Asfiksia kimia | CO, sianida, H2S
+g23 | Toksik | Terapi CO | O2 100%, hiperbarik pada kasus berat
+g23 | Toksik | Antidotum sianida | Hidroksokobalamin 5 g IV
+g23 | Toksik | Antidotum organofosfat | Atropin dan pralidoksim
+g23 | Toksik | HF | Kalsium glukonas
+g24 | Angka | Target O2 pada risiko hiperkapnia | 88-92%
+g24 | Angka | QTcF berbahaya | 500 ms atau naik 60 ms

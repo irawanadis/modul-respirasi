@@ -1,0 +1,64 @@
+# g2 | A | Volume dan kapasitas paru | Mengenali setiap volume dan kapasitas, mengetahui mana yang terukur spirometri, dan menafsirkan perubahan pada obstruksi serta restriksi.
+
+## s1 | Empat volume dan empat kapasitas
+Volume adalah bagian terkecil yang tidak saling tumpang tindih. Kapasitas adalah gabungan dua volume atau lebih.
+fig: volume | Volume dan kapasitas paru. | Nilai rujukan untuk pria dewasa sehat. Nilai pada wanita sekitar 20-25% lebih kecil.
+T: Volume paru
+| Singkatan | Nama Indonesia | Arti | Nilai pria dewasa |
+| TV | Volume tidal | Udara setiap napas biasa | 500 mL |
+| IRV | Volume cadangan inspirasi (VCI) | Tambahan udara setelah inspirasi biasa | 3.000 mL |
+| ERV | Volume cadangan ekspirasi (VCE) | Udara yang masih dapat dikeluarkan setelah ekspirasi biasa | 1.100 mL |
+| RV | Volume residu (VR) | Udara yang tersisa setelah ekspirasi maksimal | 1.200 mL |
+T: Kapasitas paru
+| Singkatan | Nama Indonesia | Gabungan | Nilai pria dewasa |
+| IC | Kapasitas inspirasi (KI) | TV + IRV | 3.500 mL |
+| FRC | Kapasitas residu fungsional (KRF) | ERV + RV | 2.300 mL |
+| VC | Kapasitas vital (KV) | IRV + TV + ERV | 4.600 mL |
+| TLC | Kapasitas paru total (KPT) | VC + RV | 5.800 mL |
+!box exam|Tidak terukur spirometri
+RV, FRC, dan TLC tidak dapat diukur dengan spirometri karena ketiganya memuat udara yang tidak dapat dikeluarkan. Pengukurannya memerlukan pletismografi, dilusi helium, atau pembilasan nitrogen.
+!end
+
+## s2 | Parameter dinamis
+Parameter dinamis dihitung dari ekspirasi paksa sehingga bergantung pada waktu.
+T: Parameter ekspirasi paksa
+| Parameter | Arti | Manfaat |
+| FVC (KVP) | Volume total ekspirasi paksa | Turun pada restriksi, dan pada obstruksi berat karena udara terperangkap |
+| FEV1 (VEP1) | Volume pada detik pertama | Derajat gangguan, prognosis, pemantauan |
+| FEV1/FVC | Perbandingan keduanya | Pembeda obstruksi |
+| FEF25-75 | Aliran rata-rata di bagian tengah FVC | Petunjuk jalan napas kecil, tetapi variasinya besar |
+| PEF (APE) | Aliran tertinggi | Bergantung usaha; cocok untuk pemantauan serial asma |
+| MVV | Ventilasi maksimal, 12 detik dikali 5 | Cadangan ventilasi dan daya tahan otot napas |
+FEV6 adalah volume dalam 6 detik. Nilainya dapat menggantikan FVC pada pasien yang tidak kuat meniup sampai plateau.
+FVC, FEV1, dan VC naik sampai usia sekitar 20-25 tahun lalu menurun. FEV1 orang sehat turun sekitar 30 mL per tahun, sedangkan pada perokok yang rentan penurunannya sekitar 60 mL per tahun.
+
+## s3 | Yang menentukan volume paru
+- TLC ditentukan oleh keseimbangan otot inspirasi melawan daya lenting paru dan dinding dada. TLC turun bila paru kaku atau otot lemah.
+- FRC adalah titik seimbang antara paru yang cenderung mengempis dan dinding dada yang cenderung mengembang. FRC turun saat berbaring, obesitas, kehamilan, dan anestesi.
+- RV pada dewasa muda ditentukan otot ekspirasi dan kekakuan dinding dada. Pada usia lanjut dan PPOK, RV ditentukan jalan napas kecil yang menutup lebih awal.
+Nilai prediksi dihitung dari jenis kelamin, usia, dan tinggi badan. Tinggi badan paling menentukan. Pada kifoskoliosis atau amputasi tungkai, tinggi badan diperkirakan dari rentang lengan.
+
+## s4 | Batas normal dan LLN
+Ada dua cara menyatakan hasil rendah.
+T: Cara menentukan hasil rendah
+| Cara | Batas | Kelebihan | Kelemahan |
+| Persen prediksi tetap | FEV1, FVC, dan TLC 80-120%; FRC dan RV 75-120% | Mudah dihitung | Salah menilai orang muda, lanjut usia, dan tubuh pendek |
+| LLN (batas bawah normal) | Persentil ke-5, yaitu rerata dikurangi 1,645 simpang baku (z-score -1,645) | Memperhitungkan usia dan sebaran populasi | Membutuhkan persamaan rujukan yang sesuai |
+Rasio FEV1/FVC turun secara alami bersama usia. Batas tetap 0,70 dapat memberi diagnosis obstruksi berlebih pada lansia dan melewatkan obstruksi pada orang muda. Pedoman teknis ATS/ERS menganjurkan LLN. GOLD tetap memakai 0,70 setelah bronkodilator karena sederhana.
+Dalam populasi sehat, 5% orang tetap berada di bawah LLN. Hasil yang sedikit di bawah batas perlu dinilai bersama gejala dan paparan.
+
+## s5 | Pola perubahan volume
+T: Perubahan volume menurut pola
+| Parameter | Obstruksi | Restriksi parenkim | Kelemahan otot napas | Obesitas |
+| TLC | Normal atau naik | Turun | Turun | Normal atau sedikit turun |
+| FRC | Naik | Turun | Normal atau turun | Turun |
+| RV | Naik | Turun atau normal | Naik | Normal |
+| RV/TLC | Naik | Normal atau sedikit naik | Naik | Normal atau sedikit naik |
+| ERV | Normal atau turun | Turun | Turun | Turun jelas, sering menjadi kelainan tunggal |
+| FVC | Normal atau turun | Turun | Turun | Normal atau turun |
+Hiperinflasi berarti TLC di atas 120% prediksi. Air trapping berarti RV dan RV/TLC meningkat. Keduanya sering muncul bersama pada emfisema, sedangkan asma dapat menunjukkan air trapping dengan TLC normal.
+? FVC 62%, TLC 96%, RV 165%. Apakah ini restriksi? || Tidak. TLC normal menyingkirkan restriksi. FVC turun karena RV membesar, yaitu udara terperangkap.
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Hall JE, Hall ME. Guyton and Hall Textbook of Medical Physiology. 14th ed. Philadelphia: Elsevier; 2021.
+ref: Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J 2022;60:2101499. doi:10.1183/13993003.01499-2021

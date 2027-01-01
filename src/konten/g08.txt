@@ -1,0 +1,101 @@
+# g8 | A | Uji latih dan gangguan napas saat tidur | Melakukan dan membaca uji jalan, uji latih kardiopulmonal, serta skrining sleep apnea.
+
+## s1 | Uji jalan 6 menit
+Uji jalan 6 menit (6MWT) menilai kapasitas fungsional submaksimal. Pasien menentukan kecepatannya sendiri.
+1. Siapkan lintasan datar 30 m dengan kerucut di kedua ujung. Siapkan kursi, oksimeter, tensimeter, oksigen, dan skala Borg.
+2. Istirahatkan pasien 10 menit. Catat tekanan darah, denyut, SpO2, serta Borg sesak dan lelah.
+3. Minta pasien berjalan sejauh mungkin selama 6 menit. Pasien boleh berhenti dan bersandar, tetapi waktu terus berjalan.
+4. Beri kalimat penyemangat baku setiap menit. Jangan berjalan di samping pasien.
+5. Catat jarak, SpO2 terendah, denyut tertinggi, Borg akhir, jumlah berhenti, serta alasannya.
+6. Ulangi setelah istirahat 30 menit atau lebih bila hasil dipakai sebagai nilai awal. Ambil jarak terjauh karena uji kedua biasanya lebih jauh sekitar 25 m.
+T: Kapan uji tidak dilakukan atau dihentikan
+| Keadaan | Contoh |
+| Kontraindikasi utama | Infark miokard 3-5 hari terakhir, angina tidak stabil, aritmia tidak terkontrol, sinkop, endokarditis, emboli paru akut, gagal jantung dekompensasi, SpO2 istirahat 85% atau kurang tanpa oksigen |
+| Perhatian khusus | Denyut istirahat di atas 120 kali/menit, tekanan darah di atas 180/100 mmHg |
+| Hentikan | Nyeri dada, sesak tak tertahankan, kram, jalan sempoyongan, pucat, SpO2 di bawah 80%. Uji dapat dilanjutkan bila SpO2 pulih sampai 85% atau lebih |
+T: Membaca hasil
+| Hal | Batas |
+| Rerata orang sehat | Sekitar 500-580 m, bergantung usia dan jenis kelamin |
+| Perubahan yang terasa bagi pasien (MCID) | Sekitar 30 m |
+| Desaturasi bermakna | SpO2 turun 4% atau lebih, terutama sampai 88% atau kurang |
+| Risiko lebih tinggi pada PPOK | Jarak di bawah 350 m |
+
+## s2 | Persamaan prediksi jarak
+T: Persamaan prediksi 6MWD (TB cm, U tahun, BB kg)
+| Persamaan | Rumus |
+| Enright dan Sherrill, pria | 7,57 x TB - 5,02 x U - 1,76 x BB - 309 |
+| Enright dan Sherrill, wanita | 2,11 x TB - 2,29 x BB - 5,78 x U + 667 |
+| Nusdwinuringtyas, Indonesia 18-50 tahun | 586,254 + 0,622 x BB - 0,265 x TB - 63,343 x JK + 0,117 x U (JK: pria 0, wanita 1) |
+Persamaan Nusdwinuringtyas dibuat dari orang Indonesia sehat dengan lintasan 15 m. Lintasan pendek menambah jumlah putaran dan dapat memperpendek jarak, sehingga panjang lintasan perlu dicatat. Hitung di [[viz:sixmwt|kalkulator 6MWT]].
+
+## s3 | Uji jalan shuttle
+T: Perbandingan uji jalan lapangan
+| Hal | 6MWT | ISWT | ESWT |
+| Kecepatan | Ditentukan pasien | Naik setiap menit mengikuti bunyi | Tetap |
+| Lintasan | 30 m | Dua kerucut berjarak 9 m, satu putaran 10 m | 10 m |
+| Sifat | Submaksimal sampai hampir maksimal | Maksimal bertahap | Daya tahan pada sekitar 85% puncak ISWT |
+| Hasil | Jarak | Jarak dan kecepatan puncak | Waktu atau jarak |
+| MCID | 30 m | Sekitar 35-48 m | 45-85 detik atau 60-115 m |
+ISWT dikerjakan dua kali karena ada pengaruh belajar. ESWT dikerjakan setelah ISWT. Jarak ISWT di atas 400 m mendukung kelayakan operasi kanker paru.
+Prediksi ISWT = 1.449,701 - 11,735 x U + 241,897 x JK (pria 1, wanita 0) - 5,686 x IMT.
+Kecepatan latihan jalan dapat disusun dari hasil uji. Jarak 6MWT 360 m berarti kecepatan rata-rata 3,6 km/jam. Latihan pada 80% berarti 2,9 km/jam.
+
+## s4 | Uji latih kardiopulmonal (CPET)
+CPET mengukur gas napas, EKG, tekanan darah, dan SpO2 selama beban naik sampai maksimal. Uji ini dipakai untuk mencari penyebab sesak yang belum jelas, menilai risiko operasi, menyusun latihan, dan menilai kecacatan.
+T: Nilai normal CPET
+| Parameter | Normal |
+| VO2 puncak | Di atas 84% prediksi |
+| Beban puncak | Di atas 80% prediksi |
+| Denyut puncak | Di atas 90% prediksi; cadangan di bawah 15 kali/menit |
+| O2 pulse (VO2/denyut) | Di atas 80% prediksi |
+| Ambang anaerob | Di atas 40% VO2maks prediksi |
+| VE puncak/MVV | Di bawah 85%, atau cadangan di atas 11 L/menit |
+| VE/VCO2 pada ambang anaerob | Di bawah 34 |
+| Frekuensi napas puncak | Di bawah 60 kali/menit |
+| SpO2 | Turun kurang dari 5% |
+| RER puncak | 1,1-1,3; 1,15 atau lebih menandakan usaha maksimal |
+T: Derajat keterbatasan dari VO2 puncak
+| VO2 puncak | Derajat |
+| 60-84% prediksi | Ringan |
+| 40-60% | Sedang |
+| Di bawah 40% | Berat |
+T: Pola penyebab keterbatasan
+| Penyebab | Ambang anaerob | O2 pulse | Cadangan napas | Petunjuk lain |
+| Jantung | Rendah | Rendah, mendatar | Cukup | Denyut naik cepat, perubahan EKG |
+| Paru | Normal, rendah, atau tak tercapai | Normal atau rendah | Habis | SpO2 turun, cadangan denyut masih besar |
+| Vaskular paru | Rendah | Rendah | Cukup | VE/VCO2 tinggi, SpO2 turun |
+| Dekondisi | Rendah atau batas | Rendah ringan | Cukup | Membaik dengan latihan |
+| Miopati | Rendah | Rendah | Cukup | Laktat naik awal |
+| Obesitas | Normal terhadap berat ideal | Normal | Cukup | VO2 tinggi pada beban rendah |
+| Usaha kurang | Tidak tercapai | Bervariasi | Cukup | RER di bawah 1,1, cadangan denyut besar |
+T: Alasan menghentikan CPET
+| Kelompok | Batas |
+| Gejala | Nyeri dada khas angina, pusing, bingung, sesak berat mendadak |
+| Oksigen | SpO2 80% atau kurang dengan gejala |
+| Tekanan darah | Sistolik di atas 250 mmHg, diastolik di atas 120 mmHg, atau sistolik turun lebih dari 20 mmHg |
+| EKG | Iskemia, blok derajat 2 atau 3, aritmia kompleks |
+VO2 puncak di atas 20 mL/kg/menit umumnya aman untuk operasi paru. Nilai di bawah 15 berisiko tinggi dan di bawah 10 berisiko sangat tinggi.
+
+## s5 | Skrining gangguan napas saat tidur
+Obstructive sleep apnea (OSA) terjadi karena faring menutup berulang saat tidur. Dorongan napas tetap ada tetapi udara tidak masuk. Pada central sleep apnea, dorongan napas berhenti sementara.
+T: Apnea-hypopnea index (AHI)
+| Kejadian per jam | Derajat |
+| Di bawah 5 | Normal |
+| 5-14 | Ringan |
+| 15-29 | Sedang |
+| 30 atau lebih | Berat |
+T: Dua alat skrining
+| Alat | Isi | Batas |
+| Epworth Sleepiness Scale | 8 situasi, masing-masing 0-3, total 24 | Di atas 10 berarti mengantuk berlebihan |
+| STOP-Bang | 8 pertanyaan ya atau tidak | 0-2 risiko rendah, 3-4 sedang, 5-8 tinggi |
+Gunakan [[viz:stopbang|kalkulator STOP-Bang]] dan [[viz:ess|kalkulator Epworth]]. Diagnosis ditegakkan dengan polisomnografi atau uji tidur di rumah.
+!box rehab|Kaitan dengan stroke dan obesitas
+OSA sering ditemukan pada pasien stroke dan memperlambat pemulihan. Pada obesitas dengan HCO3 27 mEq/L atau lebih, periksa gas darah untuk mencari sindrom hipoventilasi obesitas.
+!end
+ref: ATS Committee on Proficiency Standards for Clinical Pulmonary Function Laboratories. ATS statement: guidelines for the six-minute walk test. Am J Respir Crit Care Med 2002;166:111-117. doi:10.1164/ajrccm.166.1.at1102
+ref: Holland AE, Spruit MA, Troosters T, et al. An official ERS/ATS technical standard: field walking tests in chronic respiratory disease. Eur Respir J 2014;44:1428-1446. doi:10.1183/09031936.00150314
+ref: Enright PL, Sherrill DL. Reference equations for the six-minute walk in healthy adults. Am J Respir Crit Care Med 1998;158:1384-1387. doi:10.1164/ajrccm.158.5.9710086
+ref: Nusdwinuringtyas N, Widjajalaksmi, Yunus F, Alwi I. Reference equation for prediction of a total distance during six-minute walk test using Indonesian anthropometrics. Acta Med Indones 2014;46(2):90-96.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Dakin J, Mottershaw M, Kourteli E. Making Sense of Lung Function Tests. 2nd ed. Boca Raton: CRC Press; 2017.
+ref: Chung F, Yegneswaran B, Liao P, et al. STOP questionnaire: a tool to screen patients for obstructive sleep apnea. Anesthesiology 2008;108:812-821. doi:10.1097/ALN.0b013e31816d83e4

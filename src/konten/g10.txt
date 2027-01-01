@@ -1,0 +1,94 @@
+# g10 | A | Latihan kasus uji faal paru | Menerapkan urutan membaca pada delapan set data dan menyusun kesimpulan serta saran lanjutan.
+
+## s1 | Cara memakai latihan
+Baca data, tulis kesimpulan sendiri, lalu buka jawabannya. Mulai dari rasio FEV1/FVC, lanjut ke FVC, TLC, RV, DLCO, dan respons bronkodilator.
+
+## s2 | Kasus 1: wanita 36 tahun
+T: Tinggi 162 cm, berat 83 kg
+| Parameter | Hasil | Prediksi |
+| FVC | 3,27 L | 89% |
+| FEV1 | 2,93 L | 94% |
+| FEV1/FVC | 89% | |
+| MVV | | 106% |
+| TLC | | 92% |
+| RV/TLC | 21% | |
+| DLCO | | 100% |
+? Apa kesimpulannya? || Normal. Rasio tinggi pada orang muda tidak berarti restriksi karena FVC dan TLC normal. MVV normal menunjukkan otot napas dan jalan napas besar baik. Sesak pada pasien ini perlu dicari penyebab lain, termasuk obesitas dan dekondisi.
+
+## s3 | Kasus 2: pria 71 tahun, merokok 74 bungkus-tahun
+T: Tinggi 175 cm, berat 88 kg
+| Parameter | Sebelum | Prediksi | Sesudah bronkodilator |
+| FVC | 1,94 L | 45% | 2,76 L |
+| FEV1 | 1,03 L | 31% | 1,25 L |
+| FEV1/FVC | 53% | | 45% |
+| MVV | 51 L/menit | 41% | |
+| TLC | 9,37 L | 142% | |
+| RV/TLC | 75% | | |
+| DLCO | 10 | 40% | |
+? Apa kesimpulannya? || Obstruksi berat dengan hiperinflasi dan air trapping. DLCO rendah mendukung emfisema. FEV1 naik 220 mL atau 21% dan FVC naik 820 mL atau 42%, sehingga ada respons bronkodilator. FVC rendah berasal dari udara terperangkap karena TLC tinggi.
+
+## s4 | Kasus 3: pria 67 tahun, merokok 59 bungkus-tahun, batuk berdahak
+T: Tinggi 180 cm, berat 86 kg
+| Parameter | Sebelum | Prediksi | Sesudah bronkodilator |
+| FVC | 2,06 L | 43% | 2,67 L |
+| FEV1 | 0,56 L | 15% | 0,75 L |
+| FEV1/FVC | 27% | | 28% |
+| MVV | 29 L/menit | 21% | |
+| TLC | 8,64 L | 123% | |
+| RV/TLC | 69% | | |
+| DLCO | | 79% | |
+? Apa bedanya dengan kasus 2? || Obstruksinya sangat berat, tetapi DLCO hampir normal. Kombinasi ini lebih sesuai dengan bronkitis kronik daripada emfisema. FEV1 naik 34% tetapi hanya 190 mL, sehingga belum memenuhi batas 200 mL. FVC naik 610 mL dan sudah bermakna.
+
+## s5 | Kasus 4: pria 68 tahun, sesak saat berbaring
+T: Tinggi 188 cm, berat 102 kg
+| Parameter | Hasil | Prediksi |
+| FVC | 2,43 L | 56% |
+| FEV1 | 1,59 L | 52% |
+| FEV1/FVC | 66% | |
+| MVV | 87 L/menit | 75% |
+| TLC | 4,95 L | 63% |
+| RV/TLC | 51% | |
+| DLCO | | 78% |
+? Apa kesimpulan dan uji berikutnya? || Restriksi dengan TLC 63%. DLCO yang relatif terjaga mengarah ke penyebab di luar parenkim. Sesak saat berbaring menimbulkan dugaan paralisis diafragma. Ukur FVC duduk dan berbaring, MIP, MEP, serta USG atau fluoroskopi diafragma. Rasio sedikit rendah pada bekas perokok dapat menunjukkan obstruksi ringan yang menyertai.
+
+## s6 | Kasus 5: wanita 45 tahun, sesak dan lengan lemah
+T: Tinggi 157 cm, berat 60 kg
+| Parameter | Hasil | Prediksi |
+| FVC | 3,96 L | 115% |
+| FEV1 | 2,98 L | 105% |
+| FEV1/FVC | 75% | |
+| MVV | | 115% |
+? Spirometri normal. Apakah pemeriksaan selesai? || Belum. Kelemahan otot napas dapat mendahului perubahan spirometri. Ukur MIP dan MEP. MVV normal membuat kelemahan berat kurang mungkin, tetapi tidak menggantikan pengukuran langsung.
+
+## s7 | Kasus 6: wanita 43 tahun, mengi 3 minggu setelah infeksi virus
+T: Tinggi 168 cm, berat 61 kg
+| Parameter | Hasil | Prediksi |
+| FVC | 1,22 L | 33% |
+| FEV1 | 0,51 L | 17% |
+| FEV1/FVC | 42% | |
+| MVV | | 36% |
+| TLC | | 114% |
+| DLCO | | Normal |
+Bagian ekspirasi kurva aliran-volume mendatar, sedangkan inspirasinya baik.
+? Apakah ini asma berat? || Bentuk kurvanya menunjukkan obstruksi intratoraks variabel. Pada pasien ini penyebabnya karsinoma sel skuamosa trakea. Kurva harus dilihat pada setiap pasien mengi yang tidak membaik.
+
+## s8 | Kasus 7: wanita 68 tahun, perokok
+T: Tinggi 165 cm, berat 80 kg
+| Parameter | Hasil | Nilai prediksi | Persen |
+| FVC | 2,46 L | 4,06 L | 61% |
+| FEV1 | 1,33 L | 3,07 L | 43% |
+| FEV1/FVC | 54% | | |
+| TLC | 5,00 L | 6,67 L | 75% |
+| RV | 2,42 L | | 97% |
+| RV/TLC | 48% | | 127% |
+| DLCO | 10,82 | 23,52 | 46% |
+? Apa polanya? || Campuran. Rasio rendah menunjukkan obstruksi dan TLC 75% menunjukkan restriksi. DLCO rendah menunjukkan kerusakan parenkim atau vaskular. Pertimbangkan CT resolusi tinggi untuk mencari kombinasi emfisema dan fibrosis.
+
+## s9 | Kasus 8: pria 58 tahun, obesitas, perokok, batuk kering
+Spirometrinya normal.
+? Pemeriksaan apa berikutnya? || Ukur TLC, RV, dan DLCO karena spirometri normal tidak menyingkirkan emfisema awal, ILD awal, atau penyakit vaskular paru. Lakukan uji metakolin karena batuk kering dapat menjadi satu-satunya gejala asma. Tanyakan juga refluks, rinitis, obat penghambat ACE, dan lakukan foto toraks.
+!box sum|Lima kesalahan membaca yang sering
+Menyebut restriksi hanya dari FVC rendah, mengabaikan mutu manuver, tidak melihat bentuk kurva, memakai batas 0,70 tanpa memperhatikan usia, dan menganggap respons bronkodilator negatif sebagai alasan menghentikan obat.
+!end
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.

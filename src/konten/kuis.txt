@@ -1,0 +1,414 @@
+@ g1-s1 | Ventilasi, difusi, perfusi
+? Pasien emboli paru mengalami hipoksemia walaupun udara masuk ke alveolus dengan baik. Proses mana yang terutama terganggu?
++ Perfusi || Trombus menghentikan aliran darah ke alveolus yang tetap berventilasi, sehingga ruang rugi bertambah dan V/Q tidak sesuai.
+- Ventilasi || Udara masih masuk ke alveolus.
+- Difusi melalui membran || Membran alveolus tidak menebal pada emboli paru akut.
+- Transpor O2 oleh hemoglobin || Kadar dan fungsi hemoglobin tidak berubah.
+@ g1-s3 | Otot napas
+? Otot utama pada ekspirasi aktif saat batuk adalah
++ Otot perut || Rektus abdominis, obliquus, dan transversus menaikkan tekanan perut dan mendorong diafragma ke atas.
+- Diafragma || Diafragma adalah otot inspirasi utama.
+- Interkostal eksternal || Otot ini mengangkat iga saat inspirasi.
+- Sternokleidomastoideus || Ini otot bantu inspirasi.
+@ g1-s4 | Kemoreseptor
+? Rangsang utama yang mengatur ventilasi pada orang sehat dari menit ke menit adalah
++ Perubahan PaCO2 yang mengubah pH cairan serebrospinal || CO2 menembus sawar darah otak dan mengubah H+ di dekat kemoreseptor sentral.
+- Penurunan PaO2 dari 100 menjadi 85 mmHg || Kemoreseptor perifer baru terangsang kuat bila PaO2 sekitar 60 mmHg atau kurang.
+- Regangan paru pada volume tidal biasa || Refleks Hering-Breuer pada dewasa baru berperan pada volume besar.
+- Kadar hemoglobin || Anemia tidak merangsang kemoreseptor secara langsung.
+@ g2-s1 | Kapasitas paru
+? Kapasitas yang tidak dapat diukur dengan spirometri biasa adalah
++ Kapasitas paru total || TLC memuat volume residu yang tidak dapat dihembuskan.
+- Kapasitas vital || VC dapat dihembuskan seluruhnya.
+- Kapasitas inspirasi || IC adalah volume tidal ditambah volume cadangan inspirasi.
+- Volume cadangan ekspirasi || ERV dapat dihembuskan dan diukur.
+@ g2-s3 | FRC
+? Apa yang menentukan FRC pada orang sehat?
++ Keseimbangan daya lenting paru ke dalam dan dinding dada ke luar || Pada FRC otot napas rileks dan kedua gaya sama besar.
+- Kekuatan maksimal otot inspirasi || Ini ikut menentukan TLC.
+- Kekuatan maksimal otot ekspirasi || Ini ikut menentukan RV.
+- Kecepatan ekspirasi || Ini berhubungan dengan aliran udara.
+@ g2-s4 | LLN
+? Mengapa LLN lebih tepat daripada batas tetap 0,70 untuk pria berusia 78 tahun?
++ Rasio FEV1/FVC turun secara normal dengan usia || Batas tetap dapat menyebut lansia sehat sebagai obstruksi.
+- LLN selalu lebih tinggi daripada 0,70 || Pada lansia LLN justru dapat lebih rendah daripada 0,70.
+- LLN tidak memerlukan persamaan rujukan || LLN dihitung dari persamaan rujukan.
+- FVC tidak berubah dengan usia || FVC juga turun dengan usia.
+@ g3-s2 | Kontraindikasi spirometri
+? Pasien mana yang sebaiknya menunda spirometri?
++ Infark miokard 4 hari lalu || Infark dalam 1 minggu merupakan kontraindikasi relatif karena manuver paksa menaikkan beban jantung.
+- Asma terkontrol || Ini indikasi pemantauan.
+- Hipertensi 130/80 mmHg || Tekanan darah ini tidak menghalangi uji.
+- Riwayat operasi katarak 1 tahun lalu || Waktu pemulihan sudah terlewati.
+@ g3-s3 | Persiapan
+? Pasien akan menjalani spirometri dengan uji bronkodilator. Ia memakai salbutamol bila sesak. Berapa lama salbutamol sebaiknya tidak dipakai sebelum uji?
++ 4 jam || Salbutamol bekerja 4-6 jam; panduan 2019 meminta jeda minimal 4 jam.
+- 30 menit || Efek puncaknya masih ada.
+- 24 jam || Jeda ini dipakai untuk LABA yang diberikan dua kali sehari.
+- 7 hari || Jeda ini dipakai untuk beberapa antihistamin atau antileukotrien pada uji provokasi.
+@ g3-s6 | APE
+? APE pasien asma 300 L/menit, nilai terbaik pribadinya 500 L/menit. Zona apa?
++ Kuning || 300/500 = 60%, berada pada 50-79% nilai terbaik.
+- Hijau || Zona hijau 80% atau lebih.
+- Merah || Zona merah di bawah 50%.
+- Tidak dapat dinilai || Nilai terbaik pribadi justru pembanding yang dianjurkan.
+@ g4-s1 | Kelayakan manuver
+? BEV pada FVC 3,0 L adalah 0,20 L. Manuver tersebut
++ Tidak layak karena BEV melebihi 0,150 L || Batasnya 5% FVC atau 0,100 L, dipilih yang lebih besar. Untuk FVC 3,0 L batasnya 0,150 L.
+- Layak karena BEV di bawah 10% || Batasnya 5%, bukan 10%.
+- Layak bila pasien batuk di akhir || Batuk tidak memperbaiki awal yang lambat.
+- Tidak dapat dinilai tanpa TLC || BEV dihitung dari kurva volume-waktu.
+@ g4-s2 | Keterulangan
+? FVC tiga manuver layak: 3,40; 3,31; 3,05 L. Apakah keterulangan FVC terpenuhi?
++ Ya, selisih dua nilai terbesar 0,09 L || Batasnya 0,150 L untuk dua nilai terbesar bila FVC di atas 1,0 L.
+- Tidak, selisih terbesar dan terkecil 0,35 L || Yang dibandingkan adalah dua nilai terbesar.
+- Tidak, ketiga nilai harus sama || Tidak ada syarat demikian.
+- Ya, karena FEV1 tidak perlu dinilai || FEV1 tetap harus dinilai terpisah.
+@ g4-s3 | Kesalahan manuver
+? Kurva flow-volume menunjukkan cekungan tajam dalam detik pertama. Penyebab tersering adalah
++ Batuk || Batuk membuat aliran turun mendadak lalu naik kembali, dan mengganggu FEV1.
+- Restriksi paru || Restriksi memberi kurva sempit yang mulus.
+- Kebocoran mouthpiece || Kebocoran biasanya menurunkan volume secara bertahap.
+- Ekspirasi lebih dari 6 detik || Ekspirasi lama tidak membuat cekungan awal.
+@ g5-s3 | Obstruksi
+? FEV1/FVC 0,55 (LLN 0,70), FVC 78%, TLC 118%. Kesimpulan yang tepat adalah
++ Obstruksi dengan udara terperangkap || TLC tidak rendah, sehingga FVC turun karena RV naik.
+- Gangguan campuran || Campuran memerlukan TLC di bawah LLN.
+- Restriksi || Rasio rendah menunjukkan obstruksi.
+- Normal || Rasio berada jauh di bawah LLN.
+@ g5-s4 | Restriksi
+? Pemeriksaan apa yang memastikan restriksi?
++ TLC di bawah LLN || Definisi restriksi memakai TLC.
+- FVC di bawah 80% saja || FVC rendah juga terjadi pada udara terperangkap dan usaha kurang.
+- FEV1 di bawah 80% || FEV1 turun pada obstruksi maupun restriksi.
+- FEV1/FVC di atas 0,80 || Rasio tinggi hanya mendukung.
+@ g5-s7 | Obstruksi jalan napas besar
+? Kurva inspirasi mendatar sedangkan kurva ekspirasi normal. Letak dan sifat kelainannya adalah
++ Variabel ekstratoraks || Saat inspirasi tekanan di dalam trakea leher lebih rendah daripada atmosfer, sehingga bagian yang lemah menyempit.
+- Variabel intratoraks || Bentuk ini mendatarkan kurva ekspirasi.
+- Menetap || Bentuk ini mendatarkan kedua kurva.
+- Obstruksi jalan napas kecil || Kelainan ini membuat ekspirasi akhir cekung.
+@ g6-s1 | Respons bronkodilator
+? FEV1 naik dari 1.000 menjadi 1.140 mL. Menurut kriteria 2005, responsnya
++ Tidak bermakna karena kenaikan kurang dari 200 mL || Kenaikan 14% memenuhi syarat persen, tetapi volume hanya 140 mL.
+- Bermakna karena lebih dari 12% || Kedua syarat harus terpenuhi.
+- Bermakna karena melewati 100 mL || Batasnya 200 mL.
+- Tidak dapat dinilai tanpa FVC || FEV1 dapat dinilai sendiri.
+@ g6-s2 | Metakolin
+? Uji metakolin negatif dengan PC20 di atas 16 mg/mL pada pasien yang masih bergejala paling berguna untuk
++ Menurunkan kemungkinan asma || Nilai duga negatifnya tinggi bila pasien bergejala dan tidak memakai ICS.
+- Memastikan PPOK || PPOK ditentukan oleh spirometri pascabronkodilator.
+- Menentukan dosis ICS || PC20 tidak menentukan dosis ICS secara langsung.
+- Menilai DLCO || Uji ini menilai reaktivitas bronkus.
+@ g6-s5 | FeNO
+? Pasien asma dewasa yang belum diobati memiliki FeNO 65 ppb. Artinya
++ Peradangan eosinofilik mungkin ada dan respons terhadap ICS cenderung baik || Pada dewasa, nilai di atas 50 ppb mendukung peradangan tipe 2.
+- Asma pasti tersingkir || Nilai tinggi justru mendukung asma tipe 2.
+- Ada keracunan CO || FeNO mengukur oksida nitrat.
+- Pasien pasti perokok || Merokok cenderung menurunkan FeNO.
+@ g7-s3 | DLCO
+? Spirometri dan TLC normal, DLCO 45%, pasien sesak saat aktivitas. Penyebab yang perlu dicari lebih dahulu adalah
++ Penyakit vaskular paru atau ILD dini || DLCO rendah yang berdiri sendiri mengarah ke kelainan vaskular paru, ILD dini, emfisema dini, atau anemia.
+- Asma ringan || DLCO pada asma normal atau naik.
+- Obesitas || DLCO pada obesitas normal atau naik.
+- Polisitemia || Polisitemia menaikkan DLCO.
+@ g7-s5 | Kekuatan otot napas
+? Pasien ALS memiliki PCF 140 L/menit. Tindakan yang paling sesuai adalah
++ Mengajarkan batuk berbantu dan menyiapkan alat bantu batuk || PCF di bawah 160 L/menit tidak cukup untuk membersihkan sekret.
+- Menunggu sampai FVC di bawah 20% || Penundaan meningkatkan risiko pneumonia.
+- Memberi bronkodilator rutin || Masalahnya kelemahan otot.
+- Melarang semua latihan napas || Air stacking dan batuk berbantu bermanfaat.
+@ g7-s1 | Volume paru
+? Pada emfisema berat, TLC dari dilusi helium lebih rendah daripada pletismografi karena
++ Helium tidak mencapai udara yang terperangkap || Bula dan daerah berventilasi buruk tidak ikut terukur.
+- Helium terikat hemoglobin || Helium hampir tidak larut dalam darah.
+- Pletismografi tidak mengukur udara dalam bula || Pletismografi mengukur semua gas yang tertekan di toraks.
+- Helium menaikkan resistansi || Ini tidak memengaruhi perhitungan volume.
+@ g8-s1 | 6MWT
+? Saat 6MWT SpO2 pasien turun menjadi 78%. Tindakan yang benar adalah
++ Menghentikan uji, memberi O2, dan mencatat jarak serta alasannya || SpO2 di bawah 80% adalah kriteria penghentian.
+- Meneruskan sampai 6 menit || Risikonya meningkat.
+- Meminta pasien berlari || 6MWT memakai kecepatan berjalan sendiri.
+- Mengulang dari awal tanpa istirahat || Pasien perlu istirahat dan evaluasi.
+@ g8-s4 | CPET
+? CPET: VO2 puncak rendah, VE/MVV 95%, denyut puncak 70% prediksi. Penyebab pembatas utama adalah
++ Ventilasi || Cadangan napas hampir habis sementara denyut belum maksimal.
+- Jantung || Pembatas jantung biasanya disertai denyut mendekati maksimal dan cadangan napas masih ada.
+- Dekondisi || Cadangan napas biasanya normal.
+- Usaha kurang || VE/MVV 95% menunjukkan usaha ventilasi yang tinggi.
+@ g8-s5 | STOP-Bang
+? Pria 58 tahun mendengkur keras, mengantuk, hipertensi, IMT 31, leher 44 cm. Skor STOP-Bang adalah
++ 6 || Mendengkur, lelah, tekanan darah, usia, leher, dan jenis kelamin. IMT belum di atas 35 dan henti napas tidak disebut.
+- 4 || Usia, leher, atau jenis kelamin terlewat.
+- 7 || IMT 31 tidak mendapat poin.
+- 8 || Henti napas dan IMT tidak memenuhi.
+@ g9-s1 | Paru setelah operasi
+? Perubahan volume paru yang paling berperan pada atelektasis setelah operasi perut atas adalah
++ FRC turun di bawah closing capacity || Jalan napas kecil menutup pada napas biasa sehingga alveolus kolaps.
+- TLC naik || TLC turun setelah operasi.
+- RV naik sampai dua kali || Ini tidak menjelaskan atelektasis.
+- DLCO naik || DLCO tidak naik karena operasi.
+@ g9-s4 | ppoFEV1
+? FEV1 1,9 L. Lobus atas kanan (3 segmen) akan diangkat. ppoFEV1 dengan 19 segmen adalah
++ 1,6 L || 1,9 x 16/19 = 1,6 L.
+- 1,3 L || Hasil ini berarti 6 segmen diangkat.
+- 0,3 L || Ini FEV1 yang hilang.
+- 1,9 L || Reseksi tetap mengurangi fungsi.
+@ g9-s6 | Prehabilitasi
+? Tindakan sebelum operasi toraks yang menurunkan komplikasi paru adalah
++ Latihan otot inspirasi, latihan aerobik, dan berhenti merokok || Gabungan ini memperbaiki cadangan dan bersihan jalan napas.
+- Tirah baring 2 minggu || Inaktivitas menurunkan kapasitas latihan.
+- Antibiotik untuk semua pasien selama 1 bulan || Antibiotik hanya sesuai indikasi.
+- Menghentikan semua inhaler || Terapi inhalasi justru dioptimalkan.
+@ g10-s5 | FVC berbaring
+? FVC duduk 2,4 L dan berbaring 1,5 L. Arti temuan ini adalah
++ Curiga kelemahan diafragma bilateral || Penurunan 37,5% melewati batas 30%.
+- Variasi normal || Penurunan normal biasanya kurang dari 10%.
+- Obstruksi jalan napas kecil || Perubahan posisi tidak khas untuk obstruksi.
+- Kesalahan kalibrasi || Selisih ini terlalu besar dan berpola klinis.
+@ g11-s3 | Gradien A-a
+? Udara ruangan, PaCO2 64, PaO2 58, usia 30 tahun. Gradien A-a sekitar 12 mmHg. Mekanisme hipoksemianya adalah
++ Hipoventilasi || PAO2 = 150 - 80 = 70, gradien 12 masih normal.
+- Pirau || Pirau menaikkan gradien.
+- Gangguan difusi || Gradien akan naik.
+- V/Q tidak sesuai || Gradien akan naik.
+@ g11-s5 | Rasio P/F
+? PaO2 72 mmHg dengan FiO2 0,6 dan PEEP 8 cmH2O. Derajat ARDS menurut Berlin adalah
++ Sedang || 72/0,6 = 120, berada di atas 100 sampai 200.
+- Ringan || Ringan di atas 200 sampai 300.
+- Berat || Berat 100 atau kurang.
+- Bukan ARDS || Batas oksigenasi sudah terpenuhi.
+@ g11-s7 | Target O2
+? Target SpO2 pasien PPOK dengan riwayat hiperkapnia adalah
++ 88-92% || Rentang ini mengurangi risiko hiperkapnia akibat O2 berlebih.
+- 94-98% || Ini target untuk sebagian besar pasien tanpa risiko hiperkapnia.
+- 100% || O2 berlebih dapat menaikkan PaCO2.
+- 80-85% || Terlalu rendah dan berisiko hipoksia jaringan.
+@ g12-s2 | Henderson-Hasselbalch
+? Kadar H+ bila PaCO2 60 mmHg dan HCO3 24 mEq/L adalah
++ 60 nmol/L || H+ = 24 x 60 / 24 = 60, kira-kira pH 7,22.
+- 40 nmol/L || Ini kadar pada PaCO2 40.
+- 24 nmol/L || Ini nilai HCO3.
+- 90 nmol/L || Perhitungan tidak sesuai rumus.
+@ g12-s3 | Waktu kompensasi
+? Ginjal memerlukan waktu berapa lama untuk kompensasi penuh terhadap hiperkapnia?
++ 3-5 hari || Ekskresi NH4 dan pembentukan HCO3 meningkat bertahap.
+- Beberapa detik || Ini waktu kerja dapar kimia.
+- 5 menit || Paru mulai merespons dalam menit.
+- 6 bulan || Terlalu lama.
+@ g12-s5 | Asidemia dan asidosis
+? pH 7,40, PaCO2 60, HCO3 36. Pernyataan yang benar adalah
++ Ada asidosis respiratorik dan alkalosis metabolik tanpa asidemia || Dua proses menghasilkan pH normal.
+- Tidak ada gangguan karena pH normal || PaCO2 dan HCO3 jauh dari normal.
+- Ada asidemia || pH tidak di bawah 7,35.
+- Kompensasi ginjal sempurna || Kompensasi jarang mengembalikan pH tepat ke 7,40 pada PaCO2 setinggi ini.
+@ g13-s2 | Winter
+? pH 7,20, HCO3 10, PaCO2 32. Setelah menghitung rumus Winter, kesimpulannya adalah
++ Asidosis metabolik dan asidosis respiratorik || PaCO2 harapan 21-25; nilai 32 terlalu tinggi.
+- Asidosis metabolik terkompensasi sesuai || PaCO2 seharusnya 21-25.
+- Asidosis metabolik dan alkalosis respiratorik || Itu terjadi bila PaCO2 di bawah 21.
+- Alkalosis metabolik || pH dan HCO3 rendah.
+@ g13-s3 | Koreksi albumin
+? AG 14 mEq/L dengan albumin 1,7 g/dL. AG terkoreksi adalah
++ 21 || 14 + 2,5 x (4,5 - 1,7) = 21.
+- 7 || Koreksi ditambahkan, bukan dikurangi.
+- 14 || Albumin rendah harus dikoreksi.
+- 28 || Faktor yang dipakai terlalu besar.
+@ g13-s4 | Delta rasio
+? AG 32, HCO3 18. Delta rasio dan artinya adalah
++ 3,3; ada alkalosis metabolik yang menyertai || (32 - 12) / (24 - 18) = 3,3.
+- 0,3; ada asidosis anion gap normal || Pembilang dan penyebut terbalik.
+- 1; murni || Hasil hitungnya bukan 1.
+- 1,5; asidosis laktat murni || Hasil hitungnya lebih besar daripada 2.
+@ g14-s2 | Anion gap normal
+? Pasien diare berat mempunyai pH 7,28, HCO3 14, Na 138, Cl 114. Jenis gangguannya adalah
++ Asidosis metabolik anion gap normal || AG = 138 - (114 + 14) = 10.
+- Asidosis laktat || AG akan naik.
+- Alkalosis metabolik || HCO3 rendah.
+- Ketoasidosis || AG akan naik.
+@ g14-s4 | Alkalosis metabolik
+? Alkalosis metabolik karena muntah dengan Cl urine 8 mEq/L biasanya membaik dengan
++ NaCl 0,9% dan KCl || Cl urine rendah menandakan bentuk yang responsif terhadap klorida.
+- Natrium bikarbonat || Ini memperberat alkalosis.
+- Furosemid || Diuretik memperberat kehilangan volume dan K.
+- Batasi cairan || Kekurangan volume harus dikoreksi.
+@ g14-s7 | Gangguan campuran
+? Pasien keracunan aspirin dewasa sering menunjukkan
++ Alkalosis respiratorik dan asidosis metabolik anion gap tinggi || Salisilat merangsang pusat napas dan menimbulkan asam organik.
+- Asidosis respiratorik dan alkalosis metabolik || Pola ini khas PPOK dengan diuretik.
+- Alkalosis metabolik murni || Salisilat menambah asam.
+- Asidosis anion gap normal || AG naik.
+@ g15-s2 | Cairan infus
+? Cairan yang paling banyak menetap di ekstrasel adalah
++ NaCl 0,9% || Na tertahan di ekstrasel, sehingga hampir seluruh volumenya tetap di sana.
+- Dekstrosa 5% || Setelah glukosa dipakai, airnya tersebar ke seluruh tubuh.
+- NaCl 0,45% || Separuhnya berperilaku sebagai air bebas.
+- Air melalui selang makan || Air tersebar ke semua ruang cairan.
+@ g15-s4 | SIADH
+? Pasien TB paru: Na 122, osmolalitas serum 255, osmolalitas urine 480, Na urine 60, volume normal. Terapi awal tanpa gejala berat adalah
++ Membatasi air || Gambaran sesuai SIADH.
+- Dekstrosa 5% || Air bebas menurunkan Na.
+- NaCl 0,9% dalam jumlah besar || Dapat memperburuk Na bila urine lebih pekat daripada cairan.
+- Furosemid tanpa garam || Tidak menjadi terapi awal.
+@ g15-s5 | Koreksi hiponatremia
+? Na pasien kronik naik dari 108 menjadi 124 mEq/L dalam 24 jam. Risiko utamanya adalah
++ Mielinolisis osmotik || Kenaikan 16 mEq/L melewati batas aman.
+- Edema otak || Edema otak terjadi bila Na turun terlalu cepat.
+- Hiperkalemia || Ini tidak berhubungan langsung.
+- Asidosis laktat || Ini tidak berhubungan langsung.
+@ g16-s2 | Hipokalemia
+? Perubahan EKG yang sesuai dengan hipokalemia adalah
++ Gelombang T mendatar dan gelombang U || ST dapat turun dan interval QU memanjang.
+- Gelombang T tinggi runcing || Ini tanda hiperkalemia.
+- QRS melebar seperti sinus || Ini hiperkalemia berat.
+- QT memendek || Ini ditemukan pada hiperkalsemia.
+@ g16-s3 | Koreksi kalium
+? K tetap 2,8 mEq/L walaupun sudah mendapat KCl 2 hari. Pemeriksaan berikutnya adalah
++ Magnesium || Hipomagnesemia membuat ginjal terus membuang K.
+- Amilase || Tidak menjelaskan kegagalan koreksi.
+- Asam urat || Tidak menjelaskan kegagalan koreksi.
+- Feritin || Tidak menjelaskan kegagalan koreksi.
+@ g16-s5 | Hiperkalemia
+? K 7,2 dengan QRS melebar. Obat pertama adalah
++ Kalsium glukonas IV || Kalsium menstabilkan membran jantung dalam menit.
+- Insulin dan glukosa || Diberikan setelah kalsium untuk memindahkan K.
+- Resin penukar kation || Kerjanya lambat.
+- Furosemid oral || Terlalu lambat untuk ancaman aritmia.
+@ g17-s2 | Diagnosis PPOK
+? Syarat spirometri untuk diagnosis PPOK menurut GOLD adalah
++ FEV1/FVC pascabronkodilator di bawah 0,70 || Pemeriksaan pascabronkodilator menunjukkan obstruksi menetap.
+- FEV1 prabronkodilator di bawah 80% || FEV1 menentukan derajat.
+- FVC di bawah 80% || FVC tidak menegakkan obstruksi.
+- Kenaikan FEV1 12% || Respons bronkodilator tidak diperlukan.
+@ g17-s3 | Kelompok ABE
+? FEV1 62%, CAT 8, mMRC 1, satu eksaserbasi yang diobati prednison tanpa rawat inap tahun ini. Kelompok menurut GOLD 2026 adalah
++ E || Satu eksaserbasi sedang sudah cukup pada GOLD 2026.
+- A || Kelompok A tidak mempunyai eksaserbasi sedang atau berat.
+- B || Gejalanya ringan dan ada eksaserbasi.
+- D || Kelompok C dan D sudah tidak dipakai sejak 2023.
+@ g17-s5 | Oksigen jangka panjang
+? Siapa yang memenuhi syarat oksigen jangka panjang?
++ PaO2 54 mmHg pada dua pemeriksaan dalam 3 minggu || Batasnya 55 mmHg atau kurang.
+- SpO2 91% saat istirahat || Belum mencapai batas.
+- Sesak saat berjalan dengan PaO2 72 mmHg || Sesak saja bukan syarat.
+- PaO2 50 mmHg hanya saat pneumonia akut || Penilaian dilakukan saat stabil.
+@ g17-s6 | NIV pada eksaserbasi
+? PPOK eksaserbasi: pH 7,28, PaCO2 68, sadar, dapat batuk. Setelah terapi awal, langkah berikutnya adalah
++ Ventilasi noninvasif || pH 7,35 atau kurang dengan hiperkapnia merupakan indikasi.
+- O2 15 L/menit dengan target 100% || Dapat memperberat hiperkapnia.
+- Sedasi agar tenang || Menekan napas.
+- Aminofilin || Tidak dianjurkan karena efek samping.
+@ g18-s2 | Pereda asma
+? Pilihan utama pereda asma remaja dan dewasa menurut GINA adalah
++ ICS-formoterol dosis rendah bila perlu || Pilihan ini menurunkan serangan berat dibandingkan SABA saja.
+- Salbutamol saja tanpa ICS || Cara ini tidak lagi dianjurkan.
+- Salmeterol saja || LABA tanpa ICS berbahaya pada asma.
+- Ipratropium saja || Perannya sebagai tambahan saat serangan.
+@ g18-s4 | Alat menurut usia
+? Alat yang paling sesuai untuk anak 2 tahun adalah
++ MDI dengan spacer dan masker wajah || Anak cukup bernapas biasa.
+- DPI || Memerlukan tarikan napas cepat dan kuat.
+- MDI tanpa spacer || Memerlukan koordinasi.
+- Soft mist inhaler tanpa alat bantu || Memerlukan kerja sama dan koordinasi.
+@ g18-s5 | Teknik DPI
+? Tarikan napas yang benar untuk DPI adalah
++ Cepat dan kuat || Tarikan pasien memecah serbuk menjadi partikel halus.
+- Pelan selama 10 detik || Ini mendekati teknik MDI.
+- Napas biasa tanpa tenaga || Serbuk tidak terpecah dengan baik.
+- Menghembuskan ke dalam alat dahulu || Kelembapan merusak serbuk.
+@ g19-s1 | Infeksi laten
+? Temuan yang membedakan sakit TB dari infeksi laten adalah
++ Gejala, kelainan foto toraks aktif, atau dahak positif || Infeksi laten tidak memberi ketiganya.
+- TST positif || Dapat positif pada keduanya.
+- IGRA positif || Dapat positif pada keduanya.
+- Riwayat kontak || Dapat ditemukan pada keduanya.
+@ g19-s2 | Batas Mantoux
+? Indurasi 7 mm pada pasien HIV. Interpretasinya adalah
++ Positif || Batas pada HIV adalah 5 mm.
+- Negatif karena kurang dari 10 mm || Batas 10 mm untuk kelompok lain.
+- Negatif karena kurang dari 15 mm || Batas 15 mm untuk orang tanpa faktor risiko.
+- Harus diulang besok || Hasil sudah dapat dibaca.
+@ g19-s5 | Paduan 3HP
+? Jadwal 3HP yang benar adalah
++ Sekali seminggu selama 12 dosis || Rifapentin bekerja lama sehingga diberikan mingguan.
+- Sekali sebulan selama 3 bulan || Jadwal ini salah.
+- Setiap hari selama 9 bulan || Ini paduan 9H.
+- Setiap hari selama 28 hari || Ini paduan 1HP.
+@ g20-s3 | Hasil TCM
+? Pasien baru tanpa faktor risiko RO mendapat hasil rifampisin resisten. Langkah berikutnya adalah
++ Mengulang TCM satu kali || Pada risiko rendah, kemungkinan positif palsu lebih besar.
+- Langsung memberi paduan 18 bulan || Hasil perlu dipastikan.
+- Mengabaikan hasil || Resistansi tetap harus dipastikan.
+- Memberi kategori 2 || Kategori 2 tidak dianjurkan.
+@ g20-s5 | Dosis KDT
+? Dosis harian KDT fase awal untuk pasien 52 kg adalah
++ 3 tablet || Kelompok 40-54 kg.
+- 2 tablet || Kelompok 30-39 kg.
+- 4 tablet || Kelompok 55-70 kg.
+- 5 tablet || Dipakai WHO untuk berat di atas 70 kg.
+@ g20-s6 | Hepatitis OAT
+? Hari ke-20 RHZE: SGPT 6 kali batas atas tanpa gejala. Tindakannya adalah
++ Hentikan H, R, dan Z || Batas tanpa gejala adalah 5 kali.
+- Teruskan semua obat || Risiko gagal hati bertambah.
+- Hentikan etambutol saja || Etambutol jarang hepatotoksik.
+- Tambahkan parasetamol || Parasetamol menambah beban hati.
+@ g21-s1 | Definisi pre-XDR
+? Resisten rifampisin, isoniazid, dan levofloksasin, tetapi sensitif bedaquilin dan linezolid. Menurut definisi 2021 ini adalah
++ Pre-XDR || MDR/RR ditambah resistansi fluorokuinolon.
+- XDR || Memerlukan tambahan resistansi bedaquilin atau linezolid.
+- MDR tanpa tambahan || Ada resistansi fluorokuinolon.
+- Poliresisten || Istilah ini tidak dipakai bila H dan R resisten bersamaan.
+@ g21-s6 | BPaLM
+? Siapa yang tidak memenuhi syarat BPaLM?
++ Wanita hamil dengan TB MDR || Pretomanid belum terbukti aman pada kehamilan.
+- Pria 25 tahun dengan HIV || HIV tidak menghalangi.
+- Remaja 15 tahun || Batas usia 14 tahun.
+- Limfadenitis TB RR || Sebagian besar TB ekstraparu dapat memakai paduan ini.
+@ g21-s8 | Lama paduan panjang
+? Biakan konversi pada bulan ke-4 dalam paduan panjang. Lama total pengobatan adalah
++ 20 bulan || Bulan konversi ditambah 16.
+- 18 bulan || Berlaku untuk konversi bulan ke-1 atau ke-2.
+- 24 bulan || Berlaku untuk konversi bulan ke-8.
+- 9 bulan || Ini lama paduan jangka pendek.
+@ g22-s4 | QTcF
+? Pasien TB RO tanpa gejala mempunyai QTcF 515 ms. Langkah pertama adalah
++ Ulangi EKG setelah 30 menit dan periksa K, Mg, serta Ca || Hasil dipastikan sambil mencari penyebab yang dapat dikoreksi.
+- Lanjutkan dan periksa bulan depan || QTcF 500 ms atau lebih berbahaya.
+- Tambahkan moksifloksasin || Obat ini memperpanjang QT.
+- Berikan ondansetron || Obat ini memperpanjang QT.
+@ g22-s5 | Neuropati linezolid
+? Pasien mengalami kaki nyeri seperti terbakar dan sulit berjalan pada bulan ke-4 linezolid, derajat 2. Tindakannya adalah
++ Hentikan linezolid permanen || Neuropati derajat 2 atau lebih berisiko menetap.
+- Naikkan dosis || Kerusakan bertambah.
+- Lanjutkan tanpa perubahan || Neuropati dapat menetap.
+- Ganti piridoksin dengan isoniazid || Isoniazid juga menimbulkan neuropati.
+@ g22-s2 | Efek samping obat RO
+? Obat yang paling sering dihentikan permanen karena efek samping pada meta-analisis adalah
++ Linezolid || Sekitar 17,2%.
+- Bedaquilin || Sekitar 2,4%.
+- Levofloksasin || Sekitar 4,1%.
+- Klofazimin || Sekitar 3,6%.
+@ g23-s2 | Gas sukar larut
+? Pekerja terpajan fosgen merasa hanya sedikit perih. Mengapa harus diobservasi?
++ Edema paru dapat muncul beberapa jam sampai lebih dari sehari kemudian || Gas yang sukar larut mencapai alveolus dan gejalanya tertunda.
+- Fosgen selalu menyebabkan edema laring dalam 1 menit || Itu lebih khas untuk gas mudah larut.
+- Fosgen menimbulkan miosis || Miosis khas organofosfat.
+- Fosgen mengikat hemoglobin || Itu mekanisme CO.
+@ g23-s3 | Karbon monoksida
+? Korban kebakaran bingung dengan SpO2 99%. Pemeriksaan yang tepat adalah
++ COHb dengan ko-oksimetri || Oksimeter biasa membaca COHb sebagai oksihemoglobin.
+- Tidak perlu karena SpO2 normal || SpO2 menyesatkan pada keracunan CO.
+- Spirometri segera || Tidak menilai COHb dan pasien belum stabil.
+- Uji tuberkulin || Tidak relevan.
+@ g23-s7 | Sianida
+? Korban kebakaran ruang tertutup koma, hipotensi, laktat 14 mmol/L. Antidotum yang dipilih adalah
++ Hidroksokobalamin 5 g IV || Aman walaupun ada keracunan CO bersamaan.
+- Amil nitrit || Methemoglobin memperburuk transpor O2 pada keracunan CO.
+- Atropin || Untuk organofosfat.
+- N-asetilsistein IV || Bukan antidotum sianida.
+@ g24-s3 | Angka kunci
+? Kenaikan HCO3 yang diharapkan pada asidosis respiratorik kronik dengan PaCO2 60 mmHg adalah
++ 7 mEq/L, menjadi sekitar 31 || 3,5 untuk setiap kenaikan 10 mmHg.
+- 2 mEq/L, menjadi sekitar 26 || Ini respons akut.
+- 14 mEq/L, menjadi sekitar 38 || Terlalu tinggi.
+- Tidak berubah || Ginjal menahan HCO3.

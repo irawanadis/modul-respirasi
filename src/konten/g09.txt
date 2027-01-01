@@ -1,0 +1,72 @@
+# g9 | A | Faal paru sebelum operasi | Memperkirakan risiko komplikasi paru, menghitung fungsi paru setelah reseksi, dan menyusun prehabilitasi.
+
+## s1 | Perubahan paru setelah operasi
+Komplikasi paru terjadi pada sekitar 6,8% operasi nonkardiak. Contohnya atelektasis, pneumonia, gagal napas, bronkospasme, dan eksaserbasi PPOK.
+T: Perubahan faal paru pascaoperasi
+| Parameter | Perubahan |
+| Kapasitas vital | Turun 25-50% setelah operasi abdomen atas |
+| Volume residu | Turun 13% |
+| FRC | Turun 20% |
+| ERV | Turun 25% pada operasi abdomen bawah dan sampai 60% pada abdomen atas |
+| Volume tidal | Turun 20%; frekuensi napas naik 20% |
+| Komplians | Turun 33% |
+Penurunan paling besar terjadi pada hari ke-1 sampai ke-2 dan pulih dalam 1-2 minggu. Penyebabnya nyeri, gangguan kerja diafragma, berbaring, obat anestesi, dan napas dangkal. Saat FRC turun di bawah volume penutupan jalan napas, alveolus bagian bawah kolaps.
+
+## s2 | Faktor risiko
+T: Faktor risiko komplikasi paru
+| Faktor pasien | Faktor operasi |
+| Usia lanjut, status fungsional buruk | Operasi toraks, abdomen atas, aorta |
+| PPOK, asma tidak terkontrol, OSA | Lama operasi lebih dari 3 jam |
+| Merokok | Anestesi umum |
+| Gagal jantung, albumin rendah | Operasi darurat |
+| Kelas ASA 3 ke atas | Pipa nasogastrik setelah operasi |
+Spirometri tidak diperlukan pada semua pasien operasi. Pemeriksaan ini berguna bila ada sesak yang belum jelas, PPOK atau asma yang belum diketahui derajatnya, serta pada semua rencana reseksi paru.
+T: Batas spirometri untuk risiko operasi abdomen dan toraks
+| Parameter | Risiko naik |
+| FVC | Di bawah 50% prediksi atau 1,5 L atau kurang |
+| FEV1 | Di bawah 2 L atau di bawah 50% prediksi; di bawah 1 L sangat tinggi |
+| MVV | Di bawah 50% prediksi |
+| PaCO2 | 45 mmHg atau lebih |
+
+## s3 | Menilai kelayakan reseksi paru
+T: Kriteria faal paru menurut jenis reseksi
+| Keadaan | Kriteria |
+| Pneumonektomi aman | FEV1 di atas 2 L atau di atas 80%, DLCO di atas 80%, VO2maks di atas 75% atau di atas 20 mL/kg/menit |
+| Lobektomi aman | FEV1 di atas 1,5 L; batas yang dipakai 1-1,5 L atau di atas 40% |
+| Reseksi baji atau segmen | FEV1 di atas 0,6 L |
+| Diterima setelah dihitung | ppoFEV1 di atas 40% atau di atas 800 mL; ppoDLCO di atas 40% |
+| Tidak dianjurkan | ppoFEV1 di bawah 30% atau di bawah 800 mL, ppoDLCO di bawah 30%, VO2maks di bawah 35% atau di bawah 10 mL/kg/menit, PaCO2 di atas 45 mmHg, SaO2 di bawah 90% |
+Nilai gas darah yang buruk tidak selalu menutup kemungkinan operasi. Keputusan diambil bersama ahli paru, bedah toraks, anestesi, dan rehabilitasi.
+
+## s4 | Menghitung ppoFEV1
+ppoFEV1 adalah FEV1 yang diperkirakan tersisa setelah operasi. Paru dianggap memiliki 19 segmen; sebagian buku memakai 18.
+ppoFEV1 = FEV1 x (jumlah segmen - segmen yang diangkat) / jumlah segmen
+T: Jumlah segmen
+| Lobus | Kanan | Kiri |
+| Atas | 3 | 5, termasuk lingula |
+| Tengah | 2 | Tidak ada |
+| Bawah | 5 | 4 |
+| Jumlah | 10 | 9 |
+Contoh: FEV1 2,0 L, lobus bawah kanan (5 segmen) diangkat. Dengan 19 segmen, ppoFEV1 = 2,0 x 14/19 = 1,47 L. Dengan 18 segmen hasilnya 1,44 L.
+Bila paru yang akan diangkat sudah tidak berfungsi, misalnya karena tumor menutup bronkus, kurangi perhitungan dengan skintigrafi perfusi: ppoFEV1 = FEV1 x (1 - fraksi perfusi bagian yang diangkat). Hitung di [[viz:ppo|kalkulator ppoFEV1]].
+
+## s5 | Uji sederhana dan langkah bertahap
+1. Periksa FEV1 dan DLCO. Bila keduanya di atas 80%, pasien umumnya dapat dioperasi sampai pneumonektomi.
+2. Bila salah satu lebih rendah, hitung ppoFEV1 dan ppoDLCO.
+3. Bila ppo keduanya di atas 60%, risikonya rendah. Bila 30-60%, kerjakan ISWT atau uji naik tangga.
+4. Bila ISWT di bawah 400 m, naik tangga di bawah 22 m, atau ppo di bawah 30%, kerjakan CPET.
+5. VO2 puncak di atas 20 mL/kg/menit berisiko rendah, 10-20 sedang, dan di bawah 10 berisiko sangat tinggi.
+Naik 83 anak tangga tanpa berhenti setara dengan VO2 sekitar 20 mL/kg/menit.
+
+## s6 | Persiapan dan prehabilitasi
+- Berhenti merokok, sebaiknya 4 minggu atau lebih sebelum operasi.
+- Optimalkan bronkodilator. Obati eksaserbasi dan infeksi sampai tuntas.
+- Ajarkan napas dalam, incentive spirometry, batuk efektif dengan menahan luka, dan duduk sejak dini.
+- Latihan otot inspirasi minimal 2 minggu sebelum operasi mengurangi atelektasis dan pneumonia pada operasi jantung serta abdomen atas.
+- Latihan aerobik dan kekuatan 2-6 minggu untuk pasien dengan kapasitas rendah bila operasi dapat ditunda.
+- Atur nyeri dengan baik, mobilisasi pada hari operasi atau hari pertama, dan perbaiki gizi.
+ref: Roy PM. Preoperative pulmonary evaluation for lung resection. J Anaesthesiol Clin Pharmacol 2018;34(3):296-300. doi:10.4103/joacp.JOACP_89_17
+ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
+ref: Brunelli A, Kim AW, Berger KI, Addrizzo-Harris DJ. Physiologic evaluation of the patient with lung cancer being considered for resectional surgery. Chest 2013;143(5 Suppl):e166S-e190S. doi:10.1378/chest.12-2395
+ref: Smetana GW, Lawrence VA, Cornell JE. Preoperative pulmonary risk stratification for noncardiothoracic surgery: systematic review for the American College of Physicians. Ann Intern Med 2006;144:581-595. doi:10.7326/0003-4819-144-8-200604180-00009
+ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.

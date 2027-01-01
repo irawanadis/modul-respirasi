@@ -1,0 +1,114 @@
+# g23 | C | Inhalasi zat toksik akut | Mengenali jenis zat dari gejala dan tempat kejadian, memberi pertolongan awal, antidotum, serta memantau komplikasi dan pemulihan.
+
+## s1 | Pajanan dan sumber
+Zat toksik adalah bahan yang dalam jumlah tertentu mengganggu kesehatan secara langsung atau setelah beberapa waktu. Inhalasi adalah jalur pajanan tersering, disusul kontak kulit dan mata serta tertelan.
+T: Sumber
+| Sumber | Contoh |
+| Alam | Gunung api, kebakaran hutan, badai debu, radon |
+| Manusia | Kendaraan, pembakaran sampah, limbah, industri, rokok, kompor, pemanas |
+Bentuknya gas, uap, debu, aerosol, atau asap. Beratnya cedera ditentukan oleh kadar, lama pajanan, ruang tertutup, kelarutan, ukuran partikel, dan penyakit paru sebelumnya.
+
+## s2 | Gas iritan
+T: Kelarutan menentukan letak cedera
+| Kelarutan | Contoh | Letak utama | Waktu gejala |
+| Tinggi | Amonia, hidrogen klorida, hidrogen fluorida, sulfur dioksida | Mata, hidung, faring, laring | Segera |
+| Sedang | Klorin | Jalan napas atas dan bawah | Menit sampai jam |
+| Rendah | Fosgen, nitrogen dioksida, ozon | Bronkiolus terminalis dan alveolus | Tertunda, 2-24 jam bahkan sampai 72 jam |
+Gas yang mudah larut menimbulkan iritasi cepat sehingga korban segera menjauh. Gas yang sukar larut kurang terasa di awal, korban bertahan lebih lama di lokasi, lalu mengalami edema paru yang tertunda.
+T: Gambaran menurut zat
+| Zat | Gambaran | Hal khusus |
+| Amonia (NH3) | Iritasi mata, edema laring, bronkospasme, edema paru | Luka bakar alkali; bilas lama |
+| Hidrogen klorida (HCl) | Edema laring, trakeobronkitis | Produk pembakaran PVC |
+| Hidrogen fluorida (HF) | Pneumonitis, hipokalsemia, hipomagnesemia, aritmia | Kalsium glukonas |
+| Sulfur dioksida (SO2) | Bronkospasme, edema jalan napas, pneumonitis | Memicu asma; bronkiolitis obliterans |
+| Klorin (Cl2) | Trakeobronkitis, ARDS | Campuran pemutih dan asam; lebih berat daripada udara |
+| Nitrogen dioksida (NO2) | Bronkospasme, pneumonitis | Silo, las; kambuh setelah 2-6 minggu sebagai bronkiolitis obliterans |
+| Fosgen (COCl2) | Gejala awal ringan, lalu edema paru | Observasi 24 jam atau lebih |
+| Hidrogen sulfida (H2S) | Iritasi mata dan napas, henti napas mendadak | Bau telur busuk hilang pada kadar tinggi |
+
+## s3 | Penyebab asfiksia
+T: Dua mekanisme asfiksia
+| Jenis | Mekanisme | Contoh |
+| Asfiksia fisis (sederhana) | Gas menggantikan O2 sehingga FiO2 turun | Karbon dioksida, nitrogen, metana, propana |
+| Asfiksia kimia | Gas menghalangi transpor atau pemakaian O2 | Karbon monoksida, hidrogen sianida, hidrogen sulfida |
+### Karbon monoksida
+CO mengikat hemoglobin 200-300 kali lebih kuat daripada O2. Terbentuk karboksihemoglobin, kandungan O2 turun, dan kurva disosiasi bergeser ke kiri. CO juga mengikat protein sel dan memicu cedera otak serta jantung.
+Gejalanya sakit kepala, mual, pusing, bingung, sinkop, kejang, dan koma. SpO2 dan PaO2 dapat tampak normal. Periksa COHb dengan ko-oksimetri; kadar di atas 3-4% pada bukan perokok dan di atas 10% pada perokok menunjukkan pajanan. Kadar tidak selalu sebanding dengan beratnya gejala.
+T: Waktu paruh COHb
+| Terapi | Waktu paruh |
+| Udara ruangan | Sekitar 4-6 jam |
+| O2 100% | Sekitar 60-90 menit |
+| O2 hiperbarik 3 ATA | Sekitar 20-30 menit |
+### Hidrogen sianida
+Sianida berikatan dengan besi pada sitokrom oksidase sehingga mitokondria tidak dapat memakai O2. Metabolisme beralih ke anaerob. Curigai pada korban kebakaran ruang tertutup dengan hipotensi, penurunan kesadaran, dan laktat 8-10 mmol/L atau lebih. Saturasi vena dapat tinggi karena O2 tidak dipakai.
+### Hidrogen sulfida
+Mekanismenya mirip sianida. Kadar rendah mengiritasi mata dan paru serta dapat menimbulkan edema paru. Kadar tinggi melumpuhkan pusat napas dalam hitungan detik. Penolong tanpa alat pelindung sering menjadi korban berikutnya.
+### Karbon dioksida
+Selain menurunkan FiO2, CO2 kadar tinggi menyebabkan asidosis, rangsang simpatis, takikardia, kenaikan tekanan arteri pulmonal, dan narkosis.
+
+## s4 | Toksik sistemik
+T: Zat dengan efek sistemik
+| Zat | Gambaran | Terapi utama |
+| Hidrokarbon | Zat encer mudah teraspirasi; pneumonitis, ARDS, efek narkotik, aritmia | Suportif; jangan memicu muntah atau bilas lambung rutin |
+| Organofosfat | Liur, air mata, urine, diare, bronkorea, bronkospasme, miosis, bradikardia, fasikulasi, lemah otot napas | Dekontaminasi, atropin, pralidoksim, benzodiazepin |
+| Asap logam (seng, tembaga) | Demam, menggigil, nyeri otot, batuk 4-10 jam setelah las; pulih 1-2 hari | Suportif |
+| Uap kadmium, merkuri | Pneumonitis berat | Rawat dan suportif |
+Demam asap logam melibatkan TNF-alfa, IL-6, dan IL-8. Foto toraks biasanya normal. Kekebalan sementara terbentuk saat hari kerja dan hilang pada akhir pekan, sehingga gejala sering muncul pada hari Senin.
+
+## s5 | Asap kebakaran
+Asap menimbulkan empat cedera sekaligus.
+- Panas melukai jalan napas di atas glotis dan menyebabkan edema dalam 24 jam pertama.
+- Jelaga menyumbat dan mengiritasi bronkus.
+- Gas iritan seperti aldehid, klorin, dan amonia merusak mukosa.
+- CO dan sianida menimbulkan asfiksia.
+!box err|Tanda jalan napas terancam
+Suara serak, stridor, luka bakar wajah, bulu hidung terbakar, jelaga di mulut atau dahak, sulit menelan, dan penurunan kesadaran. Lakukan intubasi dini karena edema cepat bertambah.
+!end
+
+## s6 | Diagnosis
+T: Yang ditanyakan dan diperiksa
+| Langkah | Isi |
+| Anamnesis | Zat, kadar, lama, ruang tertutup, jumlah korban, waktu gejala, alat pelindung, penyakit paru |
+| Pemeriksaan | Jalan napas, suara napas, mata, kulit, kesadaran, tanda kolinergik |
+| Laboratorium | Gas darah dengan ko-oksimetri, COHb, methemoglobin, laktat, elektrolit, Ca, EKG, troponin |
+| Radiologi | Foto toraks awal dapat normal; ulangi dalam 6-24 jam |
+| Bronkoskopi | Jelaga, edema, erosi; sekaligus membersihkan sekret |
+| Spirometri | Setelah stabil, lalu saat kontrol untuk mencari obstruksi menetap |
+
+## s7 | Tata laksana
+1. Pastikan penolong aman dan memakai alat pelindung. Pindahkan korban ke udara bersih.
+2. Nilai jalan napas, pernapasan, dan sirkulasi. Berikan O2 100% dengan masker berkantong.
+3. Lepaskan pakaian. Bilas mata dan kulit 15 menit atau lebih bila terkena. Pada pajanan gas tanpa iritasi kulit atau mata, dekontaminasi umumnya tidak diperlukan.
+4. Intubasi dini bila ada tanda jalan napas terancam.
+5. Berikan bronkodilator bila ada bronkospasme. Bersihkan sekret.
+6. Pakai ventilasi pelindung paru bila terjadi ARDS: volume tidal 6 mL/kg berat ideal.
+7. Cegah syok dengan cairan sesuai kebutuhan. Hindari cairan berlebih pada edema paru.
+8. Observasi 24 jam atau lebih pada pajanan fosgen dan nitrogen dioksida walaupun gejalanya ringan.
+T: Terapi khusus
+| Keadaan | Terapi |
+| CO | O2 100% sampai gejala hilang dan COHb normal. Pertimbangkan hiperbarik pada sinkop, koma, kejang, iskemia jantung, kehamilan, atau COHb 25% ke atas |
+| Sianida | Hidroksokobalamin 5 g IV dalam 15 menit (70 mg/kg pada anak), dapat diulang; natrium tiosulfat 12,5 g IV sebagai pilihan atau tambahan. Hindari nitrit bila ada kemungkinan keracunan CO |
+| H2S | O2 100% dan suportif; nitrit dapat dipertimbangkan sangat dini |
+| Organofosfat | Atropin 1-3 mg IV, gandakan tiap 5 menit sampai paru bersih dari sekret; pralidoksim 30 mg/kg lalu infus; diazepam untuk kejang |
+| Hidrogen fluorida | Kalsium glukonas gel, inhalasi 2,5%, atau IV; pantau Ca, Mg, dan EKG |
+| Methemoglobinemia | Metilen biru 1-2 mg/kg IV; hindari pada defisiensi G6PD |
+Antibiotik diberikan bila ada infeksi, tidak untuk pencegahan rutin. Kortikosteroid dapat dipakai pada bronkospasme, pajanan nitrogen dioksida, atau bronkiolitis obliterans; manfaat rutin pada inhalasi asap belum terbukti. Heparin nebulisasi dengan asetilsistein dipakai di sebagian pusat luka bakar untuk mencegah cetakan fibrin.
+
+## s8 | Komplikasi dan pemulihan
+T: Komplikasi
+| Komplikasi | Ciri |
+| Pneumonia | Hari ke-2 sampai ke-7, terutama pada pasien dengan ventilator |
+| ARDS | Dalam 72 jam pertama |
+| Bronkiolitis obliterans | Sesak dan obstruksi menetap 2-8 minggu setelah pajanan |
+| RADS | Gejala mirip asma dalam 24 jam setelah satu pajanan berat, menetap 3 bulan atau lebih, metakolin positif |
+| Bronkiektasis dan stenosis trakea | Sesak atau stridor berminggu-minggu kemudian |
+| Gejala saraf tertunda setelah CO | Gangguan memori, kepribadian, parkinsonisme dalam 2-40 hari |
+!box rehab|Program setelah keadaan stabil
+Mulai dengan mobilisasi dini, bersihan jalan napas, dan latihan napas. Evaluasi spirometri, DLCO, serta 6MWT setelah 4-6 minggu. Lakukan skrining kognitif pada penyintas keracunan CO. Nilai kesiapan kembali bekerja dan kebutuhan alat pelindung.
+!end
+? Petani dirawat dengan sesak, liur banyak, pupil kecil, denyut 48. Tanda apa yang dipakai untuk menentukan dosis atropin cukup? || Paru bersih dari ronki dan sekret, denyut di atas 80 kali/menit, dan tekanan sistolik di atas 80 mmHg. Ukuran pupil dan takikardia tidak menjadi patokan utama.
+ref: Gorguner M, Akgun M. Acute inhalation injury. Eurasian J Med 2010;42(1):28-35. doi:10.5152/eajm.2010.09
+ref: Weaver LK. Carbon monoxide poisoning. N Engl J Med 2009;360:1217-1225. doi:10.1056/NEJMcp0808891
+ref: Anseeuw K, Delvau N, Burillo-Putze G, et al. Cyanide poisoning by fire smoke inhalation: a European expert consensus. Eur J Emerg Med 2013;20(1):2-9. doi:10.1097/MEJ.0b013e328357170b
+ref: Eddleston M, Buckley NA, Eyer P, Dawson AH. Management of acute organophosphorus pesticide poisoning. Lancet 2008;371:597-607. doi:10.1016/S0140-6736(07)61202-1
+ref: Brooks SM, Weiss MA, Bernstein IL. Reactive airways dysfunction syndrome (RADS): persistent asthma syndrome after high level irritant exposures. Chest 1985;88:376-384. doi:10.1378/chest.88.3.376

@@ -1,0 +1,60 @@
+# g16 | B | Kalium dan pengaruhnya pada otot serta jantung | Menemukan penyebab hipokalemia dan hiperkalemia, membaca EKG, dan memberi terapi berurutan.
+
+## s1 | Pengaturan kalium
+Sekitar 98% kalium berada di dalam sel. Perubahan kecil di serum mengubah potensial istirahat otot dan jantung.
+T: Faktor yang memindahkan kalium
+| Masuk sel, K serum turun | Keluar sel, K serum naik |
+| Insulin | Kekurangan insulin |
+| Agonis beta-2, teofilin | Penyekat beta |
+| Alkalosis | Asidosis, terutama anion gap normal |
+| Aldosteron | Kerusakan sel, olahraga berat, hiperosmolalitas |
+Setiap penurunan pH 0,1 karena asidosis metabolik dengan asam anorganik menaikkan K sekitar 0,7 mEq/L. Pada asidosis respiratorik kenaikannya sekitar 0,3. Pada asidosis laktat dan ketoasidosis, pergeserannya lebih kecil. Setiap kenaikan pH 0,1 menurunkan K sekitar 0,3.
+Pembuangan kalium terutama melalui ginjal dan dinaikkan oleh aldosteron, aliran tubulus distal, serta asupan kalium.
+
+## s2 | Hipokalemia
+Hipokalemia berarti K di bawah 3,5 mEq/L.
+T: Penyebab hipokalemia
+| Kelompok | K urine | Contoh |
+| Pergeseran ke sel | Bervariasi | Salbutamol dosis tinggi, insulin, alkalosis, paralisis periodik |
+| Kehilangan saluran cerna | Di bawah 20 mEq/hari | Diare, laksatif |
+| Kehilangan ginjal dengan tekanan darah tinggi | Di atas 20 | Hiperaldosteronisme, Cushing, stenosis arteri renalis |
+| Kehilangan ginjal tanpa hipertensi | Di atas 20 | Diuretik, muntah, RTA 1 dan 2, Bartter, Gitelman, hipomagnesemia |
+Gejalanya lemah otot, kram, ileus, dan aritmia. K di bawah 2,5 dapat menyebabkan rabdomiolisis dan kelemahan otot napas. EKG menunjukkan T mendatar, depresi ST, gelombang U, dan interval QT-U memanjang.
+!box rehab|Pada pasien yang sedang berlatih
+Nebulisasi salbutamol berulang, teofilin, steroid, dan diuretik dapat menurunkan K. Periksa K bila pasien PPOK yang dirawat mendadak lemah atau gagal lepas ventilator. Tunda latihan berat bila K di bawah 3,0 atau ada aritmia.
+!end
+
+## s3 | Koreksi hipokalemia
+1. Periksa Mg. Hipokalemia sulit membaik bila Mg rendah.
+2. Perkirakan defisit. Penurunan K 1 mEq/L setara kekurangan 150-400 mEq.
+3. Pilih jalur oral untuk kasus ringan sampai sedang: KCl 40-100 mEq per hari dalam dosis terbagi.
+4. Beri jalur intravena bila K di bawah 2,5, ada aritmia, kelumpuhan, atau tidak dapat minum. Kecepatan umum sampai 10 mEq/jam dengan kadar sampai 30-40 mEq/L lewat vena perifer. Kecepatan 20 mEq/jam memerlukan monitor jantung dan vena sentral.
+5. Pakai NaCl sebagai pelarut karena dekstrosa merangsang insulin dan menurunkan K lebih jauh.
+!box err|Larangan
+KCl tidak boleh diberikan sebagai suntikan langsung. Bolus KCl menyebabkan henti jantung.
+!end
+
+## s4 | Hiperkalemia
+Hiperkalemia berarti K di atas 5,0-5,5 mEq/L. Periksa ulang bila sampel hemolisis atau pasien tanpa faktor risiko.
+T: Penyebab hiperkalemia
+| Kelompok | Contoh |
+| Semu | Hemolisis, torniket lama, leukosit atau trombosit sangat tinggi |
+| Pembuangan turun | Gagal ginjal, penghambat ACE, ARB, spironolakton, trimetoprim, heparin, NSAID, RTA 4, Addison |
+| Pergeseran keluar sel | Asidosis, kurang insulin, penyekat beta, rabdomiolisis, lisis tumor |
+| Suksinilkolin | Berbahaya pada luka bakar, imobilisasi lama, stroke, dan cedera medula spinalis setelah beberapa hari |
+fig: ekgk | Perubahan EKG pada hiperkalemia. | Hubungan kadar dan EKG berbeda antarpasien, sehingga EKG normal tidak menyingkirkan bahaya.
+
+## s5 | Terapi hiperkalemia
+T: Terapi berurutan pada K di atas 6,5 atau ada perubahan EKG
+| Tujuan | Obat | Mulai bekerja | Lama |
+| Menstabilkan jantung | Kalsium glukonas 10% 10 mL IV dalam 5-10 menit, ulangi bila EKG belum membaik | 1-3 menit | 30-60 menit |
+| Memindahkan K ke sel | Insulin reguler 10 unit IV dengan glukosa 25 g | 10-20 menit | 4-6 jam |
+| Memindahkan K ke sel | Salbutamol nebulisasi 10-20 mg | 30 menit | 2-4 jam |
+| Memindahkan K ke sel | NaHCO3 50 mEq IV, bila ada asidosis metabolik | 30 menit atau lebih | 1-2 jam |
+| Mengeluarkan K | Diuretik loop, pengikat kalium 15-30 g, hemodialisis | Jam | Menetap |
+Kalsium tidak menurunkan K. Obat pemindah bekerja sementara sehingga pembuangan K tetap harus dilakukan. Pantau gula darah setiap jam selama 4-6 jam setelah insulin.
+? K 7,2 dengan QRS lebar. Mana yang diberikan pertama? || Kalsium glukonas intravena karena melindungi jantung dalam hitungan menit. Insulin dengan glukosa diberikan segera sesudahnya.
+ref: Preston RA. Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple. Miami: MedMaster.
+ref: Gennari FJ. Hypokalemia. N Engl J Med 1998;339:451-458. doi:10.1056/NEJM199808133390707
+ref: Clase CM, Carrero JJ, Ellison DH, et al. Potassium homeostasis and management of dyskalemia in kidney diseases: conclusions from a KDIGO Controversies Conference. Kidney Int 2020;97:42-61. doi:10.1016/j.kint.2019.09.018
+ref: Hall JE, Hall ME. Guyton and Hall Textbook of Medical Physiology. 14th ed. Philadelphia: Elsevier; 2021.

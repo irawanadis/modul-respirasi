@@ -1,0 +1,176 @@
+# g21 | C | TB resistan obat | Menentukan kelompok risiko, membaca definisi resistansi, memilih paduan jangka pendek atau panjang, dan memantau konversi.
+
+## s1 | Definisi resistansi
+T: Definisi
+| Istilah | Resistansi |
+| Monoresisten | Satu obat lini pertama |
+| Poliresisten | Lebih dari satu obat lini pertama, tetapi tidak mencakup isoniazid dan rifampisin bersamaan |
+| RR | Rifampisin, dengan atau tanpa obat lain |
+| MDR | Isoniazid dan rifampisin |
+| Pre-XDR (WHO 2021) | MDR/RR dan fluorokuinolon |
+| XDR (WHO 2021) | MDR/RR, fluorokuinolon, dan minimal satu obat grup A lain: bedaquilin atau linezolid |
+Sebelum 2021, pre-XDR berarti MDR dengan resistansi terhadap fluorokuinolon atau obat injeksi lini kedua, sedangkan XDR berarti resistansi terhadap keduanya. Periksa tahun sumber sebelum membandingkan angka.
+
+## s2 | Kapan mencurigai TB RO
+T: Kriteria terduga TB RO
+| No | Kriteria |
+| 1 | Gagal pengobatan kategori 2 |
+| 2 | Kategori 2 yang dahaknya tidak konversi setelah 3 bulan |
+| 3 | Riwayat pengobatan TB tidak standar atau memakai kuinolon dan injeksi lini kedua selama 1 bulan atau lebih |
+| 4 | Gagal kategori 1 |
+| 5 | Kategori 1 yang tidak konversi |
+| 6 | Kambuh |
+| 7 | Kembali setelah putus berobat |
+| 8 | Kontak erat dengan pasien TB RO, termasuk petugas kesehatan |
+| 9 | TB-HIV yang tidak membaik dengan OAT |
+T: Kemungkinan resistansi
+| Kemungkinan | Contoh |
+| Sangat tinggi | Gagal pengobatan ulang, kasus kronik |
+| Tinggi | Gagal kategori 1, kontak erat TB RO |
+| Sedang sampai rendah | BTA positif pada akhir bulan ke-2, kambuh, putus berobat, diabetes, HIV, malabsorpsi, obat berkualitas buruk |
+
+## s3 | Hasil uji yang tidak cocok
+T: TCM dan uji kepekaan berbeda
+| TCM | Uji kepekaan fenotipik | Kemungkinan | Langkah |
+| Rif resisten | Rif sensitif | Mutasi diam, kuman resisten tumbuh lambat, mutasi batas yang luput dari metode proporsi | Nilai risiko dan klinis, sekuensing rpoB bila ada, bahas dengan tim ahli |
+| Rif sensitif | Rif resisten | Mutasi di luar daerah rpoB yang diperiksa, campuran kuman | Obati sebagai TB RO setelah hasil dipastikan |
+Lini pertama yang tetap positif secara klinis atau bakteriologis lebih bermakna daripada satu hasil laboratorium yang berdiri sendiri.
+
+## s4 | Kajian awal
+1. Pastikan diagnosis dan hasil TCM.
+2. Kirim LPA lini 2 dan uji kepekaan. Hasil LPA ditunggu paling lama 7 hari.
+3. Catat riwayat OAT, kontak, kehamilan, HIV, diabetes, penyakit ginjal, hati, jantung, dan jiwa.
+4. Periksa foto toraks, darah lengkap, EKG, dan tes kehamilan sebelum mulai. Lengkapi fungsi hati, ginjal, elektrolit, TSH, penglihatan, dan pendengaran sesuai obat.
+5. Nilai derajat penyakit dan pilih paduan.
+6. Beri edukasi, persetujuan pengobatan, dukungan gizi, dan rencana pengawasan minum obat.
+Pengobatan dapat dimulai dengan rawat jalan. Rawat inap diperlukan pada gagal napas, hemoptisis, gangguan hati atau ginjal berat, atau masalah jiwa.
+T: TB berat
+| Jenis | Ciri |
+| Paru berat | Kavitas di kedua paru atau kerusakan luas dengan kavitas di atas 4 cm |
+| Ekstraparu berat | Meningitis, tulang dan sendi, spondilitis, milier, perikarditis, abdomen |
+
+## s5 | Kelompok obat
+T: Obat TB RO menurut WHO
+| Grup | Obat |
+| A, dipakai sebanyak mungkin | Levofloksasin atau moksifloksasin, bedaquilin, linezolid |
+| B, ditambahkan | Klofazimin, sikloserin atau terizidon |
+| C, pelengkap | Etambutol, delamanid, pirazinamid, imipenem-silastatin atau meropenem dengan amoksisilin-klavulanat, amikasin atau streptomisin, etionamid atau protionamid, PAS |
+Singkatan: Bdq bedaquilin, Lfx levofloksasin, Mfx moksifloksasin, Lzd linezolid, Cfz klofazimin, Cs sikloserin, Dlm delamanid, Pa pretomanid, Eto etionamid, HDT isoniazid dosis tinggi.
+
+## s6 | BPaLM 6 bulan
+WHO menganjurkan BPaLM (Bdq, Pa, Lzd, Mfx) selama 6 bulan sebagai pilihan utama bagi pasien MDR/RR yang memenuhi syarat.
+T: Syarat BPaLM
+| Hal | Ketentuan |
+| Usia | 14 tahun atau lebih |
+| Lokasi | TB paru dan sebagian besar ekstraparu, kecuali susunan saraf pusat, osteoartikular, dan diseminata |
+| Riwayat obat | Belum memakai Bdq, Lzd, Pa, atau Dlm selama 1 bulan atau lebih |
+| Kehamilan | Tidak hamil dan tidak menyusui |
+| Resistansi fluorokuinolon | Hentikan Mfx dan teruskan sebagai BPaL |
+T: Dosis BPaLM
+| Obat | Dosis |
+| Bedaquilin | 400 mg/hari selama 2 minggu, lalu 200 mg 3 kali seminggu; atau 200 mg/hari selama 8 minggu, lalu 100 mg/hari |
+| Pretomanid | 200 mg/hari |
+| Linezolid | 600 mg/hari, dapat diturunkan menjadi 300 mg karena efek samping |
+| Moksifloksasin | 400 mg/hari |
+Paduan berlangsung 26 minggu. BPaL dapat diperpanjang sampai 39 minggu. Perhatian khusus diperlukan bila SGPT 3 kali batas atas atau lebih, QTcF di atas 500 ms, neuropati derajat 3-4, atau IMT di bawah 17. Pasien yang tidak memenuhi syarat dipertimbangkan untuk paduan oral 9 bulan atau paduan panjang. Ketersediaan dan syarat di Indonesia mengikuti juknis nasional terbaru.
+
+## s7 | Paduan oral 9-11 bulan
+T: Paduan jangka pendek (STR) menurut juknis Indonesia 2020
+| Tahap | Obat | Lama |
+| Awal | Bdq (6 bulan), Lfx, Cfz, HDT, Z, E, Eto | 4-6 bulan |
+| Lanjutan | Lfx, Cfz, Z, E | 5 bulan |
+T: Syarat STR
+| Boleh | Tidak boleh |
+| Tidak resisten fluorokuinolon | Kontak erat dengan pasien pre-XDR atau XDR |
+| Mutasi inhA saja atau katG saja | Mutasi inhA dan katG bersamaan |
+| HIV | Hamil atau menyusui |
+| Usia di atas 6 tahun | TB paru berat atau ekstraparu berat |
+| OAT lini kedua kurang dari 1 bulan | OAT lini kedua 1 bulan atau lebih |
+- Bila BTA konversi pada bulan ke-4 atau lebih awal, tahap awal 4 bulan. Bila konversi bulan ke-5 atau ke-6, tahap awal diperpanjang sampai konversi.
+- Bila belum konversi pada bulan ke-6, paduan dinyatakan gagal.
+- Bdq tetap diberikan 6 bulan walaupun tahap awal hanya 4 bulan.
+- Bila BTA masih positif pada bulan ke-4, ulangi LPA lini 2 dan uji kepekaan.
+- Bila fluorokuinolon ternyata resisten, atau Bdq, Lfx/Mfx, Cfz, Eto, atau HDT harus dihentikan karena intoleransi, pasien pindah ke paduan panjang dengan pencatatan baru.
+
+## s8 | Paduan panjang 18-24 bulan
+Mulai dengan minimal 5 obat yang diperkirakan efektif: 3 dari grup A dan 2 dari grup B. Lengkapi dari grup C bila kurang. Setelah Bdq selesai pada bulan ke-6, harus tersisa minimal 3 obat efektif.
+Contoh: 6 Bdq-Lfx-Lzd-Cfz-Cs / 14 Lfx-Lzd-Cfz-Cs
+T: Lama paduan panjang
+| Konversi biakan | Lama total |
+| Bulan ke-1 atau ke-2 | 18 bulan |
+| Bulan ke-3 sampai ke-7 | Bulan konversi + 16 |
+| Bulan ke-8 | 24 bulan |
+| Tidak konversi sampai bulan ke-8 | Gagal; susun paduan baru |
+T: Mengganti obat yang tidak dapat dipakai
+| Yang tidak dapat dipakai | Obat A / B / C | Contoh paduan |
+| Tidak ada, hanya tidak memenuhi syarat STR | 3 / 2 / 0 | 6 Bdq-Lfx-Lzd-Cfz-Cs / 14 Lfx-Lzd-Cfz-Cs |
+| Bdq | 2 / 2 / 1 | 20 Lfx-Lzd-Cfz-Cs-E |
+| Fluorokuinolon (pre-XDR) | 2 / 2 / 1 | 6 Bdq-Lzd-Cfz-Cs-E / 14 Lzd-Cfz-Cs-Z |
+| Lzd | 2 / 2 / 1 | 6 Bdq-Lfx-Cfz-Cs-E / 14 Lfx-Cfz-Cs-Z |
+| Bdq dan fluorokuinolon | 1 / 2 / 2 | 20 Lzd-Cfz-Cs-Dlm-E; Dlm 6 bulan |
+| Bdq dan Lzd | 1 / 2 / 2 | 20 Lfx-Cfz-Cs-Dlm-Z; Dlm 6 bulan |
+| Fluorokuinolon dan Lzd | 1 / 2 / 2 | 6 Bdq-Cfz-Cs-E-Z / 14 Cfz-Cs-E-Z |
+| Gagal STR: 2 obat A dan 1 obat B | 1 / 1 / 3 atau lebih | 20 Lzd-Cs-Dlm-Z-E-PAS |
+| Cfz atau Cs | 3 / 1 / 1 | 6 Bdq-Lfx-Lzd-Cs-Z / 14 Lfx-Lzd-Cs-Z |
+| Cfz dan Cs | 3 / 0 / 2 | 6 Bdq-Lfx-Lzd-Dlm-Eto / 14 Lfx-Lzd-Eto |
+| Bdq dan Cfz | 2 / 1 / 2 | 6 Lfx-Lzd-Cs-Dlm-E / 14 Lfx-Lzd-Cs-E |
+| Fluorokuinolon dan Cs | 2 / 1 / 2 | 6 Bdq-Lzd-Cfz-Eto-Z / 14 Lzd-Cfz-Eto-Z |
+| Bdq, Cfz, dan Cs | 2 / 0 / 3 atau lebih | 6 Lfx-Lzd-Dlm-Z-Eto / 14 Lfx-Lzd-Z-Eto |
+| Lzd, Cfz, dan Cs | 2 / 0 / 3 atau lebih | 6 Bdq-Lfx-Dlm-Z-E-Eto / 14 Lfx-Z-E-Eto |
+Lfx dapat diganti Mfx. Paduan akhir ditentukan tim ahli klinis berdasarkan uji kepekaan, riwayat obat, dan efek samping.
+Bila pasien pindah dari STR ke paduan panjang karena intoleransi setelah konversi, waktu yang sudah dijalani ikut dihitung sampai total 18 bulan. Bila belum konversi, paduan panjang mulai dari bulan ke-0.
+
+## s9 | Dosis obat TB RO
+T: Dosis harian dewasa menurut berat badan (juknis 2020)
+| Obat | 30-35 kg | 36-45 kg | 46-55 kg | 56-70 kg | Di atas 70 kg |
+| Levofloksasin | 750 mg | 750 mg | 1.000 mg | 1.000 mg | 1.000 mg |
+| Moksifloksasin dosis standar | 400 mg | 400 mg | 600 mg | 600 mg | 600 mg |
+| Linezolid, usia 15 tahun ke atas | 600 mg | 600 mg | 600 mg | 600 mg | 600 mg |
+| Klofazimin | 100 mg | 100 mg | 100 mg | 100 mg | 100 mg |
+| Sikloserin | 500 mg | 500 mg | 750 mg | 750 mg | 750 mg |
+| Etambutol | 800 mg | 800 mg | 1.200 mg | 1.200 mg | 1.200 mg |
+| Pirazinamid | 1.000-1.200 mg | 1.500-1.600 mg | 1.500-1.600 mg | 1.500-1.600 mg | 2.000 mg |
+| Etionamid | 500 mg | 500 mg | 750 mg | 750 mg | 1.000 mg |
+| Isoniazid dosis tinggi | 450 mg | 450 mg | 600 mg | 600 mg | 600 mg |
+- Bedaquilin: 400 mg per hari selama 2 minggu, lalu 200 mg 3 kali seminggu selama 22 minggu.
+- Delamanid: 100 mg dua kali sehari.
+- PAS: 8-12 g per hari dalam 2-3 dosis terbagi.
+- Amikasin 15-20 mg/kg dan streptomisin 12-18 mg/kg hanya dipakai bila terbukti sensitif dan audiometri dapat dikerjakan.
+
+## s10 | Monoresisten isoniazid
+Sekitar satu dari sepuluh kuman TB resisten terhadap isoniazid saja. Periksa LPA lini 1 pada pasien rifampisin sensitif yang kambuh, gagal, putus berobat, atau tidak konversi.
+Paduannya 6 bulan R-(H)-Z-E-Lfx. Isoniazid ikut terminum karena berada dalam tablet KDT.
+T: Dosis paduan monoresisten isoniazid
+| Berat badan | 4KDT RHZE | Levofloksasin 250 mg |
+| 30-37 kg | 2 tablet | 3 tablet |
+| 38-54 kg | 3 tablet | 4 tablet |
+| 55-70 kg | 4 tablet | 4 tablet |
+| 71 kg ke atas | 5 tablet | 4 tablet |
+- Pastikan rifampisin dan fluorokuinolon masih sensitif.
+- Periksa dahak pada bulan ke-2, 5, dan 6.
+- Perpanjang sampai 9-12 bulan pada lesi luas, konversi lambat, TB milier, atau ekstraparu.
+- Jangan mengganti levofloksasin dengan obat injeksi. Bila kuinolon tidak dapat dipakai karena tendinitis, QT panjang, atau alergi, bahas dengan tim ahli; RHZE dengan isoniazid dosis tinggi dipilih hanya bila tidak ada mutasi katG.
+
+## s11 | Pemantauan
+T: Jadwal pemantauan
+| Pemeriksaan | Jadwal |
+| Gejala, efek samping, berat badan | Setiap kunjungan, minimal tiap bulan |
+| BTA dan biakan | Tiap bulan, 1 dahak pagi; 2 dahak pada bulan penentuan konversi dan akhir pengobatan |
+| EKG | Awal, minggu ke-2, bulan ke-1, lalu tiap bulan |
+| Darah lengkap | Tiap bulan; lebih sering saat memakai linezolid |
+| SGOT, SGPT, bilirubin, ureum, kreatinin, elektrolit | Tiap bulan atau sesuai obat |
+| TSH | Awal dan tiap 3 bulan bila memakai etionamid atau PAS |
+| Penglihatan | Tiap bulan pada linezolid dan etambutol |
+| Audiometri | Awal dan tiap bulan pada obat injeksi |
+| Albumin | Pada delamanid |
+| Foto toraks | Awal, akhir tahap awal atau bulan ke-6, dan akhir pengobatan |
+| Setelah selesai | Tiap 6 bulan selama 2 tahun |
+Konversi biakan berarti dua biakan berturut-turut negatif dengan jarak minimal 7 hari menurut definisi WHO 2021. Juknis Indonesia 2020 memakai jarak 30 hari.
+!box sum|Telaah bulanan
+Periksa apakah hasil uji kepekaan sudah datang, dahak sudah konversi, berat badan berpindah kelompok dosis, lama setiap tahap sesuai, efek samping tertangani, penyakit penyerta terkendali, obat diminum teratur, dan kontak serumah sudah diperiksa.
+!end
+ref: World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment and care. Geneva: WHO; 2025.
+ref: Kementerian Kesehatan Republik Indonesia. Petunjuk Teknis Penatalaksanaan Tuberkulosis Resistan Obat di Indonesia. Jakarta: Kemenkes RI; 2020.
+ref: World Health Organization. Meeting report of the WHO expert consultation on the definition of extensively drug-resistant tuberculosis, 27-29 October 2020. Geneva: WHO; 2021.
+ref: Caminero JA. Multidrug-resistant tuberculosis: epidemiology, risk factors and case finding. Int J Tuberc Lung Dis 2010;14(4):382-390.
+ref: Nyang'wa BT, Berry C, Kazounis E, et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. N Engl J Med 2022;387:2331-2343. doi:10.1056/NEJMoa2117166

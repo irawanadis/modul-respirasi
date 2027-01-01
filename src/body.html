@@ -1,0 +1,52 @@
+
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="top" role="banner">
+  <button class="iconbtn menu-btn" id="menuBtn" aria-label="Buka menu navigasi" aria-controls="sidebar" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#/" aria-label="Beranda">
+    <span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1f4e86"/><path d="M5 17h5l3-9 5 16 3-7h6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="brandtxt"><b>Respirasi KFR</b><small>Faal paru · Gas darah · Terapi</small></span>
+  </a>
+  <form class="search" id="searchForm" role="search" autocomplete="off">
+    <label for="searchInput" class="sr">Cari istilah di seluruh materi</label>
+    <input id="searchInput" type="search" placeholder="Cari istilah… (tekan /)" enterkeyhint="search">
+    <button class="iconbtn" type="submit" aria-label="Cari"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+  </form>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Mode belajar">
+      <button id="modeFull" class="segbtn" aria-pressed="true" title="Mode Belajar Lengkap">Lengkap</button>
+      <button id="modeReview" class="segbtn" aria-pressed="false" title="Mode Review Cepat">Review</button>
+    </div>
+    <button class="iconbtn" id="themeBtn" aria-label="Ganti tema terang/gelap" title="Tema terang/gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="sidebar" aria-label="Navigasi materi">
+    <div class="drawhead"><span id="drawTitle">Daftar isi</span><button type="button" class="iconbtn" id="drawClose" aria-label="Tutup menu"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="sidehead">
+      <div class="progbar" aria-hidden="true"><span id="progFill"></span></div>
+      <div class="progtxt" id="progTxt"></div>
+    </div>
+    <ul class="navlinks" id="navLinks"></ul>
+    <div class="navlabel">Modul</div>
+    <ol class="modlist" id="modList"></ol>
+    <div class="sidefoot">
+      <button class="linkbtn" id="resetBtn">Reset seluruh progres…</button>
+    </div>
+  </nav>
+  <div class="scrim" id="scrim" hidden></div>
+  <main id="main" tabindex="-1">
+    <div id="storeWarn" class="storewarn" hidden role="status">Penyimpanan lokal diblokir oleh browser: aplikasi tetap dapat dipakai, tetapi progres, bookmark, dan status flashcard tidak tersimpan setelah halaman ditutup.</div>
+    <div id="view" aria-live="polite"></div>
+  </main>
+</div>
+<dialog id="lightbox" aria-label="Gambar diperbesar">
+  <div class="lbbar"><span id="lbTitle"></span><button class="iconbtn lbclose" id="lbClose" aria-label="Tutup gambar"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="lbbody"><img id="lbImg" alt=""></div>
+  <div class="lbcap" id="lbCap"></div>
+</dialog>
+<dialog id="confirmDlg" aria-labelledby="cfTitle">
+  <h3 id="cfTitle">Konfirmasi</h3>
+  <p id="cfMsg"></p>
+  <div class="cfbtns"><button class="btn ghost" id="cfNo">Batal</button><button class="btn danger" id="cfYes">Ya, lanjutkan</button></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>

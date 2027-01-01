@@ -1,0 +1,259 @@
+@case k1 | Sesak pada perokok lama | Spirometri, PPOK, dan rehabilitasi
+intro: Pria 64 tahun, merokok 45 bungkus-tahun, sesak saat berjalan cepat selama 2 tahun dan batuk berdahak setiap pagi.
+@step Memastikan mutu
+Tiga manuver layak. FVC 3,10; 3,02; 2,95 L. FEV1 1,46; 1,42; 1,38 L.
+? Apakah keterulangannya terpenuhi?
++ Ya || Selisih dua nilai terbesar 0,08 L untuk FVC dan 0,04 L untuk FEV1.
+- Tidak, karena FVC berbeda 0,15 L || Selisih 0,15 L berasal dari nilai terbesar dan terkecil.
+- Tidak, karena perlu 8 manuver || Minimal tiga manuver layak sudah cukup.
+- Tidak dapat dinilai || Angka sudah lengkap.
+@step Membaca pola
+Pascabronkodilator: FEV1 1,52 L (52% prediksi), FVC 3,15 L (84%), FEV1/FVC 0,48, TLC 122%, DLCO 50%.
+? Kesimpulan yang paling tepat adalah
++ PPOK GOLD 2 dengan hiperinflasi, sesuai emfisema || Rasio di bawah 0,70, FEV1 50-79%, TLC di atas 120%, dan DLCO rendah.
+- Restriksi sedang || TLC tinggi.
+- Asma ringan || DLCO rendah dan obstruksi menetap lebih sesuai PPOK.
+- Gangguan campuran || TLC tidak rendah.
+@step Menentukan kelompok
+mMRC 2. Tahun lalu sekali mendapat prednison dan antibiotik tanpa dirawat. Eosinofil 180/µL.
+? Kelompok dan obat awal menurut GOLD 2026 adalah
++ Kelompok E, LABA + LAMA || Satu eksaserbasi sedang sudah termasuk E, dan eosinofil di bawah 300/µL.
+- Kelompok A, SABA saja || Ada gejala dan eksaserbasi.
+- Kelompok B, LABA + ICS || Kombinasi ini tidak dianjurkan untuk PPOK tanpa asma.
+- Kelompok E, ICS saja || ICS tunggal tidak dipakai pada PPOK.
+@step Menyusun latihan
+6MWT 310 m, SpO2 94% turun menjadi 85%, Borg sesak 6.
+? Rencana rehabilitasi yang tepat adalah
++ Latihan interval 2-3 kali per minggu dengan O2 untuk menjaga SpO2 88-90% atau lebih || Interval mengurangi hiperinflasi dinamis dan O2 menangani desaturasi latihan.
+- Tirah baring sampai sesak hilang || Dekondisi memperberat sesak.
+- Latihan maksimal tanpa pemantauan || Pasien mengalami desaturasi.
+- Hanya latihan napas tanpa latihan kaki || Latihan quadriceps dan aerobik memberi manfaat terbesar.
+@case k2 | Serangan asma di ruang gawat darurat | Gas darah dan terapi inhalasi
+intro: Wanita 24 tahun dengan asma datang setelah sesak 6 jam. Ia hanya dapat mengucapkan kata-kata pendek. Frekuensi napas 34, denyut 128, SpO2 89%.
+@step Terapi awal
+Mengi terdengar di kedua paru.
+? Terapi awal yang tepat adalah
++ O2, salbutamol dan ipratropium berulang, serta steroid sistemik || Ini serangan berat.
+- Salbutamol satu semprot lalu pulang || Tanda serangan berat memerlukan observasi.
+- Sedatif || Dapat menekan napas.
+- Antibiotik saja || Tidak mengatasi bronkospasme.
+@step Gas darah
+pH 7,38, PaCO2 43, PaO2 62, HCO3 25 setelah 1 jam. Mengi berkurang dan pasien mengantuk.
+? Arti PaCO2 43 mmHg pada keadaan ini adalah
++ Tanda kelelahan dan ancaman gagal napas || Pada serangan asma PaCO2 seharusnya rendah. Mengi berkurang dengan kantuk menandakan aliran udara sangat sedikit.
+- Pasien membaik || Kesadaran menurun dan suara napas berkurang.
+- Alkalosis respiratorik || PaCO2 tidak rendah.
+- Asidosis metabolik || HCO3 normal.
+@step Sebelum pulang
+Setelah 4 hari pasien pulih. Selama ini ia hanya memakai salbutamol.
+? Obat jangka panjang yang sesuai adalah
++ ICS-formoterol sebagai pengendali dan pereda || Pasien pernah serangan berat dan memerlukan ICS.
+- Salbutamol 3 kali sehari || Pemakaian SABA tanpa ICS meningkatkan risiko.
+- Salmeterol tanpa ICS || LABA tunggal tidak aman pada asma.
+- Tidak perlu obat || Risiko serangan ulang tinggi.
+@case k3 | Sesak pada penyakit neuromuskular | Restriksi, otot napas, dan batuk
+intro: Pria 52 tahun dengan ALS mengalami sesak saat berbaring, sakit kepala pagi, dan sering tersedak.
+@step Faal paru
+FVC duduk 58%, berbaring 36%. FEV1/FVC 0,84, TLC 70%, RV 110%, KCO 118%. MIP 32 cmH2O, PCF 145 L/menit.
+? Pola ini paling sesuai dengan
++ Restriksi karena kelemahan otot napas || TLC turun, RV tidak turun, KCO naik, serta MIP rendah.
+- Fibrosis paru || RV dan KCO biasanya turun.
+- PPOK || Rasio tidak rendah.
+- Obstruksi trakea || Kurva dan angka tidak mendukung.
+@step Gas darah
+pH 7,36, PaCO2 54, HCO3 30, PaO2 68 pada udara ruangan.
+? Gangguan dan kelanjutannya adalah
++ Asidosis respiratorik kronik terkompensasi; mulai NIV malam hari || HCO3 harapan kronik 24 + 1,4 x 3,5 = 28,9.
+- Alkalosis metabolik primer; beri NaCl || PaCO2 naik karena hipoventilasi.
+- O2 aliran tinggi tanpa ventilasi || O2 saja dapat menutupi dan memperberat hipoventilasi.
+- Tidak perlu tindakan || Ada hiperkapnia dan gejala malam.
+@step Bersihan jalan napas
+Dahak sulit keluar.
+? Pilihan terbaik adalah
++ Air stacking, batuk berbantu, dan mechanical insufflation-exsufflation || PCF di bawah 160 L/menit memerlukan bantuan inspirasi dan ekspirasi.
+- Obat penekan batuk || Retensi sekret bertambah.
+- Spirometri insentif saja || Kekuatan inspirasinya tidak cukup.
+- Latihan kekuatan maksimal sampai lelah || Kelelahan dapat memperburuk fungsi.
+@case k4 | Penurunan kesadaran pada diabetes | Gangguan asam basa campuran
+intro: Wanita 29 tahun dengan diabetes tipe 1 muntah selama 3 hari. Napas cepat dan dalam.
+@step Gangguan primer
+pH 7,18, PaCO2 20, HCO3 7, Na 132, Cl 88, albumin 4,5, glukosa 520 mg/dL.
+? Gangguan primernya adalah
++ Asidosis metabolik || pH dan HCO3 rendah.
+- Asidosis respiratorik || PaCO2 rendah.
+- Alkalosis respiratorik || pH rendah.
+- Alkalosis metabolik || HCO3 rendah.
+@step Kompensasi
+Hitung PaCO2 harapan dengan rumus Winter.
+? Hasilnya adalah
++ 18,5 dengan rentang 16,5-20,5; kompensasi sesuai || 1,5 x 7 + 8 = 18,5.
+- 28; ada alkalosis respiratorik || Hitungannya salah.
+- 12; ada asidosis respiratorik || Hitungannya salah.
+- Tidak perlu dihitung || Kompensasi menunjukkan gangguan kedua.
+@step Anion gap dan delta
+? AG dan delta rasio pasien adalah
++ AG 37 dan delta 1,5 || 132 - (88 + 7) = 37; (37 - 12) / (24 - 7) = 1,47. Pada ketoasidosis yang biasanya sekitar 1, nilai ini dapat mencerminkan alkalosis ringan karena muntah.
+- AG 13 dan delta 0 || Perhitungan tidak memasukkan Cl dengan benar.
+- AG 37 dan delta 3 || Delta terlalu besar.
+- AG 51 dan delta 2 || AG salah hitung.
+@step Terapi dan kalium
+K 3,1 mEq/L.
+? Sebelum insulin diberikan, langkah yang tepat adalah
++ Berikan cairan dan koreksi K sampai minimal 3,3 mEq/L || Insulin memindahkan K ke dalam sel dan dapat memicu aritmia.
+- Mulai insulin dosis tinggi segera || K akan turun lebih jauh.
+- Berikan bikarbonat rutin || Umumnya dipertimbangkan bila pH di bawah 6,9-7,0.
+- Berikan kalsium glukonas || Tidak ada hiperkalemia.
+@case k5 | Natrium rendah pada TB paru | SIADH dan kecepatan koreksi
+intro: Pria 46 tahun, 60 kg, TB paru dalam minggu pertama OAT. Keluarga melaporkan bingung sejak kemarin.
+@step Menentukan jenis
+Na 116, glukosa 110, osmolalitas serum 242, osmolalitas urine 510, Na urine 58. Tekanan darah normal dan tidak ada edema. TSH dan kortisol normal.
+? Diagnosis paling mungkin adalah
++ SIADH || Serum encer, urine pekat, Na urine tinggi, dan volume normal.
+- Dehidrasi karena diare || Volume normal dan Na urine tinggi.
+- Gagal jantung || Tidak ada edema dan Na urine tinggi.
+- Pseudohiponatremia || Osmolalitas serum rendah.
+@step Kejang
+Pasien kejang di bangsal.
+? Tindakan pertama terhadap natriumnya adalah
++ NaCl 3% 100-150 mL dalam 10-20 menit, dapat diulang || Target awal naik 4-6 mEq/L.
+- Batasi air saja || Terlalu lambat pada kejang.
+- Dekstrosa 5% || Memperburuk hiponatremia.
+- Naikkan Na ke 140 dalam 6 jam || Berisiko mielinolisis.
+@step Batas aman
+Setelah 24 jam Na 129.
+? Apa penilaian Anda?
++ Kenaikan 13 mEq/L terlalu cepat; beri air bebas atau desmopresin dengan panduan ahli || Batasnya 8-10 mEq/L per 24 jam.
+- Aman, teruskan NaCl 3% || Batas sudah dilewati.
+- Terlalu lambat || Kenaikannya justru berlebihan.
+- Tidak perlu memeriksa Na lagi || Pemantauan berkala wajib.
+@case k6 | Operasi tumor paru | Kelayakan dan prehabilitasi
+intro: Pria 66 tahun, tumor lobus bawah kanan. FEV1 1,7 L (62%), DLCO 55%. Ia masih merokok.
+@step Menghitung ppo
+Lobus bawah kanan memiliki 5 segmen dari 19.
+? ppoFEV1 dan ppoDLCO pasien adalah
++ 1,25 L (46%) dan 41% || Faktor 14/19 = 0,74.
+- 1,7 L dan 55% || Reseksi belum dihitung.
+- 0,45 L dan 14% || Ini bagian yang hilang.
+- 0,85 L dan 27% || Ini berarti separuh paru diangkat.
+@step Uji berikutnya
+? Karena ppo berada di antara 30 dan 60%, langkah berikutnya adalah
++ Uji jalan shuttle atau naik tangga || Hasil rendah dilanjutkan dengan CPET.
+- Langsung menolak operasi || Pasien masih mungkin dioperasi.
+- Operasi tanpa uji lain || Risikonya belum jelas.
+- Hanya mengulang foto toraks || Tidak menilai cadangan kardiopulmonal.
+@step Persiapan
+VO2 puncak 14 mL/kg/menit, MIP 50% prediksi.
+? Program yang dianjurkan selama menunggu operasi adalah
++ Berhenti merokok, latihan aerobik dan otot inspirasi, serta latihan batuk || Risikonya sedang dan cadangan dapat ditingkatkan dalam 2-4 minggu.
+- Istirahat total || Kapasitas latihan menurun.
+- Menunda operasi 1 tahun || Tumor dapat berkembang.
+- Steroid sistemik rutin || Tidak ada indikasi.
+@case k7 | Batuk 3 minggu pada petugas kesehatan | Diagnosis dan pengobatan TB sensitif obat
+intro: Perawat 33 tahun, 54 kg, batuk 3 minggu, demam, dan berat badan turun 4 kg. Belum pernah mendapat OAT. Tidak ada kontak TB RO.
+@step Pemeriksaan pertama
+? Pemeriksaan bakteriologis awal yang dipilih adalah
++ TCM dahak || TCM mendeteksi kuman dan resistansi rifampisin dalam sekitar 2 jam.
+- Mantoux || Tidak membedakan infeksi laten dari sakit TB.
+- Biakan sambil menunggu 8 minggu tanpa pemeriksaan lain || Pengobatan terlambat.
+- IGRA || Tidak menegakkan sakit TB.
+@step Hasil TCM
+MTB detected low, rifampicin resistance not detected.
+? Arti hasil dan terapi yang tepat adalah
++ TB sensitif rifampisin; 2RHZE/4RH, 3 tablet tiap hari || Berat 54 kg masuk kelompok 40-54 kg. Low menunjukkan jumlah kuman.
+- Risiko resistansi rendah; tidak perlu obat || Low tidak menunjukkan risiko.
+- TB RO; BPaLM || Resistansi rifampisin tidak ditemukan.
+- Infeksi laten; 3HP || Pasien sakit TB.
+@step Efek samping
+Hari ke-14: urine merah dan kesemutan ringan di kaki. SGPT normal.
+? Tindakan yang tepat adalah
++ Jelaskan bahwa urine merah tidak berbahaya dan berikan piridoksin || Kesemutan dapat berasal dari isoniazid.
+- Hentikan semua OAT || Tidak ada tanda efek samping berat.
+- Hentikan rifampisin || Warna merah wajar.
+- Tambahkan streptomisin || Tidak diperlukan.
+@step Kontak serumah
+Anaknya berusia 3 tahun, sehat, dan foto toraksnya normal.
+? Langkah untuk anak tersebut adalah
++ Terapi pencegahan tanpa menunggu uji tuberkulin || Anak di bawah 5 tahun yang kontak serumah termasuk prioritas.
+- OAT 4 obat || Tidak ada bukti sakit TB.
+- Menunggu sampai bergejala || Risiko TB berat pada anak kecil tinggi.
+- Ulang BCG || Tidak mencegah infeksi yang baru terjadi.
+@case k8 | TB resistan rifampisin dengan QT memanjang | Pemilihan paduan dan pemantauan
+intro: Wanita 35 tahun, 47 kg, kambuh TB paru. TCM: rifampisin resisten. Tidak hamil, HIV negatif.
+@step Kajian awal
+? Pemeriksaan yang harus lengkap sebelum pengobatan adalah
++ Foto toraks, darah lengkap, EKG, tes kehamilan, serta LPA lini 2 || Hasilnya menentukan paduan dan keamanan obat.
+- Bronkoskopi untuk semua pasien || Tidak rutin.
+- IGRA || Tidak berguna pada sakit TB terkonfirmasi.
+- DLCO || Dapat dinilai kemudian.
+@step Memilih paduan
+Fluorokuinolon sensitif, foto menunjukkan satu infiltrat, QTcF 418 ms.
+? Paduan yang diutamakan WHO adalah
++ BPaLM selama 26 minggu || Pasien dewasa, tidak hamil, TB paru, dan belum terpajan obat tersebut.
+- 2RHZE/4RH || Rifampisin resisten.
+- Kanamisin dalam paduan 9 bulan || Obat injeksi ini tidak lagi dianjurkan.
+- Kategori 2 || Tidak dianjurkan.
+@step EKG minggu ke-4
+QT 440 ms, RR 0,64 detik. Pasien tanpa gejala dan K 3,0 mEq/L.
+? QTcF dan tindakannya adalah
++ 511 ms; ulangi EKG, koreksi K dan Mg, lalu tinjau obat bersama tim ahli || Akar pangkat tiga 0,64 = 0,862; 440/0,862 = 511.
+- 440 ms; lanjutkan || Koreksi denyut belum dihitung.
+- 380 ms; normal || Pembagian salah.
+- 511 ms; tambah klofazimin || Klofazimin memperpanjang QT.
+@step Bulan ke-3
+Kesemutan dan nyeri kaki mengganggu berjalan. Hb 8,6 g/dL.
+? Obat penyebab utama dan rencana rehabilitasinya adalah
++ Linezolid; hentikan atau sesuaikan menurut derajat, latih keseimbangan, dan ajarkan perawatan kaki || Linezolid menimbulkan neuropati dan anemia.
+- Pretomanid; teruskan semua dosis || Pola ini khas linezolid.
+- Bedaquilin; berikan amitriptilin dosis tinggi || Amitriptilin memperpanjang QT.
+- Moksifloksasin; istirahat total || Tidak menjelaskan anemia.
+@case k9 | Korban kebakaran gudang | Inhalasi asap, CO, dan sianida
+intro: Pria 40 tahun diselamatkan dari ruang tertutup yang terbakar. Ia bingung, suaranya serak, bulu hidungnya terbakar, dan dahaknya berjelaga. SpO2 98%.
+@step Jalan napas
+? Prioritas pertama adalah
++ O2 100% dan intubasi dini || Serak dan jelaga menunjukkan edema jalan napas yang dapat cepat menutup.
+- Spirometri || Pasien tidak stabil.
+- Observasi karena SpO2 98% || SpO2 tidak dapat dipercaya pada keracunan CO.
+- Antibiotik || Tidak menjadi prioritas.
+@step Laboratorium
+COHb 28%, laktat 13 mmol/L, tekanan darah 82/50 mmHg.
+? Keracunan tambahan yang perlu segera diobati adalah
++ Sianida, dengan hidroksokobalamin 5 g IV || Hipotensi dan laktat sangat tinggi pada kebakaran ruang tertutup mengarah ke sianida.
+- Organofosfat, dengan atropin || Tidak ada tanda kolinergik.
+- Opioid, dengan nalokson || Tidak menjelaskan laktat.
+- Metanol, dengan bikarbonat saja || Riwayat lebih sesuai sianida.
+@step Dua bulan kemudian
+Pasien sesak. FEV1/FVC 0,58, tidak membaik dengan salbutamol. CT ekspirasi menunjukkan udara terperangkap. Ia juga mudah lupa.
+? Rencana yang paling sesuai adalah
++ Evaluasi bronkiolitis obliterans, mulai rehabilitasi paru, dan lakukan skrining kognitif || Obstruksi menetap setelah inhalasi dan gejala saraf tertunda setelah CO sama-sama mungkin.
+- Menyatakan pasien pulih || Ada obstruksi dan gangguan kognitif.
+- Terapi TB tanpa pemeriksaan || Tidak ada bukti TB.
+- Hanya obat tidur || Tidak menangani penyebab.
+@case k10 | Hipokalemia dan gagal lepas ventilator | Elektrolit dan otot napas
+intro: Wanita 58 tahun dengan pneumonia, hari ke-9 ventilator. Ia mendapat furosemid dan salbutamol nebulisasi sering. Dua kali uji napas spontan gagal.
+@step Gas darah dan elektrolit
+pH 7,52, PaCO2 47, HCO3 37, Na 138, K 2,4, Cl 88, Mg 1,2 mg/dL.
+? Gangguan asam basa yang terjadi adalah
++ Alkalosis metabolik dengan kompensasi sesuai || PaCO2 harapan 40 + 0,7 x 13 = 49,1, rentang 44-54.
+- Asidosis respiratorik primer || pH alkalis.
+- Alkalosis respiratorik || PaCO2 naik.
+- Asidosis metabolik || HCO3 naik.
+@step Penyebab lemah
+? Mengapa keadaan ini menyulitkan pelepasan ventilator?
++ Hipokalemia dan hipomagnesemia melemahkan otot napas, sedangkan alkalosis menurunkan dorongan napas || Ketiganya dapat dikoreksi.
+- Alkalosis menambah kekuatan diafragma || Hubungannya tidak benar.
+- K rendah memperbaiki kontraksi || K rendah melemahkan otot.
+- Ventilator tidak dipengaruhi elektrolit || Kekuatan otot pasien sangat berpengaruh.
+@step Koreksi
+Kreatinin normal, akses vena sentral tersedia, EKG menunjukkan gelombang U.
+? Terapi yang tepat adalah
++ KCl IV dengan pemantauan EKG, koreksi Mg, dan tinjau furosemid || K sulit naik bila Mg tetap rendah.
+- KCl bolus cepat || Dapat menyebabkan henti jantung.
+- Natrium bikarbonat || Memperberat alkalosis dan hipokalemia.
+- Insulin || Menurunkan K.
+@step Rehabilitasi
+K 4,1, Mg 2,0, pH 7,43. MIP 24 cmH2O.
+? Program berikutnya adalah
++ Mobilisasi dini, latihan otot inspirasi bertahap, dan uji napas spontan harian || Kelemahan didapat di ICU dapat ditangani bersama proses pelepasan ventilator.
+- Tirah baring sampai ekstubasi || Kelemahan bertambah.
+- Sedasi dalam || Memperlama ventilator.
+- Latihan maksimal tanpa pemantauan || Tidak aman.

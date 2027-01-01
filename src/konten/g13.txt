@@ -1,0 +1,85 @@
+# g13 | B | Langkah membaca gas darah | Membaca gas darah secara berurutan dengan rumus kompensasi, anion gap, dan delta rasio, sampai gangguan campuran ditemukan.
+
+## s1 | Delapan langkah
+fig: bga | Urutan membaca gas darah. | Kerjakan berurutan walaupun pH normal.
+1. Periksa konsistensi: H+ = 24 x PaCO2 / HCO3, lalu cocokkan dengan pH.
+2. Lihat pH. Di bawah 7,35 asidemia, di atas 7,45 alkalemia.
+3. Tentukan gangguan primer, yaitu PaCO2 atau HCO3 yang perubahannya sesuai dengan arah pH.
+4. Hitung kompensasi yang diharapkan. Bila nilai pasien di luar rentang, ada gangguan kedua.
+5. Hitung anion gap pada semua pasien dan koreksi terhadap albumin.
+6. Bila anion gap tinggi, hitung delta rasio.
+7. Nilai oksigenasi: PaO2, gradien A-a, dan P/F.
+8. Cocokkan dengan riwayat, obat, dan elektrolit.
+T: Menentukan gangguan primer
+| pH | PaCO2 | HCO3 | Gangguan primer |
+| Turun | Naik | | Asidosis respiratorik |
+| Turun | | Turun | Asidosis metabolik |
+| Naik | Turun | | Alkalosis respiratorik |
+| Naik | | Naik | Alkalosis metabolik |
+| Normal | Tidak normal | Tidak normal | Gangguan campuran atau alkalosis respiratorik kronik |
+Pegangan arah: pada gangguan metabolik, pH dan PaCO2 berubah searah. Pada gangguan respiratorik, pH dan PaCO2 berubah berlawanan.
+
+## s2 | Rumus kompensasi
+T: Kompensasi yang diharapkan
+| Gangguan primer | Rumus | Batas |
+| Asidosis metabolik | PaCO2 = 1,5 x HCO3 + 8, plus minus 2 (rumus Winter) | PaCO2 terendah sekitar 10-12 mmHg |
+| Alkalosis metabolik | PaCO2 = 40 + 0,7 x (HCO3 - 24), plus minus 5 | PaCO2 jarang melewati 55-60 mmHg |
+| Asidosis respiratorik akut | HCO3 naik 1 untuk setiap PaCO2 naik 10 | HCO3 sampai sekitar 32 |
+| Asidosis respiratorik kronik | HCO3 naik 3,5 untuk setiap PaCO2 naik 10 | HCO3 sampai sekitar 45 |
+| Alkalosis respiratorik akut | HCO3 turun 2 untuk setiap PaCO2 turun 10 | HCO3 sekitar 18 |
+| Alkalosis respiratorik kronik | HCO3 turun 4-5 untuk setiap PaCO2 turun 10 | HCO3 sekitar 12-15 |
+Gangguan respiratorik disebut kronik bila berlangsung lebih dari 24-48 jam. pH dapat dipakai sebagai pemeriksa kedua: setiap kenaikan PaCO2 10 mmHg menurunkan pH 0,08 pada keadaan akut dan 0,03 pada keadaan kronik.
+T: Cara membaca selisih kompensasi
+| Temuan | Gangguan tambahan |
+| PaCO2 lebih rendah daripada harapan | Alkalosis respiratorik |
+| PaCO2 lebih tinggi daripada harapan | Asidosis respiratorik |
+| HCO3 lebih rendah daripada harapan | Asidosis metabolik |
+| HCO3 lebih tinggi daripada harapan | Alkalosis metabolik |
+!box err|Kompensasi tidak pernah berlebihan
+pH yang normal dengan PaCO2 dan HCO3 yang sangat abnormal menunjukkan dua gangguan. Contohnya pH 7,40, PaCO2 60, dan HCO3 36 pada pasien PPOK yang memakai diuretik.
+!end
+
+## s3 | Anion gap
+fig: gambl | Kolom kation dan anion. | Pada asidosis anion gap normal, klorida menggantikan bikarbonat yang hilang.
+Anion gap (AG) = Na - (Cl + HCO3). Nilai normalnya sekitar 10-12 mEq/L, dengan rentang laboratorium 8-16. AG di atas 20 kuat menunjukkan asidosis metabolik, dan AG 30 atau lebih hampir selalu berarti asidosis anion gap tinggi walaupun pH normal.
+AG normal terutama berasal dari albumin. Koreksi: AG terkoreksi = AG + 2,5 x (4,5 - albumin dalam g/dL).
+Contoh: AG 12 dengan albumin 2,0 g/dL. Nilai terkoreksi = 12 + 6,25 = 18, sehingga ada anion gap tersembunyi.
+T: AG rendah
+| Penyebab | Keterangan |
+| Hipoalbuminemia | Penyebab tersering |
+| Mieloma dengan paraprotein IgG | Protein bermuatan positif |
+| Litium, hipermagnesemia, hiperkalsemia | Kation tambahan |
+| Kesalahan laboratorium | Periksa ulang |
+
+## s4 | Delta rasio
+Bila AG tinggi, bandingkan kenaikan AG dengan penurunan HCO3.
+Delta rasio = (AG - 12) / (24 - HCO3)
+T: Arti delta rasio
+| Nilai | Arti |
+| Di bawah 1 | Ada asidosis metabolik anion gap normal yang menyertai |
+| 1-2 | Asidosis anion gap tinggi murni; laktat sekitar 1,5, ketoasidosis sekitar 1 |
+| Di atas 2 | Ada alkalosis metabolik yang menyertai, atau HCO3 sudah tinggi sebelumnya |
+Cara lain memakai selisih: (AG - 12) ditambah HCO3 pasien. Hasil 21-26 berarti murni, lebih dari itu ada alkalosis metabolik, kurang dari itu ada asidosis anion gap normal.
+Contoh: AG 22, HCO3 4, pH 7,08, PaCO2 14. Delta = 10 / 20 = 0,5. Ada asidosis anion gap tinggi dan asidosis anion gap normal. Winter: 1,5 x 4 + 8 = 14, sehingga kompensasi respirasinya sesuai.
+
+## s5 | Osmolal gap dan anion gap urine
+Osmolalitas hitung = 2 x Na + glukosa / 18 + BUN / 2,8. Osmolal gap = osmolalitas terukur - hitung, normal di bawah 10 mOsm/kg.
+Osmolal gap tinggi bersama asidosis anion gap tinggi mengarah ke metanol atau etilen glikol. Etanol juga menaikkan osmolal gap. Bila laboratorium Indonesia melaporkan ureum, BUN = ureum / 2,14.
+Anion gap urine = Na + K - Cl urine. Pemeriksaan ini dipakai pada asidosis anion gap normal.
+T: Anion gap urine
+| Hasil | Arti |
+| Negatif | NH4 urine banyak; kehilangan HCO3 dari saluran cerna, misalnya diare |
+| Positif | NH4 urine sedikit; asidosis tubulus ginjal |
+
+## s6 | Contoh lengkap
+Pria 55 tahun, muntah 4 hari, diabetes. pH 7,40, PaCO2 40, HCO3 24, Na 145, Cl 89.
+1. Konsistensi: 24 x 40 / 24 = 40, sesuai dengan pH 7,40.
+2. pH normal dan PaCO2 serta HCO3 juga normal.
+3. AG = 145 - (89 + 24) = 32. AG sangat tinggi, sehingga ada asidosis anion gap tinggi.
+4. HCO3 seharusnya turun sekitar 20 menjadi 4, tetapi tetap 24. Ada alkalosis metabolik yang sama besarnya.
+5. Kesimpulan: asidosis metabolik anion gap tinggi dan alkalosis metabolik karena muntah.
+Tanpa menghitung AG, hasil ini akan dianggap normal. Hitung kasus lain di [[viz:bga|kalkulator gas darah]].
+ref: Preston RA. Acid-Base, Fluids, and Electrolytes Made Ridiculously Simple. Miami: MedMaster.
+ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.
+ref: Berend K, de Vries APJ, Gans ROB. Physiological approach to assessment of acid-base disturbances. N Engl J Med 2014;371:1434-1445. doi:10.1056/NEJMra1003327
+ref: Kraut JA, Madias NE. Serum anion gap: its uses and limitations in clinical medicine. Clin J Am Soc Nephrol 2007;2:162-174. doi:10.2215/CJN.03020906
