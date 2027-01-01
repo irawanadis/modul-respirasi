@@ -10,8 +10,12 @@ Modul belajar respirasi untuk residen Kedokteran Fisik dan Rehabilitasi. Buka `B
 
 Isi lain: 69 soal, 131 flashcard, 10 kasus bertahap, dan 19 kalkulator.
 
+## Memasang di Android
+
+Folder `docs/` berisi aplikasi web yang dapat dipasang. Setelah GitHub Pages aktif dengan folder `/docs`, buka alamatnya di Chrome, lalu pilih menu titik tiga dan **Instal aplikasi**. Setelah dibuka sekali, aplikasi dapat dipakai tanpa internet.
+
 ## Mengubah isi
 
 1. Ubah teks di `src/konten/` atau kalkulator di `src/kalkulator.js`.
 2. Jalankan `python3 build.py`.
-3. Jalankan `node uji/uji.js` (memerlukan Playwright).
+3. Jalankan `node uji/uji.js` dan `node uji/pwa.js` (memerlukan Playwright).
