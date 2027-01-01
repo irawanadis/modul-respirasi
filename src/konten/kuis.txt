@@ -34,6 +34,18 @@
 - LLN selalu lebih tinggi daripada 0,70 || Pada lansia LLN justru dapat lebih rendah daripada 0,70.
 - LLN tidak memerlukan persamaan rujukan || LLN dihitung dari persamaan rujukan.
 - FVC tidak berubah dengan usia || FVC juga turun dengan usia.
+@ g2-s6 | SVC dan FVC
+? SVC 3,4 L dan FVC 2,7 L pada manuver yang layak. Penjelasan paling mungkin adalah
++ Jalan napas kecil menutup saat ekspirasi paksa || Udara terperangkap sehingga FVC lebih kecil daripada SVC.
+- Restriksi parenkim || Pada restriksi, SVC dan FVC turun hampir sama besar.
+- Kelemahan otot inspirasi || Inspirasi yang lemah menurunkan keduanya.
+- Pasien bernapas tambahan lewat hidung saat FVC || Napas tambahan menaikkan FVC.
+@ g2-s7 | PIF
+? Aliran inspirasi puncak turun, sedangkan kurva ekspirasi normal. Letak kelainannya paling mungkin di
++ Laring atau trakea di leher || Saat inspirasi, tekanan dalam trakea leher lebih rendah daripada atmosfer sehingga bagian yang lentur menyempit.
+- Trakea di dalam toraks || Sumbatan variabel intratoraks mendatarkan kurva ekspirasi.
+- Bronkiolus || Kelainan bronkiolus menurunkan aliran akhir ekspirasi.
+- Alveolus || Kelainan alveolus tidak mendatarkan kurva inspirasi.
 @ g3-s2 | Kontraindikasi spirometri
 ? Pasien mana yang sebaiknya menunda spirometri?
 + Infark miokard 4 hari lalu || Infark dalam 1 minggu merupakan kontraindikasi relatif karena manuver paksa menaikkan beban jantung.
@@ -70,6 +82,12 @@
 - Restriksi paru || Restriksi memberi kurva sempit yang mulus.
 - Kebocoran mouthpiece || Kebocoran biasanya menurunkan volume secara bertahap.
 - Ekspirasi lebih dari 6 detik || Ekspirasi lama tidak membuat cekungan awal.
+@ g4-s5 | Kurva volume-waktu
+? Kurva volume-waktu naik cepat lalu mendatar tajam pada detik ke-2. FEV1/FVC 97%. Penilaian yang tepat adalah
++ Ekspirasi berhenti dini, FVC dan rasio tidak dapat dipakai || Plateau yang normal terbentuk dengan lengkungan halus.
+- Restriksi berat || FVC rendah pada manuver yang belum selesai tidak dapat dinilai.
+- Obstruksi jalan napas kecil || Obstruksi membuat kurva landai dan ekspirasi memanjang.
+- Titik nol terlalu positif || Kesalahan ini membuat volume naik terus.
 @ g5-s3 | Obstruksi
 ? FEV1/FVC 0,55 (LLN 0,70), FVC 78%, TLC 118%. Kesimpulan yang tepat adalah
 + Obstruksi dengan udara terperangkap || TLC tidak rendah, sehingga FVC turun karena RV naik.
@@ -88,6 +106,12 @@
 - Variabel intratoraks || Bentuk ini mendatarkan kurva ekspirasi.
 - Menetap || Bentuk ini mendatarkan kedua kurva.
 - Obstruksi jalan napas kecil || Kelainan ini membuat ekspirasi akhir cekung.
+@ g5-s10 | Algoritma
+? FEV1/FVC normal, FVC turun, TLC dan RV turun, DLCO turun. Kemungkinan terbesar adalah
++ Penyakit paru interstisial || Restriksi dengan DLCO turun menunjukkan kelainan parenkim.
+- Miastenia gravis || Kelemahan otot membuat RV naik dan KCO naik.
+- Emfisema || Rasio turun dan TLC naik pada emfisema.
+- Hipertensi arteri pulmonal || Volume paru normal, hanya DLCO yang turun.
 @ g6-s1 | Respons bronkodilator
 ? FEV1 naik dari 1.000 menjadi 1.140 mL. Menurut kriteria 2005, responsnya
 + Tidak bermakna karena kenaikan kurang dari 200 mL || Kenaikan 14% memenuhi syarat persen, tetapi volume hanya 140 mL.
@@ -106,6 +130,12 @@
 - Asma pasti tersingkir || Nilai tinggi justru mendukung asma tipe 2.
 - Ada keracunan CO || FeNO mengukur oksida nitrat.
 - Pasien pasti perokok || Merokok cenderung menurunkan FeNO.
+@ g6-s6 | MVV
+? FEV1 3,0 L, FVC normal, dan MVV 58 L/menit. Kemungkinan yang perlu dicari adalah
++ Usaha kurang, kelemahan otot napas, atau sumbatan jalan napas besar || Perkiraan MVV 120 L/menit dengan batas bawah 90 L/menit.
+- Tidak ada, karena FEV1 dan FVC normal || MVV dapat turun lebih dahulu.
+- Emfisema || FEV1 akan turun.
+- Anemia || Anemia menurunkan DLCO, bukan MVV.
 @ g7-s3 | DLCO
 ? Spirometri dan TLC normal, DLCO 45%, pasien sesak saat aktivitas. Penyebab yang perlu dicari lebih dahulu adalah
 + Penyakit vaskular paru atau ILD dini || DLCO rendah yang berdiri sendiri mengarah ke kelainan vaskular paru, ILD dini, emfisema dini, atau anemia.
@@ -166,6 +196,12 @@
 - Variasi normal || Penurunan normal biasanya kurang dari 10%.
 - Obstruksi jalan napas kecil || Perubahan posisi tidak khas untuk obstruksi.
 - Kesalahan kalibrasi || Selisih ini terlalu besar dan berpola klinis.
+@ g10-s11 | Rasio pada lansia
+? Wanita 76 tahun, tidak merokok, rasio 0,67 sebelum bronkodilator, FEV1 92%. Langkah yang tepat adalah
++ Bandingkan rasio dengan LLN dan ulangi setelah bronkodilator || Rasio turun bersama usia, dan PPOK membutuhkan rasio pascabronkodilator serta paparan yang sesuai.
+- Menetapkan PPOK GOLD 1 || Syarat pascabronkodilator belum terpenuhi.
+- Menyimpulkan restriksi || Rasio rendah tidak menunjukkan restriksi.
+- Langsung memulai kortikosteroid inhalasi || Diagnosis belum ditegakkan.
 @ g11-s3 | Gradien A-a
 ? Udara ruangan, PaCO2 64, PaO2 58, usia 30 tahun. Gradien A-a sekitar 12 mmHg. Mekanisme hipoksemianya adalah
 + Hipoventilasi || PAO2 = 150 - 80 = 70, gradien 12 masih normal.

@@ -31,6 +31,6 @@ const F='file://'+path.resolve(__dirname,'../Belajar_Respirasi_Interaktif.html')
   for(const [id,n] of jml){await ke(p,'#/case?c='+id);for(let i=0;i<n;i++){await p.locator('.step').last().locator('.opt').first().click();await p.locator('.cfb').last().locator('button').last().click();}
     if(!/Kasus selesai/.test(await p.locator('#view').innerText()))gagal.push('kasus tidak selesai: '+id);}
   await ke(p,'#/quiz');await p.locator('#qGo').click();await p.locator('.opt').first().click();if(!/Mengapa|Benar|Kurang/.test(await p.locator('#qFb').innerText()))gagal.push('pembahasan kuis kosong');
-  await ke(p,'#/flash');if(!/Kartu 1 dari 131/.test(await p.locator('#view').innerText()))gagal.push('flashcard');
+  await ke(p,'#/flash');if(!/Kartu 1 dari 143/.test(await p.locator('#view').innerText()))gagal.push('flashcard');
   await b.close();console.log(gagal.length?gagal.join('\n'):'Semua uji lulus');process.exit(gagal.length?1:0);
 })();

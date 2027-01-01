@@ -1,4 +1,4 @@
-# g10 | A | Latihan kasus uji faal paru | Menerapkan urutan membaca pada delapan set data dan menyusun kesimpulan serta saran lanjutan.
+# g10 | A | Latihan kasus uji faal paru | Menerapkan urutan membaca pada sepuluh set data dan menyusun kesimpulan serta saran lanjutan.
 
 ## s1 | Cara memakai latihan
 Baca data, tulis kesimpulan sendiri, lalu buka jawabannya. Mulai dari rasio FEV1/FVC, lanjut ke FVC, TLC, RV, DLCO, dan respons bronkodilator.
@@ -87,8 +87,33 @@ T: Tinggi 165 cm, berat 80 kg
 ## s9 | Kasus 8: pria 58 tahun, obesitas, perokok, batuk kering
 Spirometrinya normal.
 ? Pemeriksaan apa berikutnya? || Ukur TLC, RV, dan DLCO karena spirometri normal tidak menyingkirkan emfisema awal, ILD awal, atau penyakit vaskular paru. Lakukan uji metakolin karena batuk kering dapat menjadi satu-satunya gejala asma. Tanyakan juga refluks, rinitis, obat penghambat ACE, dan lakukan foto toraks.
-!box sum|Lima kesalahan membaca yang sering
-Menyebut restriksi hanya dari FVC rendah, mengabaikan mutu manuver, tidak melihat bentuk kurva, memakai batas 0,70 tanpa memperhatikan usia, dan menganggap respons bronkodilator negatif sebagai alasan menghentikan obat.
+## s10 | Kasus 9: wanita 41 tahun, lupus, batuk kering
+Alat mencetak kesimpulan "restriktif, sangat berat".
+T: Tinggi 160 cm, berat 46 kg
+| Parameter | Hasil | Prediksi |
+| FVC | 1,12 L | 33% |
+| FEV1 | 1,04 L | 37% |
+| FEV1/FVC | 93% | |
+| PEF | 3,4 L/detik | 52% |
+| Lama ekspirasi (FET) | 2,4 detik | |
+? Apakah kesimpulan dari alat dapat langsung dipakai? || Belum. FET 2,4 detik dengan rasio 93% menimbulkan dugaan ekspirasi berhenti dini, yang menurunkan FVC dan menaikkan rasio. Periksa plateau kurva volume-waktu dan ulangi manuver. Bila plateau tercapai dan hasilnya berulang, polanya dugaan restriksi yang perlu dipastikan dengan TLC.
+? Apa penyebab restriksi yang perlu dicari pada lupus, dan uji apa yang membedakannya? || ILD, efusi atau penebalan pleura, dan kelemahan diafragma (shrinking lung). DLCO dan KCO yang turun mengarah ke ILD. KCO normal atau naik dengan MIP rendah mengarah ke otot napas. Lengkapi dengan foto toraks atau CT resolusi tinggi.
+? Mengapa derajatnya dapat berbeda? || FVC 33% termasuk sangat berat menurut Pneumobile, sedangkan FEV1 37% termasuk berat menurut ATS/ERS 2005. Tulis sistem yang dipakai.
+
+## s11 | Kasus 10: wanita 74 tahun, batuk ringan, tidak merokok
+Alat mencetak kesimpulan "obstruktif ringan, PPOK derajat 1".
+T: Tinggi 158 cm, berat 62 kg
+| Parameter | Hasil | Prediksi |
+| FVC | 2,31 L | 101% |
+| FEV1 | 1,52 L | 88% |
+| FEV1/FVC | 66% | |
+| PEF | 4,3 L/detik | 82% |
+| FEF25-75 | 0,9 L/detik | 62% |
+| Lama ekspirasi (FET) | 7,1 detik | |
+? Apakah pasien ini menderita PPOK? || Belum dapat dipastikan. Rasio turun bersama usia dan LLN pada usia ini dapat berada di bawah 0,70, sehingga bandingkan 0,66 dengan LLN atau z-score. Diagnosis PPOK menurut GOLD membutuhkan rasio di bawah 0,70 setelah bronkodilator, gejala, dan paparan yang sesuai. Pasien ini tidak merokok, jadi tanyakan asap biomassa, paparan kerja, riwayat TB, dan asma.
+? Apa langkah berikutnya? || Kerjakan uji bronkodilator. Bila rasio pascabronkodilator tetap 0,60-0,80 pada satu kali pemeriksaan, ulangi pada hari lain sebelum menetapkan diagnosis.
+!box sum|Enam kesalahan membaca yang sering
+Menyebut restriksi hanya dari FVC rendah, mengabaikan mutu manuver, tidak melihat bentuk kurva, memakai batas 0,70 tanpa memperhatikan usia, menyalin kesimpulan otomatis dari alat, dan menganggap respons bronkodilator negatif sebagai alasan menghentikan obat.
 !end
 ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.
 ref: Altalag A, Road J, Wilcox P, Aboulhosn K, editors. Pulmonary Function Tests in Clinical Practice. 2nd ed. Cham: Springer; 2019.

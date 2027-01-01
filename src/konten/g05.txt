@@ -19,6 +19,22 @@ Pada kurva aliran-volume, aliran ekspirasi naik cepat sampai PEF sebelum 15% FVC
 Pada kurva volume-waktu, sebagian besar udara keluar pada detik pertama. FEV1/FVC dewasa muda sekitar 80%, lalu turun bersama usia.
 Varian normal: pada orang muda kadang terlihat tonjolan ("knee") di tengah kurva ekspirasi dengan PEF tetap baik. Bentuk ini berasal dari trakea dan tidak menunjukkan obstruksi.
 
+## s9 | Empat pertanyaan saat melihat kurva aliran-volume
+1. Apakah luas kurva berkurang dibanding kurva prediksi? Bila ya, ada keterbatasan ventilasi.
+2. Apakah lebar kurva, yaitu FVC, normal? FVC normal pada manuver yang baik membuat restriksi sangat kecil kemungkinannya.
+3. Bagaimana bentuk sisi turunnya? Cekung mengarah ke obstruksi. Lurus atau cembung dengan kurva sempit mengarah ke restriksi.
+4. Adakah bagian yang mendatar? Dataran di sisi ekspirasi, inspirasi, atau keduanya mengarah ke sumbatan jalan napas besar.
+Setelah itu baca angkanya. Bila FVC dan rasio normal tetapi pasien sesak, periksa DLCO. Bila rasio turun dan FVC ikut turun, periksa TLC untuk membedakan air trapping dari pola campuran.
+T: Ciri kurva pada dua pola utama
+| Ciri | Obstruksi | Restriksi |
+| Tinggi kurva (PEF) | Turun | Normal, naik, atau turun |
+| Lebar kurva (FVC) | Normal atau berkurang | Berkurang |
+| Sisi turun | Cekung; pada emfisema berat aliran jatuh tajam setelah puncak | Curam, lurus atau cembung |
+| FEF25-75 | Turun | Turun mengikuti FVC, jadi tidak membuktikan obstruksi |
+| Julukan bentuk | Menara gereja pada emfisema berat | Topi penyihir |
+| Kurva volume-waktu | Landai, plateau terlambat | Cepat mendatar pada volume kecil |
+| FEV1/FVC | Turun | Normal atau naik |
+| Lama ekspirasi | Panjang | Pendek |
 ## s3 | Gangguan obstruktif
 Obstruksi ditandai rasio FEV1/FVC di bawah LLN, atau di bawah 0,70 setelah bronkodilator menurut GOLD. Udara keluar lebih lambat karena penyempitan jalan napas, hilangnya daya lenting, atau sekret.
 - Kurva ekspirasi cekung ke bawah dan PEF turun.
@@ -67,6 +83,12 @@ T: Beberapa sistem derajat yang masih dipakai
 | Berat | 30-50% | 35-49% | 35-49% | 30-49% (GOLD 3) |
 | Sangat berat | Di bawah 30% | Di bawah 35% | Di bawah 35% | Di bawah 30% (GOLD 4) |
 ERS/ATS 2022 mengganti persen prediksi dengan z-score: ringan -1,65 sampai -2,5; sedang di bawah -2,5 sampai -4,0; berat di bawah -4,0. Cantumkan nama sistem yang dipakai dalam laporan karena satu nilai dapat masuk derajat berbeda. FEV1 sebesar 55% adalah sedang menurut GOLD dan sedang-berat menurut ATS/ERS 2005.
+T: Derajat restriksi bila TLC tersedia
+| Derajat | TLC (% prediksi) |
+| Ringan | 70-79% |
+| Sedang | 60-69% |
+| Berat | Di bawah 60% |
+TLC lebih dipilih daripada FVC untuk menilai derajat restriksi, karena FVC juga turun akibat air trapping.
 GOLD hanya berlaku untuk PPOK yang rasio pascabronkodilatornya di bawah 0,70.
 
 ## s7 | Obstruksi jalan napas besar
@@ -83,6 +105,38 @@ Curigai pada stridor, mengi yang tidak membaik dengan bronkodilator, riwayat int
 !end
 ? Wanita 43 tahun sesak dan mengi 3 minggu, FEV1 17% prediksi, bagian ekspirasi kurvanya datar, inspirasinya normal. Apa langkah berikutnya? || Pola ini menunjukkan obstruksi intratoraks variabel. Lakukan CT leher-toraks dan bronkoskopi. Jangan menambah dosis obat asma sebelum jalan napas besar dinilai.
 
+## s10 | Algoritma lanjutan
+Beberapa algoritma dipakai untuk membaca uji faal paru. Langkah awalnya sama, yaitu menilai mutu lalu rasio FEV1/FVC. Perbedaannya terletak pada batas yang dipakai dan uji lanjutannya.
+
+### Dari spirometri saja
+T: Algoritma untuk layanan primer
+| Hasil | Kesimpulan | Langkah berikutnya |
+| FVC turun, FEV1 turun atau normal, rasio di atas 0,70 | Dugaan restriksi | Ukur volume statis dan DLCO; periksa MVV |
+| FEV1 turun, FVC normal atau turun, rasio di bawah 0,70 | Obstruksi | Uji bronkodilator, lalu tentukan derajat |
+| FVC, FEV1, dan rasio normal | Spirometri normal | Cari penyebab lain bila gejala menetap |
+Pada dugaan restriksi, MVV yang jauh lebih rendah dari 40 x FEV1 mengarah ke usaha kurang, penyakit neuromuskular, atau lesi jalan napas besar. MVV yang sebanding mengarahkan pemeriksaan ke volume statis.
+
+### Dengan volume statis dan DLCO
+T: Dari rasio sampai kemungkinan penyakit
+| FEV1/FVC | FVC | TLC dan RV | DLCO | Kemungkinan |
+| Turun | Normal atau turun | TLC dan RV/TLC naik | Turun | Emfisema |
+| Turun | Normal atau turun | TLC normal atau naik | Normal atau naik | Asma bila reversibel; bronkitis kronik bila reversibel sebagian |
+| Normal atau naik | Turun | TLC dan RV turun | Turun | Penyakit parenkim difus (ILD) |
+| Normal | Turun | TLC normal, RV naik, ERV rendah | Normal | Jalan napas kecil menutup dini (pseudorestriksi), obesitas, atau penyakit neuromuskular awal |
+| Normal | Normal | Normal | Turun | Penyakit vaskular paru |
+| Normal | Normal | Normal | Normal | Pertimbangkan uji metakolin, CPET, atau ekokardiografi |
+
+### Dengan batas bawah normal
+Algoritma ATS/ERS memakai LLN. Urutannya rasio, VC, TLC, lalu DLCO.
+T: Pembagian menurut LLN
+| Rasio | VC | TLC | Pola | DLCO normal | DLCO turun |
+| Normal | Normal | Tidak perlu | Normal | Normal | Penyakit vaskular paru |
+| Normal | Turun | Turun | Restriksi | Dinding dada atau neuromuskular | ILD |
+| Turun | Normal | Tidak perlu | Obstruksi | Asma, bronkitis kronik | Emfisema |
+| Turun | Turun | Normal atau naik | Obstruksi dengan air trapping | Asma, bronkitis kronik | Emfisema |
+| Turun | Turun | Turun | Campuran | Nilai bersama klinis | Nilai bersama klinis |
+Algoritma memberi kemungkinan, sedangkan diagnosis memerlukan riwayat, pemeriksaan fisik, dan pencitraan. Dalam satu penelitian pada 968 pasien, algoritma ATS/ERS dengan DLCO hanya tepat pada 38% kasus.
+? Rasio 0,78 (normal), VC di bawah LLN, TLC di bawah LLN, DLCO normal. Apa kemungkinannya? || Restriksi di luar parenkim, misalnya kelemahan otot napas atau kelainan dinding dada. Periksa MIP, MEP, dan FVC duduk serta berbaring.
 ## s8 | Menulis kesimpulan
 Kesimpulan yang baik memuat mutu, pola, derajat, respons bronkodilator, perbandingan, dan saran.
 Contoh: "Manuver layak dengan keterulangan baik. Obstruksi sedang (FEV1 58% prediksi, FEV1/FVC 0,55), tanpa respons bronkodilator bermakna. FVC turun dan kemungkinan berasal dari air trapping. Dibandingkan tahun lalu FEV1 turun 90 mL. Disarankan pemeriksaan volume statis dan DLCO."
@@ -92,3 +146,5 @@ ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
 ref: Pellegrino R, Viegi G, Brusasco V, et al. Interpretative strategies for lung function tests. Eur Respir J 2005;26:948-968. doi:10.1183/09031936.05.00035205
 ref: Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J 2022;60:2101499. doi:10.1183/13993003.01499-2021
 ref: Barreiro TJ, Perillo I. An approach to interpreting spirometry. Am Fam Physician 2004;69(5):1107-1114.
+ref: Levitzky MG. Pulmonary Physiology. 9th ed. New York: McGraw-Hill Education; 2018.
+ref: Topalovic M, Laval S, Aerts JM, et al. Automated interpretation of pulmonary function tests in adults with respiratory complaints. Respiration 2017;93(3):170-178. doi:10.1159/000454956

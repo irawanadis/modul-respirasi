@@ -61,6 +61,12 @@ Udara yang dihembuskan mendingin dan menyusut di dalam alat. Volume 4,00 L yang 
 7. Periksa bentuk kurva sebelum mengulang. Perbaiki instruksi sesuai kesalahan.
 8. Ulangi sampai ada 3 manuver yang layak dan 2 nilai terbesar berdekatan. Batas umumnya 8 manuver.
 Untuk kapasitas vital lambat, pasien bernapas biasa, menarik napas maksimal, lalu menghembuskan udara perlahan sampai habis. Selisih VC lambat yang lebih besar dari FVC menunjukkan udara terperangkap saat ekspirasi paksa.
+T: Perbedaan manuver lambat, paksa, dan ventilasi maksimal
+| Hal | SVC | FVC | MVV |
+| Awal | Napas biasa 3-5 kali sampai garis dasar stabil | Napas biasa, lalu inspirasi maksimal | Napas biasa, lalu mulai saat diberi aba-aba |
+| Inti manuver | Inspirasi maksimal, lalu ekspirasi perlahan sampai habis | Ekspirasi sekeras dan secepat mungkin sampai plateau | Napas dalam dan cepat selama 12 detik |
+| Jumlah | Minimal 3 kali | Minimal 3 kali yang layak | Minimal 2 kali dengan istirahat |
+| Yang dibaca | VC, IC, ERV | FVC, FEV1, rasio, PEF, FEF | Liter per menit |
 Contoh aba-aba: "Tarik napas dalam, dalam, penuh. Tiup! Terus, terus, terus. Tarik lagi sampai penuh."
 !box err|Hentikan pemeriksaan
 Hentikan bila pasien pusing berat, nyeri dada, sinkop, hemoptisis, atau FEV1 turun sampai di bawah 80% nilai awal.
@@ -79,6 +85,21 @@ T: Penggunaan APE
 | Asma kerja | Diukur 4 kali sehari atau lebih selama minimal 2 minggu, di hari kerja dan hari libur |
 | Asma karena latihan | Sebelum latihan dan beberapa kali setelahnya |
 APE sangat bergantung pada usaha dan tidak dapat membedakan obstruksi dari restriksi. Nilai terbaik pribadi lebih berguna daripada nilai prediksi. Hitung nilai prediksi Indonesia di [[viz:pneumo|kalkulator prediksi Pneumobile]].
+## s7 | Komplikasi dan peran petugas
+Spirometri umumnya aman, tetapi manuver maksimal dapat menimbulkan keluhan.
+T: Komplikasi dan tindakan awal
+| Komplikasi | Sebab | Tindakan |
+| Pusing, pingsan | Hiperventilasi dan aliran balik vena turun saat meniup lama | Hentikan, baringkan, periksa tekanan darah dan denyut |
+| Nyeri kepala, tekanan intrakranial naik | Tekanan toraks naik | Hentikan dan nilai tanda neurologis |
+| Nyeri dada | Iskemia, nyeri otot, atau pneumotoraks | Hentikan, periksa EKG dan SpO2 |
+| Pneumotoraks | Robekan bula akibat tekanan tinggi | Oksigen, foto toraks, rujuk segera |
+| Batuk dan bronkospasme | Jalan napas yang hiperreaktif | Bronkodilator, tunggu sampai pulih |
+| Desaturasi | Oksigen dilepas saat pemeriksaan | Pasang kembali oksigen dan pantau SpO2 |
+| Infeksi silang | Corong atau selang terkontaminasi | Corong sekali pakai, filter, cuci tangan, desinfeksi alat |
+Mutu hasil bergantung pada petugas. Petugas memperagakan manuver, memberi aba-aba yang tegas, mengawasi pasien dan layar bersamaan, lalu menyebutkan kesalahan yang perlu diperbaiki. Pasien yang lelah diberi istirahat di antara tiupan.
+!box rehab|Pasien dengan keterbatasan fisik
+Pada cedera medula spinalis, catat posisi dan pemakaian sabuk perut karena FVC tetraplegia sering lebih besar saat berbaring. Pada wajah yang lemah, pakai corong berbibir lebar atau masker agar tidak bocor. Pada afasia, peragaan lebih membantu daripada perintah panjang.
+!end
 ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
 ref: Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS/ERS technical statement. Am J Respir Crit Care Med 2019;200(8):e70-e88. doi:10.1164/rccm.201908-1590ST
 ref: Hyatt RE, Scanlon PD, Nakamura M. Interpretation of Pulmonary Function Tests: A Practical Guide. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2014.

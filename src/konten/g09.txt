@@ -10,6 +10,8 @@ T: Perubahan faal paru pascaoperasi
 | ERV | Turun 25% pada operasi abdomen bawah dan sampai 60% pada abdomen atas |
 | Volume tidal | Turun 20%; frekuensi napas naik 20% |
 | Komplians | Turun 33% |
+| PaO2 | Turun karena ventilasi dan perfusi tidak sesuai |
+| Pertahanan paru | Gerak silia dan refleks batuk menurun, sifat lendir berubah |
 Penurunan paling besar terjadi pada hari ke-1 sampai ke-2 dan pulih dalam 1-2 minggu. Penyebabnya nyeri, gangguan kerja diafragma, berbaring, obat anestesi, dan napas dangkal. Saat FRC turun di bawah volume penutupan jalan napas, alveolus bagian bawah kolaps.
 
 ## s2 | Faktor risiko
@@ -20,6 +22,12 @@ T: Faktor risiko komplikasi paru
 | Merokok | Anestesi umum |
 | Gagal jantung, albumin rendah | Operasi darurat |
 | Kelas ASA 3 ke atas | Pipa nasogastrik setelah operasi |
+T: Keadaan yang membuat uji faal paru prabedah dipertimbangkan
+| Kondisi pasien | Prosedur |
+| Riwayat penyakit paru, batuk berdahak kronik, infeksi saluran napas | Operasi toraks atau abdomen bagian atas |
+| Perokok aktif, terutama lebih dari 1 bungkus per hari | Reseksi paru |
+| Usia lanjut, berat badan lebih dari 30% di atas berat ideal | Anestesi yang lama |
+| Kelainan bentuk dada, penyakit neuromuskular | |
 Spirometri tidak diperlukan pada semua pasien operasi. Pemeriksaan ini berguna bila ada sesak yang belum jelas, PPOK atau asma yang belum diketahui derajatnya, serta pada semua rencana reseksi paru.
 T: Batas spirometri untuk risiko operasi abdomen dan toraks
 | Parameter | Risiko naik |
@@ -27,6 +35,14 @@ T: Batas spirometri untuk risiko operasi abdomen dan toraks
 | FEV1 | Di bawah 2 L atau di bawah 50% prediksi; di bawah 1 L sangat tinggi |
 | MVV | Di bawah 50% prediksi |
 | PaCO2 | 45 mmHg atau lebih |
+T: Kriteria klasik risiko sangat tinggi
+| Parameter | Batas |
+| VC | Di bawah 1 L |
+| FEV1 | Di bawah 500 mL |
+| FEF25-75 | Di bawah 0,6 L/detik |
+| MEFR (aliran ekspirasi maksimal) | Di bawah 100 L/menit |
+| MVV | Di bawah 50% prediksi |
+Kriteria ini berasal dari masa sebelum perhitungan ppoFEV1 dan CPET dipakai luas. Nilainya menandai pasien dengan cadangan ventilasi sangat kecil. Keputusan reseksi paru sekarang memakai ppoFEV1, ppoDLCO, dan VO2 puncak.
 
 ## s3 | Menilai kelayakan reseksi paru
 T: Kriteria faal paru menurut jenis reseksi
@@ -66,6 +82,7 @@ Naik 83 anak tangga tanpa berhenti setara dengan VO2 sekitar 20 mL/kg/menit.
 - Latihan aerobik dan kekuatan 2-6 minggu untuk pasien dengan kapasitas rendah bila operasi dapat ditunda.
 - Atur nyeri dengan baik, mobilisasi pada hari operasi atau hari pertama, dan perbaiki gizi.
 ref: Roy PM. Preoperative pulmonary evaluation for lung resection. J Anaesthesiol Clin Pharmacol 2018;34(3):296-300. doi:10.4103/joacp.JOACP_89_17
+ref: Hodgkin JE, Dines DE, Didier EP. Preoperative evaluation of the patient with pulmonary disease. Mayo Clin Proc 1973;48:114-118.
 ref: Yunus F. Panduan Pemeriksaan Spirometri. Jakarta: UI Publishing; 2022.
 ref: Brunelli A, Kim AW, Berger KI, Addrizzo-Harris DJ. Physiologic evaluation of the patient with lung cancer being considered for resectional surgery. Chest 2013;143(5 Suppl):e166S-e190S. doi:10.1378/chest.12-2395
 ref: Smetana GW, Lawrence VA, Cornell JE. Preoperative pulmonary risk stratification for noncardiothoracic surgery: systematic review for the American College of Physicians. Ann Intern Med 2006;144:581-595. doi:10.7326/0003-4819-144-8-200604180-00009
